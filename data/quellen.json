@@ -2,7 +2,62 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Wochenrückblick",
+  "rub": "Aus der Welt",
+  "m": "Bolton-Urteil",
+  "med": "Euronews",
+  "tit": "Latest news bulletin, 6 Dec 2026",
+  "u": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
+  "typ": "Presse",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-06",
+  "nr": "1",
+  "rub": "Aus der Welt",
+  "m": "Israel, Eisenkot",
+  "med": "Anadolu",
+  "tit": "Morning Briefing: Dec. 6, 2026",
+  "u": "https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256",
+  "typ": "Agentur",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-06",
+  "nr": "1",
+  "rub": "Aus Wien",
+  "m": "Nikolo-Geschenke",
+  "med": "ORF Wien",
+  "tit": "wien.ORF.at",
+  "u": "https://wien.orf.at/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-06",
+  "nr": "1",
+  "rub": "Aus Wien",
+  "m": "Scheinummeldungen",
+  "med": "APA",
+  "tit": "APA-Nachrichtenüberblick",
+  "u": "https://www.finanzen.at/nachrichten/aktien/apa-n-a-c-h-r-i-c-h-t-e-n-ue-b-e-r-b-l-i-c-k-1036827110",
+  "typ": "Agentur",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-06",
+  "nr": "1",
+  "rub": "Aus Wien",
+  "m": "Böllerverbot",
+  "med": "Klassik begeistert (Presseschau)",
+  "tit": "Die Sonntag-Presse, 6. Dezember 2026",
+  "u": "https://klassik-begeistert.de/die-sonntag-presse-6-dezember-2026-klassik-begeistert-de-6-dezember-2026/",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-06",
+  "nr": "1",
+  "rub": "Aus der Welt",
   "m": "Märkte, Fed-Erwartung, Nasdaq",
   "med": "Eastern Herald",
   "tit": "Stock Market Today, Dec 5, 2026",
@@ -13,7 +68,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Wochenrückblick",
+  "rub": "Aus der Welt",
   "m": "Payrolls, Rendite, Fed unter Warsh",
   "med": "Au79 Macro Research",
   "tit": "Weekly Market Intelligence Report, 5 Dec 2026",
@@ -24,7 +79,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Wochenrückblick",
+  "rub": "Aus der Welt",
   "m": "EZB-Erhöhung eingepreist",
   "med": "TalkMarkets",
   "tit": "More Rate Hikes Despite Cooling Inflation?",
@@ -35,7 +90,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Wochenrückblick",
+  "rub": "Aus der Welt",
   "m": "USTR-Zölle, Vietnam",
   "med": "Modern Diplomacy",
   "tit": "The End of „China Plus One“",
@@ -46,7 +101,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Wochenrückblick",
+  "rub": "Aus der Welt",
   "m": "22. EU-Sanktionspaket",
   "med": "Steptoe",
   "tit": "Sanctions Update: December 1, 2026",
@@ -57,7 +112,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Wochenrückblick",
+  "rub": "Aus der Welt",
   "m": "Spanien: PP-Wahlsieg, Reformpakete",
   "med": "El Periódico de Ceuta",
   "tit": "Feijóo prepara tres paquetes de reformas",
@@ -68,7 +123,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Wochenrückblick",
+  "rub": "Aus der Welt",
   "m": "Hamas-Militärchef, Reko Diq",
   "med": "Morning Brief (Reuters/AP)",
   "tit": "Morning Brief — Sunday, December 6, 2026",
@@ -79,7 +134,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Long Read",
+  "rub": "Geopolitik & Wirtschaft",
   "m": "Economist: Chinas Industriemacht",
   "med": "Intellicurious",
   "tit": "The Economist Dec. 5, 2026: China, AI, Europe and More",
@@ -90,7 +145,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Long Read",
+  "rub": "Geopolitik & Wirtschaft",
   "m": "Economist-Ausgabe 5.12.",
   "med": "The Economist",
   "tit": "Printausgabe",
@@ -101,7 +156,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Kultur",
+  "rub": "Kunst & Kultur",
   "m": "Onegin, La Bohème",
   "med": "Wiener Staatsoper",
   "tit": "Spielplan Dezember 2026",
@@ -112,7 +167,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Kultur",
+  "rub": "Kunst & Kultur",
   "m": "Orchester Wiener Akademie, Emilie Mayer",
   "med": "Vienna Concerts",
   "tit": "Musikverein Dezember 2026",
@@ -123,7 +178,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Kultur",
+  "rub": "Kunst & Kultur",
   "m": "Philharmoniker, 4. Abonnementkonzert",
   "med": "Wiener Philharmoniker",
   "tit": "Alle Konzerte",
@@ -134,7 +189,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Kultur",
+  "rub": "Kunst & Kultur",
   "m": "Filmstarts 10.12.",
   "med": "Cineplexx",
   "tit": "Bald im Kino",
@@ -145,7 +200,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Kultur",
+  "rub": "Kunst & Kultur",
   "m": "Lieblingsmenschen, Frank & Louis",
   "med": "film.at",
   "tit": "Demnächst im Kino",
@@ -156,7 +211,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Kultur",
+  "rub": "Kunst & Kultur",
   "m": "Dune: Part Three ab 17.12.",
   "med": "Constantin Film",
   "tit": "Coming Soon",
@@ -167,7 +222,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Bücher",
+  "rub": "Kunst & Kultur",
   "m": "Beckert, Kapitalismus",
   "med": "Rowohlt",
   "tit": "Unsere Top 10 politischen Sachbücher 2026",
@@ -178,7 +233,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Bücher",
+  "rub": "Kunst & Kultur",
   "m": "Schüle, Die Jagd nach der Muskatnuss",
   "med": "buchrezensionen-online.de",
   "tit": "Sachbücher",
@@ -189,7 +244,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Spanisch",
+  "rub": "International",
   "m": "PP-Reformpakete Wohnen",
   "med": "Qué!",
   "tit": "Qué puede cambiar con las reformas de Feijóo",
@@ -200,7 +255,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Spanisch",
+  "rub": "International",
   "m": "Eine Million Wohnungen unerreichbar",
   "med": "Infobae España",
   "tit": "El millón de viviendas que promete el PP es inalcanzable",
@@ -211,7 +266,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Spanisch",
+  "rub": "International",
   "m": "Feijóos Aufgaben",
   "med": "Infobae España",
   "tit": "Los desafíos que Feijóo deberá afrontar",
@@ -222,7 +277,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Zwei Räder",
+  "rub": "Aus Wien",
   "m": "Wetter Wien",
   "med": "wetter.com",
   "tit": "Wetter Wien: 16 Tage Trend",
@@ -233,7 +288,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Zwei Räder",
+  "rub": "Aus Wien",
   "m": "Wetter Wien",
   "med": "wetter.tv",
   "tit": "Wetter Wien – 14 Tage",
@@ -244,7 +299,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Zwei Räder",
+  "rub": "Fundstücke",
   "m": "Felsberg 125",
   "med": "Brixton Motorcycles",
   "tit": "Felsberg 125",
@@ -255,7 +310,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Zwei Räder",
+  "rub": "Fundstücke",
   "m": "KSR Group, Krems",
   "med": "Wikipedia",
   "tit": "Brixton Motorcycles",
@@ -266,7 +321,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Zwei Räder",
+  "rub": "Fundstücke",
   "m": "EICMA 2026",
   "med": "1000PS",
   "tit": "EICMA 2026: All new bikes for 2027",
@@ -277,7 +332,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Angebote",
+  "rub": "Fundstücke",
   "m": "Held Brixham, Hot Rock",
   "med": "Polo Motorrad",
   "tit": "Motorradjacken Held",
@@ -288,7 +343,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Angebote",
+  "rub": "Fundstücke",
   "m": "Held Morgan",
   "med": "Louis",
   "tit": "Motorrad Lederjacken",
@@ -299,7 +354,7 @@
  {
   "d": "2026-12-06",
   "nr": "1",
-  "rub": "Angebote",
+  "rub": "Fundstücke",
   "m": "Biltwell Outlet",
   "med": "Biltwell",
   "tit": "Biltwell Motorcycle Helmets & Gear",

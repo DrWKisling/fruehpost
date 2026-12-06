@@ -26,9 +26,6 @@ a{color:var(--rust);text-underline-offset:3px}
 .src{font-family:"Courier Prime",ui-monospace,monospace;font-size:13px;color:var(--rust);margin-top:.6em}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-</head>
-<body>
-
 <style>
 .mast{padding:clamp(28px,6vw,56px) 0 22px;border-bottom:1px solid var(--rule)}
 .mtop{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -44,26 +41,6 @@ a{color:var(--rust);text-underline-offset:3px}
 .sample{display:inline-block;margin-top:10px}
 @media(max-width:600px){.mrow{grid-template-columns:minmax(0,1fr) 96px}.cup{width:96px;height:96px}}
 </style>
-<div class="wrap">
-<header class="mast">
-  <div class="mtop"><span class="tw">Nr. 1 · Montag, 7. Dezember 2026</span><span class="tw">Wien, 9:00 Uhr</span></div>
-  <div class="mrow">
-    <div><h1>Wiener<br><i>Frühpost</i></h1><span class="tw tag">Nachrichten zur Melange · herausgegeben von Wilfried Kisling</span></div>
-    <svg class="cup" viewBox="0 0 150 150" role="img" aria-label="Strichzeichnung einer Melange mit Dampf">
-      <path class="st" d="M62 52c-8-10 8-16 0-28s6-16 4-22"/>
-      <path class="st" d="M82 54c-7-9 7-14 1-25"/>
-      <ellipse cx="72" cy="64" rx="34" ry="7"/>
-      <path d="M38 64c2 30 12 48 34 48s32-18 34-48"/>
-      <path d="M105 74c14-2 18 18 2 22"/>
-      <ellipse cx="72" cy="118" rx="52" ry="9"/>
-      <path d="M58 64c6 4 22 4 28 0" opacity=".5"/>
-    </svg>
-  </div>
-  <p class="greet">Guten Morgen. Eine Woche mit zwei Zentralbanken, einem Zollstreit, der die Weltkarte neu zeichnet, und der Fledermaus am Gürtel.</p>
-  <span class="hand sample">Probeausgabe · Stand Sonntag, 6.12., mittags</span>
-</header>
-</div>
-
 <style>
 .sec{padding:clamp(30px,5vw,48px) 0;border-bottom:1px solid var(--rule)}
 .kick{display:flex;gap:12px;align-items:baseline;margin-bottom:6px}
@@ -75,35 +52,6 @@ ul.items li:first-child{border-top:0}
 ul.items li::before{content:"";position:absolute;left:2px;top:22px;width:8px;height:1.5px;background:var(--rust)}
 .why{font-family:"Courier Prime",ui-monospace,monospace;font-size:15px;line-height:1.5;color:var(--rust)}
 </style>
-<div class="wrap">
-<section class="sec">
-  <div class="kick"><span class="num">I.</span><span class="tw">Weltlage kompakt</span></div>
-  <h2>Was man heute wissen muss</h2>
-  <ul class="items">
-    <li><b>Gaza:</b> Israel meldet, den Chef des bewaffneten Hamas-Arms bei einem nächtlichen Angriff getötet zu haben. Nach Angaben von Anwohnern und Sanitätern starben dabei sechs Menschen.</li>
-    <li><b>Pakistan:</b> Bei einem Separatistenangriff auf die Kupfer-Gold-Mine Reko Diq wurden acht Geiseln getötet. Betreiber Barrick hat alle Arbeiten gestoppt. Mehr dazu unter II.</li>
-    <li><b>Israel innen:</b> Sechs Abgeordnete wechseln zur Partei von Gadi Eisenkot. Damit hat sie 27 Sitze in der Knesset, gleich viele wie Netanjahus Likud.</li>
-    <li><b>USA:</b> Erstmals seit 65 Jahren hat das US-Militär ein Todesurteil vollstreckt. Ex-Sicherheitsberater John Bolton wurde zu sechs Monaten Haft verurteilt.</li>
-    <li><b>Golf:</b> Iran gibt bekannt, dass Gespräche mit den Golfstaaten über einen neuen regionalen Sicherheitsrahmen begonnen haben. Parallel läuft in Katar das Doha Forum.</li>
-  </ul>
-  <p class="src">Quellen: <a href="https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256">Anadolu</a> · <a href="https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday">Euronews</a> · <a href="https://meskerem.net/morning-brief-sunday-december-6-2026/">Reuters/AP via Morning Brief</a></p>
-</section>
-
-<section class="sec">
-  <div class="kick"><span class="num">II.</span><span class="tw">Geopolitik &amp; Geoökonomie</span></div>
-  <h2>Das Ende von „China plus eins“</h2>
-  <p class="lead">Die US-Handelsbeauftragten haben Zölle gegen 14 Volkswirtschaften vorgeschlagen, denen sie „strukturelle Überkapazitäten“ vorwerfen. Den höchsten Satz bekommt nicht China (bis 20 %), sondern Vietnam mit bis zu 35 %. Das trifft genau jene Strategie, mit der Konzerne ihre Lieferketten absichern wollten: die Fabrik in China behalten und daneben in Südostasien bauen. Washington zielt jetzt auf chinesisches Kapital und chinesische Vorprodukte, egal wo sie stecken.</p>
-  <p class="why">Warum es zählt: Zölle folgen nicht mehr dem Herkunftsland, sondern der Eigentümerkette. Das ist eine neue Logik, und sie wird Ursprungsregeln weltweit verändern.</p>
-  <h3>Außerdem</h3>
-  <ul class="items">
-    <li><b>Russland-Sanktionen:</b> Das 22. EU-Paket zielt auf Finanzdienstleistungen und Energie und erfasst erstmals auch Stromdienstleistungen. Die Außenminister wollen es beim Rat am 14. Dezember voranbringen.</li>
-    <li><b>Rohstoffe:</b> Der Stopp in Reko Diq trifft eines der größten unerschlossenen Kupfervorkommen der Welt. Kupfer ist für Stromnetze und Rechenzentren die eigentliche Engstelle.</li>
-    <li><b>Lateinamerika:</b> Washington schlägt 10 % Zoll auf Flugzeuge aus Brasilien vor, gemünzt auf Embraer. Im Mercosur verläuft der Riss politisch: Mileis Argentinien will freier handeln, Lula will den gemeinsamen Außenzoll halten.</li>
-  </ul>
-  <p class="src">Quellen: <a href="https://moderndiplomacy.eu/2026/12/06/end-of-china-plus-one-vietnam-section-301-tariffs/">Modern Diplomacy</a> · <a href="https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/sanctions-update-december-1-2026.html">Steptoe</a> · <a href="https://laymangeopolitics.substack.com/p/lay-of-the-land-december-3rd-2026">Layman Geopolitics</a></p>
-</section>
-</div>
-
 <style>
 .ticker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:8px 0 22px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
 .tk{padding:12px 10px;border-left:1px dotted var(--rule)}
@@ -115,53 +63,6 @@ ul.items li::before{content:"";position:absolute;left:2px;top:22px;width:8px;hei
 .cal td:first-child{font:14px "Courier Prime",monospace;color:var(--rust);white-space:nowrap;width:7.5em}
 @media(max-width:600px){.ticker{grid-template-columns:repeat(2,minmax(0,1fr))}.tk:nth-child(3){border-left:0;padding-left:0}.tk:nth-child(n+3){border-top:1px dotted var(--rule)}}
 </style>
-<div class="wrap">
-<section class="sec">
-  <div class="kick"><span class="num">III.</span><span class="tw">Märkte &amp; Geldpolitik</span></div>
-  <h2>Die Woche der Zinserhöhungen</h2>
-  <div class="ticker">
-    <div class="tk"><b>5,02 %</b><span>US-Rendite 10 J.</span></div>
-    <div class="tk"><b>≈ 161</b><span>Yen je Dollar</span></div>
-    <div class="tk"><b>7.297</b><span>S&amp;P 500, Fr. −1,5 %</span></div>
-    <div class="tk"><b>2,50 %</b><span>EZB-Einlagensatz</span></div>
-  </div>
-  <p class="lead">Die Fed unter Kevin Warsh dürfte am Mittwoch erneut um einen Viertelpunkt erhöhen, auf 4,00–4,25 %. Und das, obwohl der November-Arbeitsmarktbericht ein Minus von 6.000 Stellen zeigte. Die Anleihemärkte lassen sich davon nicht beirren: Die zehnjährige Rendite bleibt über 5 %.</p>
-  <p>In Europa ist die Lage ähnlich. Die Inflation im Euroraum lag im Oktober bei 4,0 %, getrieben von Energie, und ist im November leicht gesunken. Trotzdem rechnen die Märkte zu rund 97 % mit einer EZB-Erhöhung am 17. Dezember. Chefökonom Lane hält einen weiteren Schritt für „umsichtig“, den Inflationshöhepunkt erwartet er Anfang 2027. Der Yen ist über 160 je Dollar gerutscht, Tokio wird nervös.</p>
-  <p class="why">Einordnung: Zentralbanken stemmen sich gegen eine Energie-Inflation, während die Konjunktur schon schwächelt. Das Dilemma der 1970er im Kleinformat.</p>
-  <table class="cal">
-    <tr><td>Mi 9.12.</td><td>Fed-Entscheidung mit neuen Projektionen, Broadcom-Zahlen</td></tr>
-    <tr><td>Do 10.12.</td><td>US-Verbraucherpreise</td></tr>
-    <tr><td>Do 17.12.</td><td>EZB und Bank of England, beide mit wahrscheinlicher Erhöhung</td></tr>
-  </table>
-  <p class="src">Quellen: <a href="https://easternherald.com/market/stock-market-today-december-5-2026">Eastern Herald</a> · <a href="https://martyau79.substack.com/p/05dec2026-au79-weekly-market-intelligence">Au79</a> · <a href="https://talkmarkets.com/article/more-rate-hikes-despite-cooling-inflation">TalkMarkets</a> · <a href="https://generalassets.eu/insights/ecb-decision-december-2026">General Assets</a> · <a href="https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-02">TMGM</a></p>
-</section>
-
-<section class="sec">
-  <div class="kick"><span class="num">IV.</span><span class="tw">Aus der Zunft</span></div>
-  <h2>Drei Fristen für den Kalender</h2>
-  <table class="cal">
-    <tr><td>30. Jänner</td><td><b>ESHET 2027</b>, Athen, 3.–5. Juni. Ideengeschichte der Ökonomie, mit Sonderheft im EJHET. <a href="https://www.eshet.net/">Call</a></td></tr>
-    <tr><td>31. Jänner</td><td><b>EBHS 2027</b>, Stockholm School of Economics, 9.–11. Juni. Wirtschafts- und Unternehmensgeschichte, breit gefasst. <a href="https://ebhsoc.org/52nd-annual-economic-and-business-history-society-conference/">Call</a></td></tr>
-    <tr><td>15. Februar</td><td><b>EHES 2027</b>, Antwerpen, 10.–11. September. Passt für das erste Russland-Paper. <a href="https://ehes.org/">Call</a></td></tr>
-  </table>
-</section>
-
-<section class="sec">
-  <div class="kick"><span class="num">V.</span><span class="tw">Wien heute</span></div>
-  <h2>Böllerverbot und Schein-Umzüge</h2>
-  <ul class="items">
-    <li><b>Silvester:</b> Bürgermeister Ludwig will den Verkauf von Böllern in Wien verbieten und legt dazu einen Drei-Punkte-Plan vor.</li>
-    <li><b>Schuleinschreibung:</b> Weil die Nähe zur Wunschschule zählt, steigen die Scheinummeldungen. Für Wien schätzt man bis zu 200 „Fake-Umzüge“ pro Schuljahr.</li>
-  </ul>
-  <h3>Für heute Abend</h3>
-  <table class="cal">
-    <tr><td>19:00</td><td><b>Die Fledermaus</b> in der Volksoper, die perfekte Operette für die Adventwoche. U30/Ü60-Tickets verfügbar. <a href="https://www.volksoper.at/spielplan/">Spielplan</a></td></tr>
-    <tr><td>abends</td><td><b>Händels Messias</b> mit dem Chorus sine nomine. <a href="https://wohin.vienna.at/">Details</a></td></tr>
-  </table>
-  <p class="src">Quellen: <a href="https://klassik-begeistert.de/die-sonntag-presse-6-dezember-2026-klassik-begeistert-de-6-dezember-2026/">Klassik begeistert</a> · <a href="https://www.finanzen.at/nachrichten/aktien/apa-n-a-c-h-r-i-c-h-t-e-n-ue-b-e-r-b-l-i-c-k-1036827110">APA</a></p>
-</section>
-</div>
-
 <style>
 .heart{background:var(--card);padding:clamp(34px,6vw,60px) 0;margin-top:0}
 
@@ -175,11 +76,104 @@ ul.items li::before{content:"";position:absolute;left:2px;top:22px;width:8px;hei
 .foot{padding:32px 0 48px;text-align:center}
 @media(max-width:600px){.art{grid-template-columns:72px minmax(0,1fr)}.art svg{width:72px;height:72px}}
 </style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="mtop"><span class="tw">Nr. X · Montag, 7. Dezember 2026</span><span class="tw">Wien, 9:00 Uhr</span></div>
+  <div class="mrow">
+    <div><h1>Wiener<br><i>Frühpost</i></h1><span class="tw tag">Aus Wien, über die Welt · herausgegeben von Dr. Wilfried Kisling</span></div>
+    <svg class="cup" viewBox="0 0 150 150" role="img" aria-label="Strichzeichnung einer Melange mit Dampf">
+      <path class="st" d="M62 52c-8-10 8-16 0-28s6-16 4-22"/>
+      <path class="st" d="M82 54c-7-9 7-14 1-25"/>
+      <ellipse cx="72" cy="64" rx="34" ry="7"/>
+      <path d="M38 64c2 30 12 48 34 48s32-18 34-48"/>
+      <path d="M105 74c14-2 18 18 2 22"/>
+      <ellipse cx="72" cy="118" rx="52" ry="9"/>
+      <path d="M58 64c6 4 22 4 28 0" opacity=".5"/>
+    </svg>
+  </div>
+  <p class="greet">Guten Morgen. Eine Woche mit zwei Zentralbanken, einem Zollstreit, der die Weltkarte neu zeichnet, und der Fledermaus am Gürtel.</p>
+</header>
+</div>
+
+<div class="wrap">
+<section class="sec">
+  <div class="kick"><span class="num">I.</span><span class="tw">Aus Wien · was die Stadt bewegt</span></div>
+  <h2>Böllerverbot und Schein-Umzüge</h2>
+  <ul class="items">
+    <li><b>Silvester:</b> Bürgermeister Ludwig will den Verkauf von Böllern in Wien verbieten und legt dazu einen Drei-Punkte-Plan vor.</li>
+    <li><b>Schuleinschreibung:</b> Weil die Nähe zur Wunschschule zählt, steigen die Scheinummeldungen. Für Wien schätzt man bis zu 200 „Fake-Umzüge“ pro Schuljahr.</li>
+  </ul>
+  <p class="src">Quellen: <a href="https://klassik-begeistert.de/die-sonntag-presse-6-dezember-2026-klassik-begeistert-de-6-dezember-2026/">Klassik begeistert</a> · <a href="https://www.finanzen.at/nachrichten/aktien/apa-n-a-c-h-r-i-c-h-t-e-n-ue-b-e-r-b-l-i-c-k-1036827110">APA</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">II.</span><span class="tw">Aus der Welt · zum Mitreden</span></div>
+  <h2>Was man heute wissen muss</h2>
+  <ul class="items">
+    <li><b>Gaza:</b> Israel meldet, den Chef des bewaffneten Hamas-Arms bei einem nächtlichen Angriff getötet zu haben. Nach Angaben von Anwohnern und Sanitätern starben dabei sechs Menschen.</li>
+    <li><b>Israel innen:</b> Sechs Abgeordnete wechseln zur Partei von Gadi Eisenkot. Sie hat damit 27 Sitze in der Knesset, gleich viele wie Netanjahus Likud.</li>
+    <li><b>USA:</b> Ex-Sicherheitsberater John Bolton wurde zu sechs Monaten Haft verurteilt.</li>
+    <li><b>Golf:</b> Iran gibt bekannt, dass Gespräche mit den Golfstaaten über einen neuen regionalen Sicherheitsrahmen begonnen haben.</li>
+  </ul>
+  <p class="src">Quellen: <a href="https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256">Anadolu</a> · <a href="https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday">Euronews</a> · <a href="https://meskerem.net/morning-brief-sunday-december-6-2026/">Reuters/AP via Morning Brief</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">III.</span><span class="tw">Geopolitik &amp; Wirtschaft · die großen Linien</span></div>
+  <h2>Das Ende von „China plus eins“</h2>
+  <div class="ticker">
+    <div class="tk"><b>5,02 %</b><span>US-Rendite 10 J.</span></div>
+    <div class="tk"><b>≈ 161</b><span>Yen je Dollar</span></div>
+    <div class="tk"><b>7.297</b><span>S&amp;P 500</span></div>
+    <div class="tk"><b>2,50 %</b><span>EZB-Einlagensatz</span></div>
+  </div>
+  <ul class="items">
+    <li><b>Zölle:</b> Die USA schlagen Zölle gegen 14 Volkswirtschaften vor, denen sie „strukturelle Überkapazitäten“ vorwerfen. Vietnam trifft es mit bis zu 35 % härter als China mit bis zu 20 %.</li>
+    <li><b>Zinsen:</b> Die Fed dürfte am Mittwoch erneut um einen Viertelpunkt erhöhen, obwohl der Arbeitsmarktbericht ein Minus von 6.000 Stellen zeigte. Für die EZB am 17. Dezember rechnen die Märkte zu rund 97 % mit einer Erhöhung.</li>
+    <li><b>Sanktionen:</b> Das 22. EU-Paket gegen Russland zielt auf Finanzdienste und Energie und erfasst erstmals Strom.</li>
+    <li><b>Rohstoffe:</b> Nach einem tödlichen Angriff steht die Kupfer-Gold-Mine Reko Diq in Pakistan still.</li>
+  </ul>
+  <p class="why">Einordnung: Zölle folgen nicht mehr dem Herkunftsland, sondern der Eigentümerkette. Das verändert Ursprungsregeln weltweit.</p>
+  <table class="cal">
+    <tr><td>Mi 9.12.</td><td>Fed-Entscheidung</td></tr>
+    <tr><td>Do 10.12.</td><td>US-Verbraucherpreise</td></tr>
+    <tr><td>Do 17.12.</td><td>EZB und Bank of England</td></tr>
+  </table>
+  <h3>Aus der Wissenschaft</h3>
+  <table class="cal">
+    <tr><td>15. Februar</td><td><b>EHES 2027</b>, Antwerpen, 10.–11. September. <a href="https://ehes.org/">Call</a></td></tr>
+  </table>
+  <p class="src">Quellen: <a href="https://moderndiplomacy.eu/2026/12/06/end-of-china-plus-one-vietnam-section-301-tariffs/">Modern Diplomacy</a> · <a href="https://easternherald.com/market/stock-market-today-december-5-2026">Eastern Herald</a> · <a href="https://talkmarkets.com/article/more-rate-hikes-despite-cooling-inflation">TalkMarkets</a> · <a href="https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/sanctions-update-december-1-2026.html">Steptoe</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">IV.</span><span class="tw">Kunst &amp; Kultur · zum Hören, Schauen und Lesen</span></div>
+  <h2>Die Fledermaus am Gürtel</h2>
+  <table class="cal">
+    <tr><td>Mo 19:00</td><td><b>Die Fledermaus</b>, Volksoper. <a href="https://www.volksoper.at/spielplan/">Spielplan</a></td></tr>
+    <tr><td>Mo 20:00</td><td><b>Onegin</b>, Ballett von John Cranko, Wiener Staatsoper</td></tr>
+  </table>
+  <p class="src">Quellen: <a href="https://www.volksoper.at/spielplan/">Volksoper</a> · <a href="https://www.wiener-staatsoper.at/kalender/2026/dezember/">Wiener Staatsoper</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">V.</span><span class="tw">International · in English, en español</span></div>
+  <h2>Two countries, two promises</h2>
+  <h3>In English</h3>
+  <p class="why">The Economist argues that America and its allies can still out-manufacture China together.</p>
+  <p>Kurze deutsche Zusammenfassung, zwei bis drei Sätze.</p>
+  <h3>En español</h3>
+  <p class="why">Feijóo promete un millón de viviendas en cuatro años.</p>
+  <p>Kurze deutsche Zusammenfassung, zwei bis drei Sätze.</p>
+</section>
+</div>
+
 <section class="heart">
 <div class="wrap">
   <div class="kick"><span class="num">VI.</span><span class="tw">Was fürs Gemüt</span></div>
   <h2>Ein Bild, zwei Fakten, ein Satz</h2>
-  <p class="hand">Historisch gelesen: Auch 1930 war der Zollschutz als Übergang gedacht und blieb dann Jahrzehnte.</p>
   <div class="art">
     <svg viewBox="0 0 110 110" aria-label="Strichzeichnung: Jäger mit Hunden auf einem Hügel im Schnee">
       <path d="M4 70c30-16 60-20 102-8"/><path d="M4 92c40-8 70-8 102 0"/>
@@ -189,18 +183,19 @@ ul.items li::before{content:"";position:absolute;left:2px;top:22px;width:8px;hei
     </svg>
     <div>
       <h3 style="margin-top:0">Bruegel, „Die Jäger im Schnee“ (1565)</h3>
-      <p>Hängt im Kunsthistorischen Museum in Wien. Drei müde Jäger kommen mit fast leerer Beute den Hügel herab, unten laufen die Leute Schlittschuh auf gefrorenen Teichen. Gemalt mitten in der „Kleinen Eiszeit“: Das Bild ist auch ein Dokument einer Klimakrise, mit steigenden Getreidepreisen und hungrigen Städten.</p>
+      <p>Hängt im Kunsthistorischen Museum in Wien. Drei müde Jäger kommen mit fast leerer Beute den Hügel herab, unten laufen die Leute Schlittschuh. Gemalt mitten in der „Kleinen Eiszeit“, mit steigenden Getreidepreisen und hungrigen Städten.</p>
     </div>
   </div>
-  <div class="fact"><b>1771</b>Maria Theresia gründete die Wiener Börse, eine der ältesten der Welt. Gehandelt wurden anfangs vor allem Staatsanleihen und Wechsel; Aktien kamen erst später dazu.</div>
-  <div class="fact"><b>4,2 Billionen</b>So viele Mark kostete im November 1923 ein einziger US-Dollar. Das Papier der Banknote war damit mehr wert als ihr Aufdruck.</div>
+  <div class="fact"><b>1771</b>Maria Theresia gründete die Wiener Börse, eine der ältesten der Welt.</div>
+  <div class="fact"><b>4,2 Billionen</b>So viele Mark kostete im November 1923 ein einziger US-Dollar.</div>
   <p class="quote">„In the long run we are all dead.“</p>
-  <p class="tw">John Maynard Keynes, 1923 · gemeint als Mahnung zum Handeln, nicht als Achselzucken</p>
+  <p class="tw">John Maynard Keynes, 1923</p>
 </div>
 </section>
 
 <div class="wrap foot">
-  <p class="tw">Wiener Frühpost · Nachrichten zur Melange<br>Herausgegeben von Wilfried Kisling, Wien</p>
+  <p class="tw">Einen schönen Montag. Bis morgen um neun.</p>
+  <p class="tw">Wiener Frühpost · Aus Wien, über die Welt<br>Herausgegeben von Dr. Wilfried Kisling, Wien</p>
 </div>
 
 </body>
