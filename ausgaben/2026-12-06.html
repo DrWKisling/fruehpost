@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frühpost · Nr. 1 · Sonntag</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Courier+Prime&display=swap">
+<style>
+/* VOICE: ein Brief von einem belesenen Freund – ruhig, klug, mit Augenzwinkern
+   IDEA: eine kleine Wiener Morgenzeitung auf Papier, mit Schreibmaschine und Randnotizen von Hand
+   PICTURE: eine Melange als Strichzeichnung, deren Dampf zur Unterschrift wird
+   COLOUR and TYPE: Papier, Tinte, Rostrot · Cormorant, Source Serif, Courier, Courier
+   LAYOUT: eine Lesespalte, Rubriken mit hängenden Nummern, Herz-Teil als Karte am Ende */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#191714);--ink:light-dark(#1f1b17,#ece4d6);--soft:light-dark(#6b6157,#a99d8d);--rule:light-dark(#dddad3,#3a342d);--rust:light-dark(#b25a2e,#e3925f);--card:light-dark(#f2f1ec,#221f1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(5vw,18px)}
+h2{font:600 clamp(28px,5vw,36px)/1.08 "Cormorant Garamond",Georgia,serif;margin:0 0 .5em;text-wrap:balance}
+h3{font:600 19px/1.3 "Source Serif 4",Georgia,serif;margin:1.3em 0 .25em}
+p{margin:0 0 .9em}
+a{color:var(--rust);text-underline-offset:3px}
+.tw{font-family:"Courier Prime",ui-monospace,monospace;font-size:14px;color:var(--rust)}
+.hand{font-family:"Courier Prime",ui-monospace,monospace;font-size:15px;color:var(--rust);line-height:1.5}
+.src{font-family:"Courier Prime",ui-monospace,monospace;font-size:13px;color:var(--rust);margin-top:.6em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.mast{padding:clamp(28px,6vw,56px) 0 22px;border-bottom:1px solid var(--rule)}
+.mtop{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:end;margin-top:14px}
+.mast h1{font:500 clamp(46px,11vw,78px)/.95 "Cormorant Garamond",Georgia,serif;margin:0;letter-spacing:-.01em}
+.mast h1 i{font-style:normal}
+.cup{width:150px;height:150px}
+.cup path,.cup ellipse,.cup line{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cup .st{stroke:var(--rust);stroke-dasharray:140;stroke-dashoffset:140;animation:steam 2.4s .4s ease-out forwards}
+@keyframes steam{to{stroke-dashoffset:0}}
+.greet{margin:18px 0 0;font-size:18px}
+.sample{display:inline-block;margin-top:10px}
+@media(max-width:600px){.mrow{grid-template-columns:minmax(0,1fr) 96px}.cup{width:96px;height:96px}}
+</style>
+<style>
+.sec{padding:clamp(30px,5vw,48px) 0;border-bottom:1px solid var(--rule)}
+.kick{display:flex;gap:12px;align-items:baseline;margin-bottom:6px}
+.num{font:500 15px "Courier Prime",monospace;color:var(--rust)}
+.lead{font-size:18px}
+ul.items{list-style:none;padding:0;margin:0}
+ul.items li{padding:12px 0 12px 22px;border-top:1px dotted var(--rule);position:relative}
+ul.items li:first-child{border-top:0}
+ul.items li::before{content:"";position:absolute;left:2px;top:22px;width:8px;height:1.5px;background:var(--rust)}
+.why{font-family:"Courier Prime",ui-monospace,monospace;font-size:15px;line-height:1.5;color:var(--rust)}
+</style>
+<style>
+.ticker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:8px 0 22px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.tk{padding:12px 10px;border-left:1px dotted var(--rule)}
+.tk:first-child{border-left:0;padding-left:0}
+.tk b{display:block;font:600 clamp(22px,4vw,28px)/1.1 "Cormorant Garamond",serif;white-space:nowrap}
+.tk span{font:13px/1.3 "Courier Prime",monospace;color:var(--rust)}
+.cal{width:100%;border-collapse:collapse;margin-top:6px}
+.cal td{padding:9px 0;border-top:1px dotted var(--rule);vertical-align:top}
+.cal td:first-child{font:14px "Courier Prime",monospace;color:var(--rust);white-space:nowrap;width:7.5em}
+@media(max-width:600px){.ticker{grid-template-columns:repeat(2,minmax(0,1fr))}.tk:nth-child(3){border-left:0;padding-left:0}.tk:nth-child(n+3){border-top:1px dotted var(--rule)}}
+</style>
+<style>
+.heart{background:var(--card);padding:clamp(34px,6vw,60px) 0;margin-top:0}
+
+.art{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:start;margin:8px 0 26px}
+.art svg{width:110px;height:110px}
+.art svg *{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.art svg .r{stroke:var(--rust)}
+.fact{padding:16px 0;border-top:1px dotted var(--rule)}
+.fact b{font:600 22px/1.2 "Cormorant Garamond",serif;display:block;margin-bottom:4px}
+.quote{font:500 clamp(24px,4.5vw,30px)/1.25 "Cormorant Garamond",serif;margin:26px 0 6px;text-wrap:balance}
+.foot{padding:32px 0 48px;text-align:center}
+@media(max-width:600px){.art{grid-template-columns:72px minmax(0,1fr)}.art svg{width:72px;height:72px}}
+</style>
+<style>.sub{font:15px "Courier Prime",monospace;color:var(--rust);margin-top:6px}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="mtop"><span class="tw">Nr. 1 · Sonntag, 6. Dezember 2026</span><span class="tw">Wien, Sonntagsausgabe</span></div>
+  <div class="mrow">
+    <h1>Wiener<br><i>Frühpost</i></h1>
+    <svg class="cup" viewBox="0 0 150 150" role="img" aria-label="Strichzeichnung einer Fabrikhalle mit Sägezahndach und rauchendem Schlot">
+      <path class="st" d="M112 40c-6-8 6-12 0-20s4-12 2-18"/>
+      <path d="M18 118V78l22-16v16l22-16v16l22-16v16l22-16v56"/>
+      <path d="M106 118V46h14v72"/>
+      <line x1="10" y1="118" x2="140" y2="118"/>
+      <path d="M30 100h12M54 100h12M78 100h12" opacity=".6"/>
+    </svg>
+  </div>
+  <p class="greet">Guten Morgen, Wilfried. Die erste echte Frühpost: eine Woche, in der Zentralbanken wieder an der Zinsschraube drehen, Spanien die Regierung wechselt und die Frage, wer die Fabriken der Welt besitzt, wichtiger wird als die, wer die Zölle erhebt.</p>
+</header>
+</div>
+
+<div class="wrap">
+<section class="sec">
+  <div class="kick"><span class="num">I.</span><span class="tw">Wochenrückblick</span></div>
+  <h2>Die Woche, in der das Geld teurer wurde</h2>
+  <ul class="items">
+    <li><b>Geldpolitik:</b> Die Märkte rechnen fest mit einer Fed-Erhöhung am Mittwoch, obwohl die US-Wirtschaft im November 6.000 Stellen verlor. Die zehnjährige US-Rendite schloss die Woche bei rund 5 %, der Nasdaq fiel am Freitag um 2,4 %, gezogen von einem Ausverkauf bei KI-Werten. In Europa gilt eine EZB-Erhöhung am 17. Dezember als fast sicher.</li>
+    <li><b>Handel:</b> Washington schlägt Zölle gegen 14 Volkswirtschaften vor, Vietnam trifft es mit bis zu 35 % härter als China. Die Logik verschiebt sich vom Herkunftsland zur Eigentümerkette.</li>
+    <li><b>Sanktionen:</b> Das 22. EU-Paket gegen Russland zielt auf Finanzdienste und Energie, erstmals auch auf Strom. Die Außenminister beraten am 14. Dezember.</li>
+    <li><b>Spanien:</b> Nach dem Wahlsieg der Volkspartei am 29. November verhandelt Alberto Núñez Feijóo mit Vox über seine Wahl zum Regierungschef. Mehr dazu im spanischen Teil.</li>
+    <li><b>Nahost und Rohstoffe:</b> Israel meldet die Tötung des Hamas-Militärchefs; in Pakistan stoppte Barrick nach einem tödlichen Angriff die Arbeit in der Kupfer-Gold-Mine Reko Diq.</li>
+  </ul>
+  <table class="cal">
+    <tr><td>Mi 9.12.</td><td>Fed-Entscheidung</td></tr>
+    <tr><td>Do 10.12.</td><td>US-Verbraucherpreise</td></tr>
+    <tr><td>Mo 14.12.</td><td>EU-Außenministerrat zum Sanktionspaket</td></tr>
+    <tr><td>Do 17.12.</td><td>EZB und Bank of England</td></tr>
+  </table>
+  <p class="src">Quellen: <a href="https://easternherald.com/market/stock-market-today-december-5-2026">Eastern Herald</a> · <a href="https://martyau79.substack.com/p/05dec2026-au79-weekly-market-intelligence">Au79</a> · <a href="https://talkmarkets.com/article/more-rate-hikes-despite-cooling-inflation">TalkMarkets</a> · <a href="https://moderndiplomacy.eu/2026/12/06/end-of-china-plus-one-vietnam-section-301-tariffs/">Modern Diplomacy</a> · <a href="https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/sanctions-update-december-1-2026.html">Steptoe</a> · <a href="https://www.elperiodicodeceuta.es/feijoo-prepara-tres-paquetes-de-reformas-en-vivienda-fiscalidad-y-regeneracion-para-arrancar-el-gobierno-mientras-genova-activa-la-transicion-con-moncloa/">El Periódico de Ceuta</a> · <a href="https://meskerem.net/morning-brief-sunday-december-6-2026/">Reuters/AP via Morning Brief</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">II.</span><span class="tw">Long Read</span></div>
+  <h2>„Frieden durch industrielle Stärke“</h2>
+  <p class="lead">Der Economist widmet seine Ausgabe vom 5. Dezember einer einfachen, unbequemen Frage: Was passiert, wenn ein Land fast alles herstellt? Die These der Titelgeschichte: Chinas Vorsprung in der Industrie, besonders bei Robotern, könnte sich in militärische Überlegenheit übersetzen. Ein Jahrzehnt Handelskrieg habe Chinas Fabriken kaum gebremst. Die Antwort des Blatts: Amerika und seine Verbündeten in Europa und Asien könnten China gemeinsam noch immer überproduzieren, wenn sie eine verlässliche gemeinsame Lieferkette aufbauen.</p>
+  <p class="why">Warum es sich lohnt: Das ist im Kern ein wirtschaftshistorisches Argument. Industriekapazität als Machtfrage kennt man aus den Rüstungswettläufen vor 1914 und aus dem „Arsenal der Demokratie“ 1941. Unter „Forschung“ in der App liegen zwei Aufsätze dazu, wann Schutz und Industriepolitik tatsächlich Kapazität aufbauen.</p>
+  <p class="src">Quellen: <a href="https://intellicurious.com/2026/12/03/the-economist-magazine-december-5-2026/">Zusammenfassung der Ausgabe</a> · <a href="https://www.economist.com/printedition">The Economist, Printausgabe</a></p>
+</section>
+</div>
+
+<section class="heart">
+<div class="wrap">
+  <div class="kick"><span class="num">III.</span><span class="tw">Kultur, Musik &amp; Film</span></div>
+  <h2>Die Woche in Wien</h2>
+  <table class="cal">
+    <tr><td>Mo 7.12., 20:00</td><td><b>Onegin</b> an der Staatsoper. John Crankos Ballett, eines der großen Handlungsballette des 20. Jahrhunderts.</td></tr>
+    <tr><td>So 13.12., 15:30</td><td><b>Orchester Wiener Akademie</b> unter Martin Haselböck im Großen Musikvereinssaal: Emilie Mayers Klavierkonzert mit David Kadouch am Hammerklavier, dazu Haydns „Paukenschlag“. Emilie Mayer wird gerade wiederentdeckt, ein schöner Anlass, sie live zu hören.</td></tr>
+    <tr><td>So 13.12., 18:00</td><td><b>La Bohème</b> an der Staatsoper, die Weihnachtsoper schlechthin, denn sie spielt am Heiligen Abend.</td></tr>
+    <tr><td>Sa/So 12./13.12.</td><td><b>Wiener Philharmoniker</b>, 4. Abonnementkonzert im Musikverein.</td></tr>
+  </table>
+  <h3>Neu im Kino</h3>
+  <ul class="items">
+    <li><b>Leica – Ein Jahrhundert in Bildern</b> (ab 10.12.): Dokumentarfilm über die Kamera, die den modernen Fotojournalismus geprägt hat. Für jemanden, der in Archiven arbeitet, der interessanteste Start der Woche.</li>
+    <li><b>Lieblingsmenschen</b> (ab 10.12.): Eine Seniorin braucht einen jungen Mitbewohner, um nicht ins Heim zu müssen. Wohnungsnot als Freundschaftsgeschichte.</li>
+    <li><b>Vorausschau:</b> Am 17.12. startet „Dune: Part Three“, der große Kinoabend vor Weihnachten.</li>
+  </ul>
+  <p class="src">Quellen: <a href="https://www.wiener-staatsoper.at/kalender/2026/dezember/">Wiener Staatsoper</a> · <a href="https://www.viennaconcerts.com/deutsch/monat/Musikverein_und_Konzerthaus/Wiener_Musikverein/Dezember_2026/2026/12">Musikverein-Spielplan</a> · <a href="https://www.wienerphilharmoniker.at/de/konzerte">Wiener Philharmoniker</a> · <a href="https://cineplexx.at/film?category=upcoming&amp;date=all">Cineplexx</a> · <a href="https://www.film.at/demnaechst-im-kino">film.at</a> · <a href="https://www.constantinfilm.at/coming-soon">Constantin Film</a></p>
+</div>
+</section>
+
+<div class="wrap">
+<section class="sec">
+  <div class="kick"><span class="num">IV.</span><span class="tw">Bücher</span></div>
+  <h2>Zwei Bücher über die Wurzeln des Kapitalismus</h2>
+  <ul class="items">
+    <li><b>Sven Beckert, „Kapitalismus“</b> (Rowohlt): Die große globale Geschichte des Kapitalismus vom Autor von „King Cotton“, nominiert für den Deutschen Wirtschaftsbuchpreis 2026. Handelsnetzwerke, Plantagen, Industrialisierung: das Buch, über das man im Fach diesen Winter reden wird.</li>
+    <li><b>Christian Schüle, „Die Jagd nach der Muskatnuss“</b>: Wie im Goldenen Zeitalter der Niederlande aus Gewürzhandel moderner Kapitalismus wurde. Leichter, erzählerischer, ein gutes Geschenkbuch.</li>
+  </ul>
+  <p class="src">Quellen: <a href="https://www.rowohlt.de/magazin/empfehlungen/top-10-politische-sachbuecher-bestseller">Rowohlt</a> · <a href="https://buchrezensionen-online.de/index.php/beitragskategorien/sachbuecher">buchrezensionen-online.de</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">V.</span><span class="tw">En español</span></div>
+  <h2>Feijóo y el millón de viviendas</h2>
+  <p class="hand">Feijóo promete un millón de viviendas en cuatro años. Los expertos dicen: faltan albañiles.</p>
+  <p class="lead">Spaniens designierter Regierungschef will mit drei Reformpaketen starten: niedrigere Mehrwertsteuer auf die erste Wohnung für unter 40-Jährige, staatliche Bürgschaften für Hypotheken bis 100 % und Änderungen bei der Einkommensteuer. Im Wahlkampf hatte er über eine Million neue Wohnungen in vier Jahren versprochen. Fachleute halten das für unerreichbar: Es müssten täglich rund 961 Baustarts sein, und es fehlen die Bauarbeiter.</p>
+  <p class="why">Warum es zählt: Der Economist sieht im Wohnungsmangel einen Grund, warum die Sozialisten die Macht verloren haben. Auch in Wien ist Wohnen wieder die soziale Frage. Spanien wird zum Testfall, ob eine Regierung mit mehr Kredit statt mehr Bauland Erfolg haben kann.</p>
+  <p class="src">Quellen: <a href="https://www.que.es/2026/12/01/reformas-feijoo-vivienda-fiscalidad-regeneracion/">Qué!</a> · <a href="https://www.infobae.com/espana/2026/12/02/el-millon-de-viviendas-que-promete-el-pp-en-cuatro-anos-es-inalcanzable-habria-que-iniciar-961-casas-al-dia-y-faltan-albaniles/">Infobae España</a> · <a href="https://www.infobae.com/espana/2026/12/05/los-desafios-que-feijoo-debera-afrontar-una-vez-llegue-a-la-moncloa-la-crisis-de-la-vivienda-un-gasto-publico-disparado-y-la-tension-con-marruecos-eeuu-e-israel/">Infobae España</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">VI.</span><span class="tw">Zwei Räder</span></div>
+  <h2>Eine Woche für die Garage</h2>
+  <table class="cal">
+    <tr><td>Mo 7.12.</td><td>teils sonnig, 1° / −2°</td></tr>
+    <tr><td>Di 8.12.</td><td>leichter Regen oder Schneeregen, um 3°</td></tr>
+    <tr><td>Mi–Do</td><td>Regen</td></tr>
+    <tr><td>Fr 11.12.</td><td>stark bewölkt</td></tr>
+  </table>
+  <p>Klare Ansage: Diese Woche bleiben Vespa und Brixton stehen. Nachtfrost, nasse Straßen, Streusalz. Der beste Moment, die Batterie ans Erhaltungsladegerät zu hängen und den Tank für den Winter vollzumachen, damit kein Rost entsteht.</p>
+  <p><b>Brixton:</b> Die Felsberg 125 steht weiter im Programm 2026. Auf der EICMA-Neuheitenschau 2026 war Brixton nicht unter den großen Namen. Zur Erinnerung, warum die Marke so gut zu dir passt: Sie gehört zur KSR Group aus Gedersdorf bei Krems, ist also ein niederösterreichisches Motorrad mit Londoner Namen.</p>
+  <p class="src">Quellen: <a href="https://www.wetter.com/wetter_aktuell/wettervorhersage/16_tagesvorhersage/oesterreich/wien/ATAT10678.html">wetter.com</a> · <a href="https://wetter.tv/de-AT/p14/wien">wetter.tv</a> · <a href="https://www.brixton-motorcycles.com/de_AT/models/felsberg-125/">Brixton Motorcycles</a> · <a href="https://de.wikipedia.org/wiki/Brixton_Motorcycles">Wikipedia</a> · <a href="https://www.1000ps.com/en-us/article/3014961/eicma-2026-all-new-bikes-for-2027-at-a-glance">1000PS</a></p>
+</section>
+
+<section class="sec">
+  <div class="kick"><span class="num">VII.</span><span class="tw">Fundstücke &amp; Angebote</span></div>
+  <h2>Leder für den nächsten Frühling</h2>
+  <table class="cal">
+    <tr><td>199,95 €</td><td><b>Held Brixham Lederjacke</b> schwarz/rot bei Polo, statt 399,95 €. Klassischer Racer-Schnitt. <a href="https://www.polo-motorrad.com/de-at/motorradbekleidung/motorradjacken-held">Polo</a></td></tr>
+    <tr><td>249,95 €</td><td><b>Held Hot Rock Lederjacke</b> braun bei Polo, statt 499,95 €. Am nächsten am Steve-McQueen-Look. <a href="https://www.polo-motorrad.com/de-at/motorradbekleidung/motorradjacken-held">Polo</a></td></tr>
+    <tr><td>239,97 €</td><td><b>Held Morgan Lederjacke</b> bei Louis Österreich, statt 369,95 €. <a href="https://www.louis.at/de/katalog/motorrad-lederjacken">Louis</a></td></tr>
+    <tr><td>bis −50 %</td><td><b>Biltwell Outlet:</b> Helme wie Gringo und Bonanza. Achtung: US-Händler, Versand und Zoll nach Österreich kommen dazu. <a href="https://www.biltwellinc.com/">Biltwell</a></td></tr>
+  </table>
+  <p class="hand">Preise laut Händlerseite; vor dem Kauf Größe und Verfügbarkeit prüfen.</p>
+</section>
+</div>
+
+<section class="heart">
+<div class="wrap">
+  <div class="kick"><span class="num">VIII.</span><span class="tw">Fundstück aus der Finanzgeschichte</span></div>
+  <h2>Zehntausend Kronen für einen Schilling</h2>
+  <p>Vor gut hundert Jahren, am 1. Jänner 1925, bekam Österreich den Schilling. Getauscht wurde im Verhältnis 1 zu 10.000: Wer zehntausend Kronen hatte, besaß danach einen Schilling. Vorausgegangen war eine Hyperinflation, die erst mit der Genfer Sanierung von 1922 und einer Völkerbundanleihe gestoppt wurde.</p>
+  <p class="why">Für die Rahlgasse: Das ist die perfekte österreichische Fallstudie. Thomas Sargent hat genau diesen Fall in „The Ends of Four Big Inflations“ untersucht. Die Inflation endete nicht durch langsames Bremsen, sondern über Nacht, als der Staat glaubwürdig die Regeln änderte. Der Aufsatz liegt in der App unter „Forschung“.</p>
+  <p class="quote">Bis Montag um neun.</p>
+</div>
+</section>
+
+<div class="wrap foot">
+  <p class="hand">Einen schönen Sonntag.</p>
+  <p class="tw">Wiener Frühpost · persönliche Ausgabe für Wilfried Kisling</p>
+</div>
+
+</body>
+</html>
