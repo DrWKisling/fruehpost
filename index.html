@@ -57,6 +57,8 @@ nav button[aria-selected=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cu
 #inst p{margin:0}
 .toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:14px "Courier Prime",monospace;padding:10px 14px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
+.ptr{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 6px);text-align:center;font:13px "Courier Prime",monospace;color:var(--ink);opacity:0;transform:translateY(-20px);transition:opacity .15s,transform .15s;pointer-events:none;z-index:5}
+.ptr.on{opacity:1;transform:none}
 </style>
 <section class="view" id="v-post" role="tabpanel">
   <div id="reader" hidden>
@@ -123,6 +125,7 @@ nav button[aria-selected=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cu
   <button role="tab" aria-selected="false" data-v="v-quellen">Quellen</button>
 </nav>
 <div class="toast" id="toast" role="status"></div>
+<div class="ptr" id="ptr" aria-hidden="true">↓ Loslassen zum Aktualisieren</div>
 
 <script>
 {
@@ -130,7 +133,7 @@ const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const M=["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],W=["So","Mo","Di","Mi","Do","Fr","Sa"];
 const day=d=>{const [y,m,dd]=d.split('-').map(Number);return W[new Date(y,m-1,dd).getDay()]+' '+dd+'.'+m+'.'};
-const bust='v='+Date.now();
+let bust='v='+Date.now();
 const get=async f=>{try{const r=await fetch(f+'?'+bust,{cache:'no-store'});return r.ok?await r.json():[]}catch(e){return []}};
 let ISS=[],PAP=[],SRC=[],cur=null,mode='heute';
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)};
@@ -179,7 +182,29 @@ $('sq').addEventListener('input',drawSources);$('styp').addEventListener('input'
 const standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
 if(!standalone&&/iPhone|iPad/.test(navigator.userAgent))$('inst').hidden=false;
 
+let last=0;
+const refresh=async(manual)=>{
+  bust='v='+Date.now();last=Date.now();
+  const keep=cur;
+  [ISS,PAP,SRC]=await Promise.all([get('data/ausgaben.json'),get('data/forschung.json'),get('data/quellen.json')]);
+  const newest=[...ISS].sort((a,b)=>b.d.localeCompare(a.d)||String(b.nr).localeCompare(String(a.nr)))[0];
+  const reading=!$('reader').hidden;
+  drawPapers();drawSources();
+  if(!keep||!reading||(newest&&newest.f!==keep.f&&manual!=='same')){drawIssues()}
+  else{const h=$('issues').innerHTML;drawIssues();open(ISS.find(i=>i.f===keep.f)||newest)}
+  if(manual===true)toast('Aktualisiert');
+};
+const pull=(scroller,target)=>{let y0=null,armed=false;
+  target.addEventListener('touchstart',e=>{y0=(scroller.scrollTop<=0)?e.touches[0].clientY:null;armed=false},{passive:true});
+  target.addEventListener('touchmove',e=>{if(y0===null)return;const dy=e.touches[0].clientY-y0;armed=dy>80;$('ptr').classList.toggle('on',dy>30)},{passive:true});
+  target.addEventListener('touchend',()=>{$('ptr').classList.remove('on');if(armed){armed=false;refresh(true)}y0=null},{passive:true});
+};
+for(const v of document.querySelectorAll('.view'))pull(v,v);
+$('frame').addEventListener('load',()=>{try{const d=$('frame').contentDocument;pull(d.scrollingElement||d.documentElement,d)}catch(e){}});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-last>60000)refresh(false)});
+
 (async()=>{
+  last=Date.now();
   [ISS,PAP,SRC]=await Promise.all([get('data/ausgaben.json'),get('data/forschung.json'),get('data/quellen.json')]);
   drawIssues();drawPapers();drawSources();
   const h=location.hash.slice(1);if(['forschung','quellen'].includes(h))show('v-'+h);
