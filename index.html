@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frühpost</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Frühpost">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191714" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Courier+Prime&display=swap">
+<style>
+/* VOICE: die Frühpost als Gegenstand – ruhig, klassisch, ein Ding zum Aufschlagen
+   IDEA: eine kleine Zeitung mit drei Registern: Ausgabe, Forschung, Quellen
+   PICTURE: die heutige Ausgabe füllt den Bildschirm; unten drei Reiter in Schreibmaschine
+   COLOUR and TYPE: Briefpapierweiß, Tinte, Kupferrot · Cormorant, Source Serif, Courier
+   LAYOUT: Vollbild-App, feste Reiterleiste unten, Inhalte scrollen darüber */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#191714);--ink:light-dark(#1f1b17,#ece4d6);--rule:light-dark(#dddad3,#3a342d);--cu:light-dark(#b25a2e,#e3925f);--card:light-dark(#f2f1ec,#221f1b)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow:hidden}
+.tw{font:14px/1.5 "Courier Prime",ui-monospace,monospace;color:var(--cu)}
+h1{font:500 clamp(38px,9vw,56px)/1 "Cormorant Garamond",Georgia,serif;margin:6px 0 14px}
+h2{font:600 24px/1.15 "Cormorant Garamond",Georgia,serif;margin:28px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
+a{color:var(--cu);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--cu);outline-offset:2px}
+.view{position:fixed;inset:0 0 calc(62px + env(safe-area-inset-bottom)) 0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-top:env(safe-area-inset-top)}
+.view[hidden]{display:none}
+.wrap{max-width:720px;margin:0 auto;padding:28px max(5vw,18px) 40px}
+#reader:not([hidden]){height:100%;display:flex;flex-direction:column}
+#frame{width:100%;flex:1;border:0;display:block;background:var(--bg)}
+nav{position:fixed;left:0;right:0;bottom:0;height:calc(62px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);background:var(--bg)}
+nav button{font:15px "Courier Prime",monospace;color:var(--ink);min-height:44px}
+nav button[aria-selected=true]{color:var(--cu);box-shadow:inset 0 2px 0 var(--cu)}
+.row{display:grid;grid-template-columns:6em minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px dotted var(--rule);width:100%;text-align:left}
+.row b{font-weight:600}
+.row p{margin:2px 0 0}
+.back{padding:10px max(5vw,18px);border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:10px}
+.back button{font:15px "Courier Prime",monospace;color:var(--cu);min-height:36px}
+.paper{padding:16px 0;border-bottom:1px dotted var(--rule)}
+.paper .t{font-weight:600}
+.paper p{margin:4px 0}
+.f{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.f input,.f select{font:16px "Courier Prime",monospace;min-height:44px;padding:8px 12px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:2px;flex:1 1 180px}
+.src{padding:12px 0;border-bottom:1px dotted var(--rule)}
+.src p{margin:2px 0}
+.k{display:flex;flex-wrap:wrap;gap:24px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:10px 0;margin-bottom:6px}
+.k b{display:block;font:600 28px/1 "Cormorant Garamond",serif}
+#inst{background:var(--card);padding:14px 16px;margin:0 0 18px}
+#inst p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="view" id="v-post" role="tabpanel">
+  <div id="reader" hidden>
+    <div class="back"><button id="toList" type="button">← Alle Ausgaben</button><span class="tw" id="rTitle"></span></div>
+    <iframe id="frame" title="Ausgabe"></iframe>
+  </div>
+  <div id="list" class="wrap">
+    <span class="tw">Wiener Frühpost</span>
+    <h1>Alle Ausgaben</h1>
+    <div id="inst" hidden><p class="tw">Tipp fürs iPhone: In Safari unten auf „Teilen“ tippen, dann „Zum Home-Bildschirm“. Danach öffnet sich die Frühpost wie eine App.</p></div>
+    <div id="issues"></div>
+  </div>
+</section>
+
+<section class="view" id="v-forschung" role="tabpanel" hidden>
+  <div class="wrap">
+    <span class="tw">Die wissenschaftliche Grundlage zu den Themen der Frühpost</span>
+    <h1>Forschung</h1>
+    <div class="f"><input id="pq" type="search" placeholder="Suche: Autor, Titel, Thema" aria-label="Forschung durchsuchen"></div>
+    <div id="papers"></div>
+  </div>
+</section>
+
+<section class="view" id="v-quellen" role="tabpanel" hidden>
+  <div class="wrap">
+    <span class="tw">Jede Quelle jeder Ausgabe</span>
+    <h1>Quellen</h1>
+    <div class="f">
+      <input id="sq" type="search" placeholder="Suche: Medium, Titel, Meldung" aria-label="Quellen durchsuchen">
+      <select id="styp" aria-label="Quellentyp"><option value="">Alle Typen</option><option>Primär</option><option>Agentur</option><option>Presse</option><option>Sekundär</option></select>
+    </div>
+    <div class="k" id="kpi"></div>
+    <div id="sources"></div>
+  </div>
+</section>
+
+<nav role="tablist">
+  <button role="tab" id="t-post" aria-selected="true" data-v="v-post">Frühpost</button>
+  <button role="tab" id="t-forschung" aria-selected="false" data-v="v-forschung">Forschung</button>
+  <button role="tab" id="t-quellen" aria-selected="false" data-v="v-quellen">Quellen</button>
+</nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],W=["So","Mo","Di","Mi","Do","Fr","Sa"];
+const day=d=>{const [y,m,dd]=d.split('-').map(Number);return W[new Date(y,m-1,dd).getDay()]+' '+dd+'.'+m+'.'};
+const get=async f=>{try{const r=await fetch(f,{cache:'no-cache'});return r.ok?await r.json():[]}catch(e){return []}};
+let ISS=[],PAP=[],SRC=[];
+
+const show=v=>{for(const b of document.querySelectorAll('nav button')){const on=b.dataset.v===v;b.setAttribute('aria-selected',on);$(b.dataset.v).hidden=!on}
+  if(location.hash!=='#'+v.slice(2))history.replaceState(null,'','#'+v.slice(2))};
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
+
+const open=i=>{$('frame').src=i.f;$('rTitle').textContent=day(i.d)+' · Nr. '+i.nr;$('list').hidden=true;$('reader').hidden=false};
+$('toList').addEventListener('click',()=>{$('reader').hidden=true;$('list').hidden=false});
+
+const drawIssues=()=>{
+  const xs=[...ISS].sort((a,b)=>b.d.localeCompare(a.d));let h='',cur='';
+  xs.forEach((i,n)=>{const [y,m]=i.d.split('-');const g=M[+m-1]+' '+y;if(g!==cur){h+='<h2>'+esc(g)+'</h2>';cur=g}
+    h+='<button class="row" type="button" data-n="'+n+'"><span class="tw">'+esc(day(i.d))+'<br>Nr. '+esc(i.nr)+'</span><span><b>'+esc(i.t)+'</b><p>'+esc(i.s)+'</p></span></button>'});
+  $('issues').innerHTML=h||'<p class="tw">Noch keine Ausgabe.</p>';
+  $('issues').querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>open(xs[+b.dataset.n])));
+  if(xs.length)open(xs[0]);
+};
+
+const drawPapers=()=>{
+  const k=$('pq').value.trim().toLowerCase();
+  const xs=PAP.filter(p=>!k||(p.a+' '+p.t+' '+p.thema+' '+p.z).toLowerCase().includes(k));
+  const themes=[...new Set(xs.map(p=>p.thema))];
+  $('papers').innerHTML=themes.map(t=>'<h2>'+esc(t)+'</h2>'+xs.filter(p=>p.thema===t).sort((a,b)=>b.j-a.j).map(p=>'<div class="paper"><p class="t">'+esc(p.t)+'</p><p class="tw">'+esc(p.a)+' · '+esc(p.j)+' · '+esc(p.z)+'</p><p>'+esc(p.w)+'</p><p class="tw">Aus der Frühpost Nr. '+esc(p.nr)+' · <a href="'+esc(p.u)+'">finden</a></p></div>').join('')).join('')||'<p class="tw">Nichts gefunden.</p>';
+};
+
+const drawSources=()=>{
+  const k=$('sq').value.trim().toLowerCase(),t=$('styp').value;
+  const xs=SRC.filter(s=>(!t||s.typ===t)&&(!k||(s.m+' '+s.med+' '+s.tit+' '+s.rub).toLowerCase().includes(k))).sort((a,b)=>b.d.localeCompare(a.d));
+  const c=x=>xs.filter(s=>s.typ===x).length;
+  $('kpi').innerHTML=[['Quellen',xs.length],['Primär',c('Primär')],['Agentur',c('Agentur')],['Presse',c('Presse')],['Sekundär',c('Sekundär')]].map(([l,v])=>'<div><b>'+v+'</b><span class="tw">'+l+'</span></div>').join('');
+  $('sources').innerHTML=xs.map(s=>'<div class="src"><p class="tw">'+esc(day(s.d))+' · Nr. '+esc(s.nr)+' · '+esc(s.rub)+' · '+esc(s.typ)+'</p><p>'+esc(s.m)+'</p><p>'+esc(s.med)+': <a href="'+esc(s.u)+'">'+esc(s.tit)+'</a></p></div>').join('')||'<p class="tw">Nichts gefunden.</p>';
+};
+$('pq').addEventListener('input',drawPapers);$('sq').addEventListener('input',drawSources);$('styp').addEventListener('input',drawSources);
+
+const standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
+if(!standalone&&/iPhone|iPad/.test(navigator.userAgent))$('inst').hidden=false;
+
+(async()=>{
+  [ISS,PAP,SRC]=await Promise.all([get('data/ausgaben.json'),get('data/forschung.json'),get('data/quellen.json')]);
+  drawIssues();drawPapers();drawSources();
+  const h=location.hash.slice(1);if(['forschung','quellen'].includes(h))show('v-'+h);
+})();
+
+if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+}
+</script>
+</body>
+</html>
