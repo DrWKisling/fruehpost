@@ -47,7 +47,7 @@ nav button[aria-selected=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cu
 .bar .home{display:flex;align-items:center;gap:8px;min-height:44px;padding-right:6px}
 .bar .home img{width:34px;height:34px;border-radius:8px}
 .bar .home span{font:600 19px/1 "Cormorant Garamond",serif}
-.bar .meta{flex:1;text-align:right;font:13px/1.3 "Courier Prime",monospace}
+.bar .meta{flex:1;text-align:right;font:13px/1.3 "Courier Prime",monospace;white-space:nowrap}
 .bar .share{font:13px "Courier Prime",monospace;border:1px solid var(--ink);border-radius:2px;padding:6px 10px;min-height:36px}
 #frame{width:100%;flex:1;border:0;display:block;background:var(--bg)}
 .row{display:grid;grid-template-columns:6em minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px dotted var(--rule);width:100%;text-align:left}
@@ -144,7 +144,7 @@ const show=v=>{for(const b of document.querySelectorAll('nav button')){const on=
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
 
 const open=i=>{cur=i;$('frame').src=i.f+'?'+bust;$('rTitle').textContent=day(i.d)+' · Nr. '+i.nr;$('list').hidden=true;$('reader').hidden=false};
-$('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent=day(cur.d)+' · Nr. '+cur.nr+' · '+min+' Min.';
+$('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent='Nr. '+cur.nr+' · '+min+' Min.';
   for(const a of $('frame').contentDocument.querySelectorAll('a[href="#forschung"]'))a.addEventListener('click',e=>{e.preventDefault();show('v-forschung')})}catch(e){}});
 $('toList').addEventListener('click',()=>{$('reader').hidden=true;$('list').hidden=false});
 $('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;const data={title:'Wiener Frühpost · Nr. '+cur.nr,text:cur.t,url};
