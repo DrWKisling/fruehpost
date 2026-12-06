@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Frühpost">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#191714" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -20,7 +20,7 @@
    PICTURE: die heutige Ausgabe füllt den Bildschirm; unten drei Reiter in Schreibmaschine
    COLOUR and TYPE: Briefpapierweiß, Tinte, Kupferrot · Cormorant, Source Serif, Courier
    LAYOUT: Vollbild-App, feste Reiterleiste unten, Inhalte scrollen darüber */
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#191714);--ink:light-dark(#1f1b17,#ece4d6);--rule:light-dark(#dddad3,#3a342d);--cu:light-dark(#b25a2e,#e3925f);--card:light-dark(#f2f1ec,#221f1b)}
+:root{color-scheme:light dark;--bg:light-dark(#f3f1ec,#191714);--ink:light-dark(#1f1b17,#ece4d6);--rule:light-dark(#d6d2c9,#3a342d);--cu:light-dark(#b25a2e,#e3925f);--card:light-dark(#e9e6df,#221f1b)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow:hidden}
@@ -65,8 +65,9 @@ nav button[aria-selected=true]{color:var(--cu);box-shadow:inset 0 2px 0 var(--cu
     <iframe id="frame" title="Ausgabe"></iframe>
   </div>
   <div id="list" class="wrap">
-    <span class="tw">Wiener Frühpost</span>
+    <span class="tw">Wiener Frühpost · Nachrichten zur Melange</span>
     <h1>Alle Ausgaben</h1>
+    <p class="tw">Herausgegeben von Wilfried Kisling, Wien</p>
     <div id="inst" hidden><p class="tw">Tipp fürs iPhone: In Safari unten auf „Teilen“ tippen, dann „Zum Home-Bildschirm“. Danach öffnet sich die Frühpost wie eine App.</p></div>
     <div id="issues"></div>
   </div>
