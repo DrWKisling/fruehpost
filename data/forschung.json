@@ -1,90 +1,118 @@
 [
  {
+  "rub": "Das große Welttheater",
+  "thema": "Handel & Zölle",
+  "frage": "Zahlen am Ende die anderen Länder die Zölle?",
+  "befund": "Nein, meistens nicht. Die Studien zum Handelskrieg 2018/19 zeigen, dass die US-Zölle fast vollständig von amerikanischen Importeuren und Konsumenten getragen wurden. Die Preise der ausländischen Lieferanten sanken kaum.",
+  "lit": [
+   {
+    "a": "Mary Amiti, Stephen J. Redding, David E. Weinstein",
+    "j": 2019,
+    "t": "The Impact of the 2018 Tariffs on Prices and Welfare",
+    "z": "Journal of Economic Perspectives",
+    "u": "https://scholar.google.com/scholar?q=Amiti+Redding+Weinstein+2019+Impact+of+the+2018+Tariffs"
+   },
+   {
+    "a": "Pablo D. Fajgelbaum, Pinelopi K. Goldberg, Patrick J. Kennedy, Amit K. Khandelwal",
+    "j": 2020,
+    "t": "The Return to Protectionism",
+    "z": "Quarterly Journal of Economics",
+    "u": "https://scholar.google.com/scholar?q=Fajgelbaum+Goldberg+2020+The+Return+to+Protectionism"
+   }
+  ],
   "d": "2026-12-06",
-  "nr": "1",
+  "nr": "1"
+ },
+ {
+  "rub": "Das große Welttheater",
   "thema": "Industriepolitik",
-  "a": "Réka Juhász",
-  "j": 2018,
-  "t": "Temporary Protection and Technology Adoption: Evidence from the Napoleonic Blockade",
-  "z": "American Economic Review 108(11)",
-  "w": "Nutzt die Kontinentalsperre als natürliches Experiment: Französische Regionen, die vom britischen Handel abgeschirmt waren, bauten mehr mechanische Baumwollspinnerei auf, mit Folgen bis weit ins 19. Jahrhundert. Die historische Grundlage für die Frage, ob Schutz Industriekapazität schaffen kann.",
-  "u": "https://www.aeaweb.org/doi/10.1257/aer.20151730"
+  "frage": "Kann Abschottung eine Industrie aufbauen?",
+  "befund": "Manchmal, und dann dauerhaft. Als Napoleons Kontinentalsperre Teile Frankreichs vom britischen Handel abschnitt, entstand dort mehr mechanische Baumwollspinnerei, mit Folgen bis weit ins 19. Jahrhundert. Die neuere Forschung sieht Industriepolitik differenzierter als das alte Urteil „funktioniert nie“.",
+  "lit": [
+   {
+    "a": "Réka Juhász",
+    "j": 2018,
+    "t": "Temporary Protection and Technology Adoption: Evidence from the Napoleonic Blockade",
+    "z": "American Economic Review 108(11)",
+    "u": "https://www.aeaweb.org/doi/10.1257/aer.20151730"
+   },
+   {
+    "a": "Réka Juhász, Nathan Lane, Dani Rodrik",
+    "j": 2024,
+    "t": "The New Economics of Industrial Policy",
+    "z": "Annual Review of Economics",
+    "u": "https://scholar.google.com/scholar?q=Juh%C3%A1sz+Lane+Rodrik+The+New+Economics+of+Industrial+Policy"
+   }
+  ],
+  "d": "2026-12-06",
+  "nr": "1"
  },
  {
-  "d": "2026-12-06",
-  "nr": "1",
-  "thema": "Industriepolitik",
-  "a": "Réka Juhász, Nathan Lane, Dani Rodrik",
-  "j": 2024,
-  "t": "The New Economics of Industrial Policy",
-  "z": "Annual Review of Economics",
-  "w": "Überblick über die neue empirische Forschung zur Industriepolitik und warum ältere Urteile („funktioniert nie“) zu pauschal waren. Liefert den Rahmen für die Economist-These, der Westen müsse gemeinsam Kapazität aufbauen.",
-  "u": "https://scholar.google.com/scholar?q=Juh%C3%A1sz+Lane+Rodrik+The+New+Economics+of+Industrial+Policy"
- },
- {
-  "d": "2026-12-06",
-  "nr": "Probe",
-  "thema": "Handel & Zölle",
-  "a": "Douglas A. Irwin",
-  "j": 1998,
-  "t": "The Smoot-Hawley Tariff: A Quantitative Assessment",
-  "z": "Review of Economics and Statistics",
-  "w": "Schätzt, wie stark der US-Zoll von 1930 den Handel tatsächlich gedrückt hat, und trennt seine Wirkung von der Deflation der Depression. Der Klassiker für jede historische Einordnung heutiger Zollmauern.",
-  "u": "https://www.google.com/search?q=Irwin+1998+Smoot-Hawley+Tariff+Quantitative+Assessment"
- },
- {
-  "d": "2026-12-06",
-  "nr": "Probe",
-  "thema": "Handel & Zölle",
-  "a": "Mary Amiti, Stephen J. Redding, David E. Weinstein",
-  "j": 2019,
-  "t": "The Impact of the 2018 Tariffs on Prices and Welfare",
-  "z": "Journal of Economic Perspectives",
-  "w": "Zeigt, dass die US-Zölle von 2018 fast vollständig von amerikanischen Importeuren und Konsumenten getragen wurden. Grundlage für die Frage, wer die neuen Zölle bezahlt.",
-  "u": "https://www.google.com/search?q=Amiti+Redding+Weinstein+2019+Impact+of+the+2018+Tariffs"
- },
- {
-  "d": "2026-12-06",
-  "nr": "Probe",
-  "thema": "Handel & Zölle",
-  "a": "Pablo D. Fajgelbaum, Pinelopi K. Goldberg, Patrick J. Kennedy, Amit K. Khandelwal",
-  "j": 2020,
-  "t": "The Return to Protectionism",
-  "z": "Quarterly Journal of Economics",
-  "w": "Misst Preis- und Wohlfahrtseffekte des Handelskriegs 2018/19 einschließlich der Vergeltungszölle. Hilft zu verstehen, wie Lieferketten auf Zölle ausweichen.",
-  "u": "https://www.google.com/search?q=Fajgelbaum+Goldberg+2020+The+Return+to+Protectionism"
- },
- {
-  "d": "2026-12-06",
-  "nr": "Probe",
+  "rub": "Das große Welttheater",
   "thema": "Sanktionen",
-  "a": "Gabriel Felbermayr, Aleksandra Kirilakha, Constantinos Syropoulos, Erdal Yalcin, Yoto V. Yotov",
-  "j": 2020,
-  "t": "The Global Sanctions Data Base",
-  "z": "European Economic Review",
-  "w": "Stellt eine umfassende Datenbank aller Wirtschaftssanktionen seit 1950 vor. Ausgangspunkt, um die EU-Pakete gegen Russland historisch einzuordnen.",
-  "u": "https://www.google.com/search?q=Felbermayr+2020+Global+Sanctions+Data+Base"
+  "frage": "Wirken Wirtschaftssanktionen?",
+  "befund": "Sanktionen haben seit 1950 stark zugenommen. Gemessen an ihren erklärten Zielen ist ihre Bilanz gemischt: Sie treffen die Wirtschaft spürbar, ändern aber seltener das Verhalten von Regierungen.",
+  "lit": [
+   {
+    "a": "Gabriel Felbermayr, Aleksandra Kirilakha, Constantinos Syropoulos, Erdal Yalcin, Yoto V. Yotov",
+    "j": 2020,
+    "t": "The Global Sanctions Data Base",
+    "z": "European Economic Review",
+    "u": "https://scholar.google.com/scholar?q=Felbermayr+2020+Global+Sanctions+Data+Base"
+   }
+  ],
+  "d": "2026-12-06",
+  "nr": "1"
  },
  {
-  "d": "2026-12-06",
-  "nr": "Probe",
+  "rub": "Was das Geld macht",
   "thema": "Geldpolitik & Inflation",
-  "a": "Richard Clarida, Jordi Galí, Mark Gertler",
-  "j": 2000,
-  "t": "Monetary Policy Rules and Macroeconomic Stability: Evidence and Some Theory",
-  "z": "Quarterly Journal of Economics",
-  "w": "Vergleicht die Fed vor und nach Volcker und zeigt, warum zu zögerliche Zinsreaktionen die Inflation der 1970er befeuerten. Erklärt, weshalb Zentralbanken heute lieber früh erhöhen.",
-  "u": "https://www.google.com/search?q=Clarida+Gali+Gertler+2000+Monetary+Policy+Rules+and+Macroeconomic+Stability"
+  "frage": "Warum erhöhen Zentralbanken, obwohl die Wirtschaft schwächelt?",
+  "befund": "Weil zu zögerliche Zinsschritte die Inflation verfestigen können. Die Fed reagierte in den 1970ern zu schwach auf steigende Preise; erst unter Volcker, mit Zinsreaktionen stärker als die Inflation selbst, wurde sie wieder stabil.",
+  "lit": [
+   {
+    "a": "Richard Clarida, Jordi Galí, Mark Gertler",
+    "j": 2000,
+    "t": "Monetary Policy Rules and Macroeconomic Stability: Evidence and Some Theory",
+    "z": "Quarterly Journal of Economics",
+    "u": "https://scholar.google.com/scholar?q=Clarida+Gali+Gertler+2000+Monetary+Policy+Rules+and+Macroeconomic+Stability"
+   }
+  ],
+  "d": "2026-12-06",
+  "nr": "1"
  },
  {
+  "rub": "Über'n Tellerrand",
+  "thema": "Wohnen",
+  "frage": "Senken günstigere Kredite die Wohnungspreise?",
+  "befund": "Eher nicht. Wo das Bauen durch Regeln und Bauland begrenzt ist, treiben zusätzliche Nachfrage und billiges Geld vor allem die Preise. Entscheidend ist, ob genug gebaut werden kann.",
+  "lit": [
+   {
+    "a": "Edward Glaeser, Joseph Gyourko",
+    "j": 2018,
+    "t": "The Economic Implications of Housing Supply",
+    "z": "Journal of Economic Perspectives",
+    "u": "https://scholar.google.com/scholar?q=Glaeser+Gyourko+2018+The+Economic+Implications+of+Housing+Supply"
+   }
+  ],
   "d": "2026-12-06",
-  "nr": "Probe",
+  "nr": "1"
+ },
+ {
+  "rub": "Was fürs Gemüt",
   "thema": "Geldpolitik & Inflation",
-  "a": "Thomas J. Sargent",
-  "j": 1982,
-  "t": "The Ends of Four Big Inflations",
-  "z": "In: R. E. Hall (Hg.), Inflation: Causes and Effects, University of Chicago Press",
-  "w": "Untersucht, wie Österreich, Ungarn, Polen und Deutschland ihre Hyperinflationen der 1920er beendeten: durch glaubwürdige Regimewechsel, nicht durch langsames Bremsen. Ideal für den Schulvortrag.",
-  "u": "https://www.google.com/search?q=Sargent+1982+The+Ends+of+Four+Big+Inflations"
+  "frage": "Wie endet eine Hyperinflation?",
+  "befund": "Nicht langsam, sondern über Nacht: Österreich, Ungarn, Polen und Deutschland stoppten ihre Hyperinflationen in den 1920ern, sobald der Staat glaubwürdig die Regeln änderte, mit ausgeglichenem Budget und unabhängiger Notenbank.",
+  "lit": [
+   {
+    "a": "Thomas J. Sargent",
+    "j": 1982,
+    "t": "The Ends of Four Big Inflations",
+    "z": "In: R. E. Hall (Hg.), Inflation: Causes and Effects, University of Chicago Press",
+    "u": "https://scholar.google.com/scholar?q=Sargent+1982+The+Ends+of+Four+Big+Inflations"
+   }
+  ],
+  "d": "2026-12-06",
+  "nr": "1"
  }
 ]
