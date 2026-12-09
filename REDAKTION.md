@@ -12,7 +12,7 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 ## Rhythmus
 
-- Werktags (Mo–Fr) um 7:00 Uhr Wiener Zeit, sonntags um 8:00 Uhr. Samstags keine Ausgabe.
+- Montag bis Freitag um 7:00 Uhr Wiener Zeit, Samstag und Sonntag um 8:00 Uhr. Die Frühpost erscheint jeden Tag.
 - Nummern fortlaufend. Gibt es für das heutige Datum schon einen Eintrag in data/ausgaben.json, wird keine zweite Ausgabe erstellt.
 
 ## Sprache (genauso wichtig wie die Länge)
@@ -45,6 +45,10 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 7. **Über'n Tellerrand** · in English, en español – je eine Meldung, der Satz in der Originalsprache.
 8. **Aus dem Hörsaal** · Wissenschaft – 2 spannende neue Entdeckungen aus der internationalen Forschung (Nature, Science, große Universitäten), dazu 1 öffentliche Wissenschaftsveranstaltung in Wien (ÖAW, Universitäten, Wiener Vorlesungen). Allgemein verständlich, nicht fachlich eng.
 
+## Aufbau samstags
+
+Wie werktags, mit einem Unterschied: **Für Aug' und Ohr** heißt im Untertitel „Fürs Wochenende“ und bringt 3–4 Tipps für Samstag und Sonntag in Wien (Konzert, Ausstellung, Markt, Ausflug), jeweils mit Tag, Uhrzeit und Ort.
+
 ## Aufbau sonntags
 
 Wie werktags, mit diesen Unterschieden:
@@ -63,7 +67,7 @@ Wie werktags, mit diesen Unterschieden:
 - Jede Meldung endet mit `<a class="more" href="URL" target="_blank" rel="noopener" aria-label="Zum Artikel">↗</a>`.
 - Einordnung: `<p class="why"><span class="lbl">Einordnung</span>Text</p>`.
 - Kupferrot nur über das Stylesheet (Rubrikentitel, kleiner Brauner, Logo). Keine eigenen Farben, keine Kursive, keine zusätzlichen Kästen.
-- Fuß: „Einen schönen [Wochentag]. Bis morgen um sieben.“ (freitags „Bis Sonntag um acht.“, sonntags „Bis Montag um sieben.“).
+- Fuß: „Einen schönen [Wochentag]. Bis morgen um sieben.“ (freitags und samstags „Bis morgen um acht.“, sonntags „Bis Montag um sieben.“).
 
 ## Quellen
 
