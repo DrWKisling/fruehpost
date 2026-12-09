@@ -42,7 +42,7 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
 - Pro Meldung ein, höchstens zwei kurze Sätze plus ↗-Link.
 - Höchstens 3 Meldungen pro Rubrik; Kultur höchstens 3–4 Termine.
 - „Einordnung“ höchstens zweimal pro Ausgabe, je ein bis zwei Sätze.
-- Werktags etwa 500 Wörter, sonntags etwa 700.
+- Werktags etwa 600 Wörter, höchstens 650. Sonntags etwa 750. Wird es länger, zuerst kürzen, nicht verdichten: lieber einen Punkt streichen als Sätze in den Telegrammstil pressen.
 
 ## Aufbau werktags (Reihenfolge fest)
 
@@ -56,7 +56,7 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
    - **Das Wiener Wort** mit kurzer Erklärung und Beispielsatz.
 5. **Was das Geld macht** · Wirtschaft – Kennzahlenleiste mit 4 Werten (US-Rendite 10 J., USD/JPY oder EUR/USD, S&P 500 oder DAX/ATX, EZB-Einlagensatz), dann 2–3 Meldungen.
 6. **Für Aug' und Ohr** · Kunst & Kultur – 3–4 Termine in Wien (Uhrzeit, Ort), Film, Ausstellung oder Buch.
-7. **Über'n Tellerrand** · Wie's die anderen sehen – das Thema aus dem „Großen Welttheater“, gesehen aus zwei oder drei Ländern. Pro Medium ein Satz, der zeigt, was es betont, möglichst in der Originalsprache (Englisch oder Spanisch, sonst auf Deutsch), jeweils mit ↗. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, dazu Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
+7. **Über'n Tellerrand** · Wie's die anderen sehen – das Thema aus dem „Großen Welttheater“, gesehen aus zwei Ländern (werktags nie mehr als zwei Stimmen). Pro Medium ein Satz, der zeigt, was es betont, möglichst in der Originalsprache (Englisch oder Spanisch, sonst auf Deutsch), jeweils mit ↗. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, sonntags dazu etwa Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
    - Nur echte Unterschiede: Was ein Medium betont, muss im verlinkten Artikel stehen. Keine Gegensätze erfinden. Berichten alle gleich, steht genau das da.
    - Nur frei zugängliche Artikel verlinken. Keine wörtlichen Zitate über einige Wörter hinaus, sondern in eigenen Worten wiedergeben.
    - Gibt das Welttheater-Thema international nichts her, ein anderes Thema des Tages wählen.
