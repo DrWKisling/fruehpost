@@ -53,10 +53,10 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
 1. **Was in Wien so rennt** · Stadt – 2–3 Stadtmeldungen, eine davon ein Tipp für heute (mit Uhrzeit).
 2. **Für den Kaffeehaustisch** · Was passiert ist – 3 Meldungen aus Österreich, Europa und der Welt. Breite, kurz: *was* passiert ist.
 3. **Das große Welttheater** · Die Geschichte dahinter – genau **eine** geopolitische Geschichte des Tages mit eigener Schlagzeile (h3), 3–4 Sätze: *warum* es passiert und was es bedeutet; optional eine Einordnung. Nie dieselbe Meldung wie in Rubrik 2.
-4. **Was fürs Gemüt** · Zum Durchatmen – drei Elemente:
+4. **Was fürs Gemüt** · Zum Durchatmen – drei Elemente, jedes in einem Satz (die Rubrik soll leicht wirken, nicht lang; zusammen höchstens 70 Wörter):
    - eine kleine Geschichte („Heute vor … Jahren“ oder Kurioses aus Geschichte, Kunst, Wissenschaft) mit ↗ zum Weiterlesen (z. B. Wikipedia),
-   - **Das Tagesrätsel** (Logik, Mathe oder Geschichte, für alle lösbar) mit Auflösung zum Aufklappen,
-   - **Das Wiener Wort** mit kurzer Erklärung und Beispielsatz.
+   - **Das Tagesrätsel** (Logik, Mathe oder Geschichte, für alle lösbar) mit Auflösung zum Aufklappen (Auflösung höchstens ein kurzer Satz),
+   - **Das Wiener Wort** mit Bedeutung in wenigen Worten und Beispielsatz.
 5. **Was das Geld macht** · Wirtschaft – Kennzahlenleiste mit 4 Werten (US-Rendite 10 J., USD/JPY oder EUR/USD, S&P 500 oder DAX/ATX, EZB-Einlagensatz), dann 2–3 Meldungen.
 6. **Für Aug' und Ohr** · Kunst & Kultur – 3–4 Termine in Wien (Uhrzeit, Ort), Film, Ausstellung oder Buch.
 7. **Über'n Tellerrand** · Wie's die anderen sehen – das Thema aus dem „Großen Welttheater“, gesehen aus zwei Ländern (werktags nie mehr als zwei Stimmen). Pro Medium ein Satz, der zeigt, was es betont, möglichst in der Originalsprache (Englisch oder Spanisch, sonst auf Deutsch), jeweils mit ↗. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, sonntags dazu etwa Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
