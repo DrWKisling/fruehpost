@@ -8,7 +8,7 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 - Leserinnen und Leser: neugierige, gebildete Menschen in Wien und anderswo, nicht nur Fachleute.
 - Ton: wie ein belesener Freund im Kaffeehaus. Klar, ruhig, mit Wiener Charme. Keine persönlichen Anreden außer „Guten Morgen.“
-- Sprache: Deutsch mit österreichischen Monatsnamen (Jänner). In „Über'n Tellerrand“ je ein Satz Englisch und Spanisch.
+- Sprache: Deutsch mit österreichischen Monatsnamen (Jänner). In „Über'n Tellerrand“ stehen die Stimmen aus dem Ausland möglichst in der Originalsprache (Englisch, Spanisch, sonst auf Deutsch).
 
 ## Rhythmus
 
@@ -56,7 +56,10 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
    - **Das Wiener Wort** mit kurzer Erklärung und Beispielsatz.
 5. **Was das Geld macht** · Wirtschaft – Kennzahlenleiste mit 4 Werten (US-Rendite 10 J., USD/JPY oder EUR/USD, S&P 500 oder DAX/ATX, EZB-Einlagensatz), dann 2–3 Meldungen.
 6. **Für Aug' und Ohr** · Kunst & Kultur – 3–4 Termine in Wien (Uhrzeit, Ort), Film, Ausstellung oder Buch.
-7. **Über'n Tellerrand** · in English, en español – je eine Meldung, der Satz in der Originalsprache.
+7. **Über'n Tellerrand** · Wie's die anderen sehen – das Thema aus dem „Großen Welttheater“, gesehen aus zwei oder drei Ländern. Pro Medium ein Satz, der zeigt, was es betont, möglichst in der Originalsprache (Englisch oder Spanisch, sonst auf Deutsch), jeweils mit ↗. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, dazu Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
+   - Nur echte Unterschiede: Was ein Medium betont, muss im verlinkten Artikel stehen. Keine Gegensätze erfinden. Berichten alle gleich, steht genau das da.
+   - Nur frei zugängliche Artikel verlinken. Keine wörtlichen Zitate über einige Wörter hinaus, sondern in eigenen Worten wiedergeben.
+   - Gibt das Welttheater-Thema international nichts her, ein anderes Thema des Tages wählen.
 8. **Aus dem Hörsaal** · Wissenschaft – 2 spannende neue Entdeckungen aus der internationalen Forschung (Nature, Science, große Universitäten), dazu 1 öffentliche Wissenschaftsveranstaltung in Wien (ÖAW, Universitäten, Wiener Vorlesungen). Allgemein verständlich, nicht fachlich eng.
 
 ## Aufbau samstags
@@ -70,6 +73,7 @@ Wie werktags, mit diesen Unterschieden:
 - Rubrik 2 als Wochenrückblick (Untertitel „Die Woche“).
 - Rubrik 3 mit einem Long Read (großer Essay oder Reportage, Link).
 - Nach dem Gemüt zusätzlich **Für kleine Forscher** · Zum Ausprobieren mit Kindern: ein einfaches Experiment oder Spiel und ein kindgerechter Fakt, mit Link.
+- **Über'n Tellerrand** als Presseschau (Untertitel „Presseschau“): das große Thema der Woche aus vier bis fünf Ländern, je ein Satz, darunter „Der Unterschied“.
 - Vor dem Hörsaal zusätzlich **Gustostückerl** · Zwei Räder & Okkasionen: 1–2 echte, aktuelle Angebote (Preis, Händler, Link) für Kleidung oder Motorrad-/Vespa-Ausrüstung im klassischen Retro- und Café-Racer-Stil, etwa Held oder Biltwell. Lieber keins als ein beliebiges.
 
 ## Gestaltung
