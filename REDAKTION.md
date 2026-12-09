@@ -12,7 +12,7 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 ## Rhythmus
 
-- Werktags (Mo–Fr) um 9:00 Uhr Wiener Zeit, sonntags um 9:00 Uhr. Samstags keine Ausgabe.
+- Werktags (Mo–Fr) um 7:00 Uhr Wiener Zeit, sonntags um 8:00 Uhr. Samstags keine Ausgabe.
 - Nummern fortlaufend. Gibt es für das heutige Datum schon einen Eintrag in data/ausgaben.json, wird keine zweite Ausgabe erstellt.
 
 ## Sprache (genauso wichtig wie die Länge)
@@ -63,7 +63,7 @@ Wie werktags, mit diesen Unterschieden:
 - Jede Meldung endet mit `<a class="more" href="URL" target="_blank" rel="noopener" aria-label="Zum Artikel">↗</a>`.
 - Einordnung: `<p class="why"><span class="lbl">Einordnung</span>Text</p>`.
 - Kupferrot nur über das Stylesheet (Rubrikentitel, kleiner Brauner, Logo). Keine eigenen Farben, keine Kursive, keine zusätzlichen Kästen.
-- Fuß: „Einen schönen [Wochentag]. Bis morgen um neun.“ (freitags „Bis Sonntag um neun.“, sonntags „Bis Montag um neun.“).
+- Fuß: „Einen schönen [Wochentag]. Bis morgen um sieben.“ (freitags „Bis Sonntag um acht.“, sonntags „Bis Montag um sieben.“).
 
 ## Quellen
 
