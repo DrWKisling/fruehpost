@@ -57,6 +57,8 @@ nav button[aria-selected=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cu
 #inst p{margin:0}
 .toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:14px "Courier Prime",monospace;padding:10px 14px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
+.neu{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cu);margin-left:6px;vertical-align:middle}
+nav button .neu{position:relative;top:-1px}
 .ptr{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 6px);text-align:center;font:13px "Courier Prime",monospace;color:var(--ink);opacity:0;transform:translateY(-20px);transition:opacity .15s,transform .15s;pointer-events:none;z-index:5}
 .ptr.on{opacity:1;transform:none}
 </style>
@@ -109,8 +111,9 @@ nav button[aria-selected=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cu
 </style>
 <section class="view" id="v-quellen" role="tabpanel" hidden>
   <div class="wrap">
-    <span class="tw">Jede Quelle jeder Ausgabe</span>
+    <span class="tw" id="srcNr">Jede Quelle jeder Ausgabe</span>
     <h1>Quellen</h1>
+    <p><button id="srcAll" type="button" class="tw" hidden style="border:1px solid var(--ink);padding:8px 12px;min-height:40px">Alle Ausgaben zeigen</button></p>
     <div class="f">
       <input id="sq" type="search" placeholder="Suche: Medium, Titel, Meldung" aria-label="Quellen durchsuchen">
       <select id="styp" aria-label="Quellentyp"><option value="">Alle Typen</option><option>Primär</option><option>Agentur</option><option>Presse</option><option>Sekundär</option></select>
@@ -137,27 +140,32 @@ const day=d=>{const [y,m,dd]=d.split('-').map(Number);return W[new Date(y,m-1,dd
 let bust='v='+Date.now();
 const get=async f=>{try{const r=await fetch(f+'?'+bust,{cache:'no-store'});return r.ok?await r.json():[]}catch(e){return []}};
 let ISS=[],PAP=[],SRC=[],cur=null,mode='heute';
+let seen=[];try{seen=JSON.parse(localStorage.getItem('fp-seen')||'[]')}catch(e){}
+const markSeen=f=>{if(!seen.includes(f)){seen.push(f);try{localStorage.setItem('fp-seen',JSON.stringify(seen.slice(-200)))}catch(e){}}};
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)};
 
 const show=v=>{for(const b of document.querySelectorAll('nav button')){const on=b.dataset.v===v;b.setAttribute('aria-selected',on);$(b.dataset.v).hidden=!on}
   if(location.hash!=='#'+v.slice(2))history.replaceState(null,'','#'+v.slice(2))};
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
 
-const open=i=>{cur=i;$('frame').src=i.f+'?'+bust;$('rTitle').textContent=day(i.d)+' · Nr. '+i.nr;$('list').hidden=true;$('reader').hidden=false};
+const open=i=>{cur=i;markSeen(i.f);$('frame').src=i.f+'?'+bust;$('rTitle').textContent=day(i.d)+' · Nr. '+i.nr;$('list').hidden=true;$('reader').hidden=false};
 $('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent='Nr. '+cur.nr+' · '+min+' Min.';
-  for(const a of $('frame').contentDocument.querySelectorAll('a[href="#forschung"]'))a.addEventListener('click',e=>{e.preventDefault();show('v-forschung')})}catch(e){}});
+  for(const a of $('frame').contentDocument.querySelectorAll('a[href$="#forschung"],a[href$="#quellen"]'))a.addEventListener('click',e=>{e.preventDefault();const t=a.getAttribute('href').split('#')[1];if(t==='forschung'){mode='heute';drawPapers()}if(t==='quellen'){$('sq').value='';$('styp').value='';drawSources(cur&&cur.nr)}show('v-'+t)})}catch(e){}});
 $('toList').addEventListener('click',()=>{$('reader').hidden=true;$('list').hidden=false});
 $('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;const data={title:'Wiener Frühpost · Nr. '+cur.nr,text:cur.t,url};
   try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(e){toast(url)}});
 
+const badge=()=>{try{const n=ISS.filter(i=>!seen.includes(i.f)).length;if(navigator.setAppBadge){n?navigator.setAppBadge(n):navigator.clearAppBadge()}}catch(e){}};
 const drawIssues=()=>{
   const xs=[...ISS].sort((a,b)=>b.d.localeCompare(a.d)||String(b.nr).localeCompare(String(a.nr)));let h='',g0='';
   xs.forEach((i,n)=>{const [y,m]=i.d.split('-');const g=M[+m-1]+' '+y;if(g!==g0){h+='<h2>'+esc(g)+'</h2>';g0=g}
-    h+='<button class="row" type="button" data-n="'+n+'"><span class="tw">'+esc(day(i.d))+'<br>Nr. '+esc(i.nr)+'</span><span><b>'+esc(i.t)+'</b><p>'+esc(i.s)+'</p></span></button>'});
+    const isNew=!seen.includes(i.f);
+    h+='<button class="row" type="button" data-n="'+n+'"><span class="tw">'+esc(day(i.d))+'<br>Nr. '+esc(i.nr)+(isNew?'<span class="neu" aria-label="neu"></span>':'')+'</span><span><b>'+esc(i.t)+'</b><p>'+esc(i.s)+'</p></span></button>'});
   $('issues').innerHTML=h||'<p class="tw">Noch keine Ausgabe.</p>';
   $('issues').querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>open(xs[+b.dataset.n])));
   if(xs.length)open(xs[0]);
+  badge();
 };
 
 const card=p=>'<div class="chk"><span class="lab">'+esc(p.rub||p.thema)+(p.nr?' · Frühpost Nr. '+esc(p.nr):'')+'</span>'+(p.frage?'<p class="q">'+esc(p.frage)+'</p>':'<p class="q">'+esc(p.thema)+'</p>')+'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+'</p>').join('')+'</div>';
@@ -171,14 +179,17 @@ const drawPapers=()=>{
 };
 $('fHeute').addEventListener('click',()=>{mode='heute';drawPapers()});$('fAlle').addEventListener('click',()=>{mode='alle';drawPapers()});
 
-const drawSources=()=>{
+let srcNr=null;
+const drawSources=(nr)=>{
+  if(nr!==undefined)srcNr=nr;
   const k=$('sq').value.trim().toLowerCase(),t=$('styp').value;
-  const xs=SRC.filter(s=>(!t||s.typ===t)&&(!k||(s.m+' '+s.med+' '+s.tit+' '+s.rub).toLowerCase().includes(k))).sort((a,b)=>b.d.localeCompare(a.d));
+  const xs=SRC.filter(s=>(!srcNr||String(s.nr)===String(srcNr))&&(!t||s.typ===t)&&(!k||(s.m+' '+s.med+' '+s.tit+' '+s.rub).toLowerCase().includes(k))).sort((a,b)=>b.d.localeCompare(a.d));
+  $('srcAll').hidden=!srcNr;$('srcNr').textContent=srcNr?'Quellen der Ausgabe Nr. '+srcNr:'Jede Quelle jeder Ausgabe';
   const c=x=>xs.filter(s=>s.typ===x).length;
   $('kpi').innerHTML=[['Quellen',xs.length],['Primär',c('Primär')],['Agentur',c('Agentur')],['Presse',c('Presse')],['Sekundär',c('Sekundär')]].map(([l,v])=>'<div><b>'+v+'</b><span class="tw">'+l+'</span></div>').join('');
   $('sources').innerHTML=xs.map(s=>'<div class="src"><p class="tw">'+esc(day(s.d))+' · Nr. '+esc(s.nr)+' · '+esc(s.rub)+' · '+esc(s.typ)+'</p><p>'+esc(s.m)+'</p><p>'+esc(s.med)+': <a href="'+esc(s.u)+'" target="_blank" rel="noopener">'+esc(s.tit)+'</a></p></div>').join('')||'<p class="tw">Nichts gefunden.</p>';
 };
-$('sq').addEventListener('input',drawSources);$('styp').addEventListener('input',drawSources);
+$('sq').addEventListener('input',()=>drawSources());$('styp').addEventListener('input',()=>drawSources());$('srcAll').addEventListener('click',()=>drawSources(null));
 
 const standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
 if(!standalone&&/iPhone|iPad/.test(navigator.userAgent))$('inst').hidden=false;

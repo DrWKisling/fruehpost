@@ -1,5 +1,56 @@
 [
  {
+  "d": "2026-12-09",
+  "nr": "2",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Populismus & Wirtschaft",
+  "frage": "Wählen wirtschaftlich unter Druck geratene Regionen eher nationalistische Parteien?",
+  "befund": "Ja, das zeigt die Forschung zu Westeuropa recht deutlich: Regionen, die stark unter Importkonkurrenz aus China litten, stimmten häufiger für nationalistische und radikal rechte Parteien. Wirtschaftlicher Abstieg ist nicht die einzige Ursache, aber ein messbarer Treiber.",
+  "lit": [
+   {
+    "a": "Italo Colantone, Piero Stanig",
+    "j": 2018,
+    "t": "The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe",
+    "z": "American Journal of Political Science",
+    "u": "https://scholar.google.com/scholar?q=Colantone+Stanig+2018+Trade+Origins+of+Economic+Nationalism"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-09",
+  "nr": "2",
+  "rub": "Das große Welttheater",
+  "thema": "Rohstoffe & Konflikt",
+  "frage": "Ziehen Bodenschätze Gewalt an?",
+  "befund": "Häufig ja. Eine große Studie zu Afrika zeigt: Steigen die Weltmarktpreise für Mineralien, nehmen bewaffnete Konflikte rund um die Minen deutlich zu, weil die Kontrolle über eine Mine Kämpfe finanzieren kann.",
+  "lit": [
+   {
+    "a": "Nicolas Berman, Mathieu Couttenier, Dominic Rohner, Mathias Thoenig",
+    "j": 2017,
+    "t": "This Mine Is Mine! How Minerals Fuel Conflicts in Africa",
+    "z": "American Economic Review",
+    "u": "https://scholar.google.com/scholar?q=Berman+Couttenier+Rohner+Thoenig+This+Mine+Is+Mine"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-09",
+  "nr": "2",
+  "rub": "Was das Geld macht",
+  "thema": "Geldpolitik & Inflation",
+  "frage": "Warum erhöht die Fed, obwohl Jobs verloren gehen?",
+  "befund": "Weil eine zu zögerliche Notenbank die Inflation verfestigen kann. In den 1970ern reagierte die Fed zu schwach auf steigende Preise; erst als sie die Zinsen stärker anhob als die Inflation stieg, wurden die Preise wieder stabil.",
+  "lit": [
+   {
+    "a": "Richard Clarida, Jordi Galí, Mark Gertler",
+    "j": 2000,
+    "t": "Monetary Policy Rules and Macroeconomic Stability: Evidence and Some Theory",
+    "z": "Quarterly Journal of Economics",
+    "u": "https://scholar.google.com/scholar?q=Clarida+Gali+Gertler+2000+Monetary+Policy+Rules+and+Macroeconomic+Stability"
+   }
+  ]
+ },
+ {
   "rub": "Das große Welttheater",
   "thema": "Handel & Zölle",
   "frage": "Zahlen am Ende die anderen Länder die Zölle?",
