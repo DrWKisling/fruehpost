@@ -194,6 +194,10 @@ $('sq').addEventListener('input',()=>drawSources());$('styp').addEventListener('
 const standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
 if(!standalone&&/iPhone|iPad/.test(navigator.userAgent))$('inst').hidden=false;
 
+
+const goTo=t=>{if(t==='forschung'){mode='heute';drawPapers();show('v-forschung')}else if(t==='quellen'){$('sq').value='';$('styp').value='';drawSources(cur&&cur.nr);show('v-quellen')}else if(t==='post'){show('v-post')}};
+window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const t=e.data&&e.data.fruehpost;if(t)goTo(t)});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='forschung'||h==='quellen')goTo(h)});
 let last=0;
 const refresh=async(manual)=>{
   bust='v='+Date.now();last=Date.now();

@@ -1,2 +1,8 @@
-// Lädt Logo und Symbole einmal und stellt sie der Seite zur Verfügung.
+// Lädt Logo und Symbole und verbindet die Symbole (Faktencheck, Quellen) mit der App.
 fetch('sprite.svg').then(r=>r.text()).then(t=>{const d=document.createElement('div');d.style.display='none';d.innerHTML=t;document.body.prepend(d)}).catch(()=>{});
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href$="#forschung"],a[href$="#quellen"]');
+  if(!a)return;
+  const ziel=a.getAttribute('href').split('#')[1];
+  if(window.parent&&window.parent!==window){e.preventDefault();window.parent.postMessage({fruehpost:ziel},'*')}
+});
