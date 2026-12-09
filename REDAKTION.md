@@ -17,7 +17,9 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 ## Sprache (genauso wichtig wie die Länge)
 
-- Ganze, flüssige Sätze, die man laut vorlesen könnte. Kein Telegrammstil.
+- Niveau einer guten Qualitätszeitung (Der Standard, NZZ, FAZ): flüssig und gut lesbar, aber mit Gewicht und präzisem Wortschatz. Weder Telegrammstil noch Kindersprache.
+- Ganze Sätze, die man laut vorlesen könnte. Keine Füllwörter („also“, „ja“, „ganz“), keine Erklärsätze für Selbstverständliches.
+- Die Einordnung darf pointiert sein: ein kluger Gedanke, kein Allgemeinplatz.
 - Keine Strichpunkte, keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext (besser „am Freitag“, „Prozent“).
 - Wer, was, wo zuerst. Ein Gedanke pro Satz. Lieber zwei kurze Sätze als ein gestauchter.
 - Zahlen sparsam: nur die eine Zahl, die zählt.
