@@ -15,9 +15,17 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 - Werktags (Mo–Fr) um 9:00 Uhr Wiener Zeit, sonntags um 9:00 Uhr. Samstags keine Ausgabe.
 - Nummern fortlaufend. Gibt es für das heutige Datum schon einen Eintrag in data/ausgaben.json, wird keine zweite Ausgabe erstellt.
 
+## Sprache (genauso wichtig wie die Länge)
+
+- Ganze, flüssige Sätze, die man laut vorlesen könnte. Kein Telegrammstil.
+- Keine Strichpunkte, keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext (besser „am Freitag“, „Prozent“).
+- Wer, was, wo zuerst. Ein Gedanke pro Satz. Lieber zwei kurze Sätze als ein gestauchter.
+- Zahlen sparsam: nur die eine Zahl, die zählt.
+- Fachbegriffe kurz erklären („die US-Notenbank“ statt nur „Fed“).
+
 ## Länge (wichtigste Regel)
 
-- Pro Meldung genau **ein** kurzer Satz (höchstens etwa 20 Wörter) plus ↗-Link.
+- Pro Meldung ein, höchstens zwei kurze Sätze plus ↗-Link.
 - Höchstens 3 Meldungen pro Rubrik; Kultur höchstens 3–4 Termine.
 - „Einordnung“ höchstens zweimal pro Ausgabe, je ein bis zwei Sätze.
 - Werktags etwa 500 Wörter, sonntags etwa 700.
