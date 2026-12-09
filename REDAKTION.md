@@ -15,15 +15,27 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 - Montag bis Freitag um 7:00 Uhr Wiener Zeit, Samstag und Sonntag um 8:00 Uhr. Die Frühpost erscheint jeden Tag.
 - Nummern fortlaufend. Gibt es für das heutige Datum schon einen Eintrag in data/ausgaben.json, wird keine zweite Ausgabe erstellt.
 
-## Sprache (genauso wichtig wie die Länge)
+## Sprache (gilt für jede Rubrik und jede Ausgabe, genauso wichtig wie die Länge)
 
-- Niveau einer guten Qualitätszeitung (Der Standard, NZZ, FAZ): flüssig und gut lesbar, aber mit Gewicht und präzisem Wortschatz. Weder Telegrammstil noch Kindersprache.
-- Ganze Sätze, die man laut vorlesen könnte. Keine Füllwörter („also“, „ja“, „ganz“), keine Erklärsätze für Selbstverständliches.
-- Die Einordnung darf pointiert sein: ein kluger Gedanke, kein Allgemeinplatz.
-- Keine Strichpunkte, keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext (besser „am Freitag“, „Prozent“).
-- Wer, was, wo zuerst. Ein Gedanke pro Satz. Lieber zwei kurze Sätze als ein gestauchter.
+Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
+
+- Flüssig und gut lesbar, aber mit Gewicht: präziser Wortschatz, gepflegte Syntax, ein Nebensatz ist erlaubt, wenn er den Gedanken trägt. Weder Telegrammstil noch Kindersprache.
+- Satzrhythmus variieren. Nicht drei gleich gebaute Hauptsätze hintereinander.
+- Jeder Punkt soll mehr leisten als die Schlagzeile: ein Detail, eine Folge, ein Zusammenhang, der den Leser klüger macht.
+- Die Einordnung darf pointiert sein: ein kluger Gedanke, der über die Meldung hinausweist, kein Allgemeinplatz und keine Wiederholung.
+- Keine Füllwörter („also“, „ja“, „ganz“), keine Erklärsätze für Selbstverständliches, keine Floskeln.
+- Keine Strichpunkte, keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext.
 - Zahlen sparsam: nur die eine Zahl, die zählt.
-- Fachbegriffe kurz erklären („die US-Notenbank“ statt nur „Fed“).
+- Fachbegriffe beim ersten Mal kurz erklären („die US-Notenbank“ statt nur „Fed“), ohne zu belehren.
+- Nichts hinzuerfinden, um einen Satz eleganter zu machen. Jede Behauptung muss durch die verlinkte Quelle gedeckt sein.
+
+Vorher, zu simpel → Nachher, richtiges Niveau:
+- „Der Tag wird nasskalt und windig. Am Nachmittag regnet es.“ → „Ein nasskalter, windiger Tag, der am Nachmittag in Regen übergeht und an den Stadträndern in Schneeregen.“
+- „Wer dort für Sicherheit sorgt, entscheidet also auch für viel Geld.“ → „Reko Diq zählt zu den größten unerschlossenen Kupfervorkommen der Welt, und Kupfer ist das Metall der Energiewende. Was wie ein Grenzstreit aussieht, ist auch ein Ringen um einen Rohstoff.“
+- „Fast alle erwarten, dass sie den Leitzins anhebt.“ → „Die Märkte rechnen nahezu geschlossen mit einer Anhebung um einen Viertelprozentpunkt.“
+- „Die ganze Vorführung dauerte 90 Minuten.“ → „Das Publikum sah eine Zukunft, die erst zwei Jahrzehnte später in den Büros ankommen sollte.“
+
+Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morgenkolumne der NZZ? Wenn es nach Schulbuch oder nach Agenturticker klingt, umschreiben.
 
 ## Länge (wichtigste Regel)
 
