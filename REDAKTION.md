@@ -19,6 +19,7 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
 
+- Prägnant: Das Niveau kommt aus der Wortwahl, nicht aus der Satzlänge. Jedes Wort muss tragen. Ein Punkt in den Listen hat meist einen Satz, selten zwei. Kein Inhalt geht verloren, nur Ballast.
 - Flüssig und gut lesbar, aber mit Gewicht: präziser Wortschatz, gepflegte Syntax, ein Nebensatz ist erlaubt, wenn er den Gedanken trägt. Weder Telegrammstil noch Kindersprache.
 - Satzrhythmus variieren. Nicht drei gleich gebaute Hauptsätze hintereinander.
 - Jeder Punkt soll mehr leisten als die Schlagzeile: ein Detail, eine Folge, ein Zusammenhang, der den Leser klüger macht.
@@ -35,6 +36,8 @@ Vorher, zu simpel → Nachher, richtiges Niveau:
 - „Fast alle erwarten, dass sie den Leitzins anhebt.“ → „Die Märkte rechnen nahezu geschlossen mit einer Anhebung um einen Viertelprozentpunkt.“
 - „Die ganze Vorführung dauerte 90 Minuten.“ → „Das Publikum sah eine Zukunft, die erst zwei Jahrzehnte später in den Büros ankommen sollte.“
 
+Prägnant statt lang: „Der Landtag befasst sich heute mit dem neuen Gesundheitsplan, der Deutschförderung an den Schulen und der Zukunft der Flugrettung.“ → „Der Landtag berät über Gesundheitsplan, Deutschförderung und Flugrettung.“
+
 Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morgenkolumne der NZZ? Wenn es nach Schulbuch oder nach Agenturticker klingt, umschreiben.
 
 ## Länge (wichtigste Regel)
@@ -42,7 +45,7 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
 - Pro Meldung ein, höchstens zwei kurze Sätze plus ↗-Link.
 - Höchstens 3 Meldungen pro Rubrik; Kultur höchstens 3–4 Termine.
 - „Einordnung“ höchstens zweimal pro Ausgabe, je ein bis zwei Sätze.
-- Werktags etwa 600 Wörter, höchstens 650. Sonntags etwa 750. Wird es länger, zuerst kürzen, nicht verdichten: lieber einen Punkt streichen als Sätze in den Telegrammstil pressen.
+- Werktags etwa 500 Wörter, höchstens 600. Sonntags etwa 700. Wird es länger, zuerst kürzen, nicht verdichten: lieber einen Punkt streichen als Sätze in den Telegrammstil pressen.
 
 ## Aufbau werktags (Reihenfolge fest)
 
