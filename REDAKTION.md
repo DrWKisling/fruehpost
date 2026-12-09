@@ -49,7 +49,7 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
 
 ## Aufbau werktags (Reihenfolge fest)
 
-0. Kopf, „Guten Morgen.“ und **Der kleine Braune**: das Wichtigste in genau drei Zeilen, getrennt mit `<br>`. Hier und nur hier ist Telegrammstil gewollt, wie eine Schlagzeile: höchstens sechs Wörter pro Zeile, kein „und“, keine Nebensätze (Beispiel: „AfD regiert erstmals ein Bundesland.“). Die Ausnahme gilt ausschließlich für den kleinen Braunen, alle anderen Rubriken folgen dem Abschnitt Sprache.
+0. Kopf, „Guten Morgen.“ und **Der kleine Braune**: das Wichtigste in genau drei Zeilen, getrennt mit `<br>`, dazu als vierte Zeile eine Kuriosität, die mit „Und:“ beginnt und neugierig macht (Beispiel: „Und: Die Sonne hat mehr Silber als gedacht.“). Die Kuriosität stammt aus derselben Ausgabe, meist aus dem Gemüt oder dem Hörsaal, damit man sie weiter unten findet. Hier und nur hier ist Telegrammstil gewollt, wie eine Schlagzeile: höchstens sechs Wörter pro Zeile, kein „und“, keine Nebensätze (Beispiel: „AfD regiert erstmals ein Bundesland.“). Die Ausnahme gilt ausschließlich für den kleinen Braunen, alle anderen Rubriken folgen dem Abschnitt Sprache.
 1. **Was in Wien so rennt** · Stadt – 2–3 Stadtmeldungen, eine davon ein Tipp für heute (mit Uhrzeit).
 2. **Für den Kaffeehaustisch** · Was passiert ist – 3 Meldungen aus Österreich, Europa und der Welt. Breite, kurz: *was* passiert ist.
 3. **Das große Welttheater** · Die Geschichte dahinter – genau **eine** geopolitische Geschichte des Tages mit eigener Schlagzeile (h3), 3–4 Sätze: *warum* es passiert und was es bedeutet; optional eine Einordnung. Nie dieselbe Meldung wie in Rubrik 2.
