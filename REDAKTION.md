@@ -47,23 +47,35 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
 - „Einordnung“ höchstens zweimal pro Ausgabe, je ein bis zwei Sätze.
 - Werktags etwa 500 Wörter, höchstens 600. Sonntags etwa 700. Wird es länger, zuerst kürzen, nicht verdichten: lieber einen Punkt streichen als Sätze in den Telegrammstil pressen.
 
+## Themenvielfalt (genauso wichtig wie Sprache und Länge)
+
+Die Frühpost soll die Welt in ihrer Breite zeigen, nicht nur Krisen, Kriege und Zinsen.
+
+- **Kein Thema zweimal in einer Ausgabe.** Einzige Ausnahme ist der kleine Braune, der die wichtigsten Punkte anreißt. Auch dort steht jedes Thema nur in einer Zeile.
+- **Mischung prüfen:** Über die ganze Ausgabe sollen mindestens fünf dieser Felder vorkommen: Politik, Wirtschaft, Gesellschaft, Technik, Wissenschaft, Kultur, Sport, Umwelt, Gesundheit, Kurioses.
+- **Regionen streuen:** Neben Europa, den USA und dem Nahen Osten bewusst auch Afrika, Lateinamerika und Asien.
+- **Krieg und Sicherheit** zusammen in höchstens zwei Rubriken, also etwa im Welttheater und einer Meldung, nicht in vier.
+- **Blick zurück:** Vor dem Schreiben die letzten drei Ausgaben lesen. Ein Thema kommt nur wieder, wenn es wirklich Neues gibt, und dann in einer anderen Rubrik oder mit anderem Blickwinkel.
+- **Quellen streuen:** Höchstens drei Links pro Medium und Ausgabe. Nicht alles aus einer Übersichtsseite holen, sondern gezielt suchen: Der Standard, Die Presse, ORF, Falter, NZZ, Süddeutsche, FAZ, Guardian, Financial Times, Le Monde, El País, Reuters, AP, BBC, fachlich Nature, Science, The Conversation.
+- **Wien abwechslungsreich:** Das Wetter höchstens als eine knappe Zeile. Dazu Grätzl, Öffis, Stadtentwicklung, Gastronomie, Neueröffnungen, Bildung, Kurioses aus der Stadt, nicht nur Rathauspolitik.
+
 ## Aufbau werktags (Reihenfolge fest)
 
 0. Kopf, „Guten Morgen.“ und **Der kleine Braune**: das Wichtigste in genau drei Zeilen, getrennt mit `<br>`, dazu als vierte Zeile eine Kuriosität, die mit „Und:“ beginnt und neugierig macht (Beispiel: „Und: Die Sonne hat mehr Silber als gedacht.“). Die Kuriosität stammt aus derselben Ausgabe, meist aus dem Gemüt oder dem Hörsaal, damit man sie weiter unten findet. Hier und nur hier ist Telegrammstil gewollt, wie eine Schlagzeile: höchstens sechs Wörter pro Zeile, kein „und“, keine Nebensätze (Beispiel: „AfD regiert erstmals ein Bundesland.“). Die Ausnahme gilt ausschließlich für den kleinen Braunen, alle anderen Rubriken folgen dem Abschnitt Sprache.
 1. **Was in Wien so rennt** · Stadt – 2–3 Stadtmeldungen, eine davon ein Tipp für heute (mit Uhrzeit).
-2. **Für den Kaffeehaustisch** · Was passiert ist – 3 Meldungen aus Österreich, Europa und der Welt. Breite, kurz: *was* passiert ist.
+2. **Für den Kaffeehaustisch** · Was passiert ist – 3 Meldungen aus Österreich, Europa und der Welt. Breite, kurz: *was* passiert ist. Höchstens eine Meldung zu Krieg, Militär oder Sicherheit, mindestens eine aus Gesellschaft, Technik, Sport, Gesundheit oder Alltag.
 3. **Das große Welttheater** · Die Geschichte dahinter – genau **eine** geopolitische Geschichte des Tages mit eigener Schlagzeile (h3), 3–4 Sätze: *warum* es passiert und was es bedeutet; optional eine Einordnung. Nie dieselbe Meldung wie in Rubrik 2.
 4. **Was fürs Gemüt** · Zum Durchatmen – drei Elemente, jedes in einem Satz (die Rubrik soll leicht wirken, nicht lang; zusammen höchstens 70 Wörter):
    - eine kleine Geschichte („Heute vor … Jahren“ oder Kurioses aus Geschichte, Kunst, Wissenschaft) mit ↗ zum Weiterlesen (z. B. Wikipedia),
    - **Das Tagesrätsel** (Logik, Mathe oder Geschichte, für alle lösbar) mit Auflösung zum Aufklappen (Auflösung höchstens ein kurzer Satz),
    - **Das Wiener Wort** mit Bedeutung in wenigen Worten und Beispielsatz.
-5. **Was das Geld macht** · Wirtschaft – Kennzahlenleiste mit 4 Werten (US-Rendite 10 J., USD/JPY oder EUR/USD, S&P 500 oder DAX/ATX, EZB-Einlagensatz), dann 2–3 Meldungen.
+5. **Was das Geld macht** · Wirtschaft – Kennzahlenleiste mit 4 Werten (US-Rendite 10 J., USD/JPY oder EUR/USD, S&P 500 oder DAX/ATX, EZB-Einlagensatz), dann 2–3 Meldungen. Notenbanken nur, wenn sie an diesem Tag wirklich entscheiden. Sonst abwechseln: Unternehmen, österreichische Wirtschaft, Arbeitsmarkt, Wohnen, Konsum und Preise, Handel, Technologie.
 6. **Für Aug' und Ohr** · Kunst & Kultur – 3–4 Termine in Wien (Uhrzeit, Ort), Film, Ausstellung oder Buch.
-7. **Über'n Tellerrand** · Wie's die anderen sehen – das Thema aus dem „Großen Welttheater“, gesehen aus zwei Ländern (werktags nie mehr als zwei Stimmen). Pro Medium ein Satz, der zeigt, was es betont, möglichst in der Originalsprache (Englisch oder Spanisch, sonst auf Deutsch), jeweils mit ↗. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, sonntags dazu etwa Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
+7. **Über'n Tellerrand** · Wie's die anderen sehen – ein Thema, das sonst nirgends in der Ausgabe vorkommt (nie das Welttheater-Thema), gesehen aus zwei Ländern. Gern auch jenseits der großen Politik: ein Kulturstreit, ein Sportereignis, eine Wirtschaftsfrage, eine Gesellschaftsdebatte (werktags nie mehr als zwei Stimmen). Pro Medium ein Satz, der zeigt, was es betont, möglichst in der Originalsprache (Englisch oder Spanisch, sonst auf Deutsch), jeweils mit ↗. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, sonntags dazu etwa Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
    - Nur echte Unterschiede: Was ein Medium betont, muss im verlinkten Artikel stehen. Keine Gegensätze erfinden. Berichten alle gleich, steht genau das da.
    - Nur frei zugängliche Artikel verlinken. Keine wörtlichen Zitate über einige Wörter hinaus, sondern in eigenen Worten wiedergeben.
    - Gibt das Welttheater-Thema international nichts her, ein anderes Thema des Tages wählen.
-8. **Aus dem Hörsaal** · Wissenschaft – 2 spannende neue Entdeckungen aus der internationalen Forschung (Nature, Science, große Universitäten), dazu 1 öffentliche Wissenschaftsveranstaltung in Wien (ÖAW, Universitäten, Wiener Vorlesungen). Allgemein verständlich, nicht fachlich eng.
+8. **Aus dem Hörsaal** · Wissenschaft – 2 spannende neue Entdeckungen aus zwei verschiedenen Fächern (abwechseln zwischen Natur-, Lebens-, Technik-, Sozial- und Geisteswissenschaften, auch Archäologie und Geschichte) aus der internationalen Forschung (Nature, Science, große Universitäten), dazu 1 öffentliche Wissenschaftsveranstaltung in Wien (ÖAW, Universitäten, Wiener Vorlesungen). Allgemein verständlich, nicht fachlich eng.
 
 ## Aufbau samstags
 
@@ -76,7 +88,7 @@ Wie werktags, mit diesen Unterschieden:
 - Rubrik 2 als Wochenrückblick (Untertitel „Die Woche“).
 - Rubrik 3 mit einem Long Read (großer Essay oder Reportage, Link).
 - Nach dem Gemüt zusätzlich **Für kleine Forscher** · Zum Ausprobieren mit Kindern: ein einfaches Experiment oder Spiel und ein kindgerechter Fakt, mit Link.
-- **Über'n Tellerrand** als Presseschau (Untertitel „Presseschau“): das große Thema der Woche aus vier bis fünf Ländern, je ein Satz, darunter „Der Unterschied“.
+- **Über'n Tellerrand** als Presseschau (Untertitel „Presseschau“): ein großes Thema der Woche, das nicht schon im Wochenrückblick steht, aus vier bis fünf Ländern, je ein Satz, darunter „Der Unterschied“.
 - Vor dem Hörsaal zusätzlich **Gustostückerl** · Zwei Räder & Okkasionen: 1–2 echte, aktuelle Angebote (Preis, Händler, Link) für Kleidung oder Motorrad-/Vespa-Ausrüstung im klassischen Retro- und Café-Racer-Stil, etwa Held oder Biltwell. Lieber keins als ein beliebiges.
 
 ## Gestaltung
