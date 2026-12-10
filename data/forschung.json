@@ -1,5 +1,56 @@
 [
  {
+  "d": "2026-12-10",
+  "nr": "3",
+  "rub": "Das große Welttheater",
+  "thema": "Minderheitsregierungen",
+  "frage": "Sind Minderheitsregierungen zwangsläufig schwach und kurzlebig?",
+  "befund": "Nein. Die vergleichende Forschung zeigt, dass Minderheitsregierungen in vielen Demokratien häufig und oft erstaunlich stabil sind, weil Parteien außerhalb der Regierung über einzelne Sachfragen mitbestimmen, ohne Verantwortung für das Ganze zu übernehmen. Anfällig werden sie, wenn die tolerierenden Parteien selbst unter Druck geraten.",
+  "lit": [
+   {
+    "a": "Kaare Strøm",
+    "j": 1990,
+    "t": "Minority Government and Majority Rule",
+    "z": "Cambridge University Press",
+    "u": "https://scholar.google.com/scholar?q=Str%C3%B8m+1990+Minority+Government+and+Majority+Rule"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-10",
+  "nr": "3",
+  "rub": "Was das Geld macht",
+  "thema": "Zinsregeln",
+  "frage": "Ist eine Zinserhöhung bei rund 3,8 Prozent Inflation folgerichtig?",
+  "befund": "Nach der klassischen Taylor-Regel ja: Liegt die Inflation deutlich über dem Ziel, soll der Leitzins stärker steigen als die Inflation selbst, damit der reale Zins anzieht. Gemessen daran ist eine Anhebung bei einer Kerninflation über drei Prozent eher vorsichtig als übertrieben.",
+  "lit": [
+   {
+    "a": "John B. Taylor",
+    "j": 1993,
+    "t": "Discretion versus policy rules in practice",
+    "z": "Carnegie-Rochester Conference Series on Public Policy 39",
+    "u": "https://scholar.google.com/scholar?q=Taylor+1993+Discretion+versus+policy+rules+in+practice"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-10",
+  "nr": "3",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Wehrpflicht",
+  "frage": "Was kostet eine Wehrpflicht volkswirtschaftlich?",
+  "befund": "Die ökonomische Forschung sieht in der Wehrpflicht eine versteckte Steuer auf junge Männer: Sie wirkt im Budget billig, verursacht aber Kosten durch entgangene Ausbildung und Erwerbsjahre. Für Länder mit hohem Personalbedarf kann sie trotzdem die politisch einfachere Lösung sein.",
+  "lit": [
+   {
+    "a": "Panu Poutvaara, Andreas Wagener",
+    "j": 2007,
+    "t": "To draft or not to draft? Inefficiency, generational incidence, and political economy of military conscription",
+    "z": "European Journal of Political Economy",
+    "u": "https://scholar.google.com/scholar?q=Poutvaara+Wagener+2007+To+draft+or+not+to+draft"
+   }
+  ]
+ },
+ {
   "d": "2026-12-09",
   "nr": "2",
   "rub": "Für den Kaffeehaustisch",
