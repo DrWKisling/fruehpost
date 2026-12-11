@@ -1,5 +1,39 @@
 [
  {
+  "d": "2026-12-11",
+  "nr": "4",
+  "rub": "Das große Welttheater",
+  "thema": "Handel & Zölle",
+  "frage": "Wer zahlt im Handelsstreit zwischen den USA und China die Zölle?",
+  "befund": "Für die Zölle von 2018 zeigen Amiti, Redding und Weinstein, dass sie nahezu vollständig auf die Preise in den USA durchschlugen. Die Last trugen also vor allem amerikanische Importeure und Verbraucher, nicht die chinesischen Exporteure. Ein verlängerter Handelsfrieden schont daher auch die eigene Wirtschaft.",
+  "lit": [
+   {
+    "a": "Mary Amiti, Stephen J. Redding, David E. Weinstein",
+    "j": 2019,
+    "t": "The Impact of the 2018 Tariffs on Prices and Welfare",
+    "z": "Journal of Economic Perspectives 33(4)",
+    "u": "https://doi.org/10.1257/jep.33.4.187"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-11",
+  "nr": "4",
+  "rub": "Was das Geld macht",
+  "thema": "Energie & Kernkraft",
+  "frage": "Werden Atomkraftwerke billiger, wenn man viele baut?",
+  "befund": "Nicht zwangsläufig. Grubler zeigt am französischen Ausbauprogramm, dass die Baukosten je Kilowatt trotz standardisierter Serien mit der Zeit stiegen statt fielen, ein Fall negativen Lernens. Gründe waren wachsende Komplexität und Sicherheitsauflagen. Die EPR2-Serie soll genau diesen Effekt umkehren.",
+  "lit": [
+   {
+    "a": "Arnulf Grubler",
+    "j": 2010,
+    "t": "The costs of the French nuclear scale-up: A case of negative learning by doing",
+    "z": "Energy Policy 38(9)",
+    "u": "https://ideas.repec.org/a/eee/enepol/v38y2010i9p5174-5188.html"
+   }
+  ]
+ },
+ {
   "d": "2026-12-10",
   "nr": "3",
   "rub": "Das große Welttheater",
