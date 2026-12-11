@@ -56,7 +56,7 @@ Die Frühpost soll die Welt in ihrer Breite zeigen, nicht nur Krisen, Kriege und
 - **Regionen streuen:** Neben Europa, den USA und dem Nahen Osten bewusst auch Afrika, Lateinamerika und Asien.
 - **Krieg und Sicherheit** zusammen in höchstens zwei Rubriken, also etwa im Welttheater und einer Meldung, nicht in vier.
 - **Blick zurück:** Vor dem Schreiben die letzten drei Ausgaben lesen. Ein Thema kommt nur wieder, wenn es wirklich Neues gibt, und dann in einer anderen Rubrik oder mit anderem Blickwinkel.
-- **Quellen streuen:** Höchstens drei Links pro Medium und Ausgabe. Nicht alles aus einer Übersichtsseite holen, sondern gezielt suchen: Der Standard, Die Presse, ORF, Falter, NZZ, Süddeutsche, FAZ, Guardian, Financial Times, Le Monde, El País, Reuters, AP, BBC, fachlich Nature, Science, The Conversation.
+- **Quellen streuen:** siehe Abschnitt Quellen. Nie eine Übersichtsseite oder einen Nachrichtenticker als Hauptquelle verwenden.
 - **Wien abwechslungsreich:** Das Wetter höchstens als eine knappe Zeile. Dazu Grätzl, Öffis, Stadtentwicklung, Gastronomie, Neueröffnungen, Bildung, Kurioses aus der Stadt, nicht nur Rathauspolitik.
 
 ## Aufbau werktags (Reihenfolge fest)
@@ -104,9 +104,22 @@ Wie werktags, mit diesen Unterschieden:
 
 ## Quellen
 
-- Rangfolge: Primärquellen (Institutionen, Veranstalter, Zeitschriften) – Agenturen (Reuters, AP, AFP, APA, dpa) – Qualitätspresse (FT, Economist, NZZ, Standard, Presse, ORF, FAZ, SZ, El País) – Sekundärquellen nur als Hinweisgeber.
+Die Frühpost soll zeigen, was in der Welt los ist, aus vielen Häusern und Ländern, nicht aus einem Ticker.
+
+- **Breite Mischung pro Ausgabe:** mindestens acht verschiedene Medien, höchstens zwei Links pro Medium. Jede Ausgabe mischt drei Kreise:
+  - Österreich und Wien: Der Standard, Die Presse, ORF, Kurier, Falter, Salzburger Nachrichten, APA, wien.gv.at, MeinBezirk
+  - deutschsprachig: NZZ, Süddeutsche, FAZ, Die Zeit, Spiegel, Handelsblatt, SRF
+  - international, ausdrücklich erwünscht: The Economist, New York Times, Financial Times, Wall Street Journal, Washington Post, Guardian, BBC, Bloomberg, Le Monde, El País, Corriere della Sera, Al Jazeera, Nikkei Asia, South China Morning Post, The Hindu, Folha de São Paulo, Mail & Guardian; Agenturen Reuters, AP, AFP
+- **Euronews und ähnliche Sammelseiten** höchstens einmal pro Ausgabe.
+- **Fremdsprachige Artikel** auf Deutsch wiedergeben, in eigenen Worten. Am Link steht die Originalsprache (siehe Gestaltung). Bezahlschranken sind in Ordnung, wenn sich der Inhalt aus dem frei lesbaren Teil, der Agenturmeldung oder einer zweiten Quelle belegen lässt.
+- Rangfolge: Primärquellen (Institutionen, Veranstalter, Zeitschriften) – Agenturen – Qualitätspresse – Sekundärquellen nur als Hinweisgeber.
 - Jede Zahl und jede Meldung durch eine abgerufene, aktuelle Quelle gedeckt. Nichts aus dem Gedächtnis.
 - Alles in eigenen Worten. Zitate unter 15 Wörtern, höchstens eines pro Quelle.
+- Vor dem Veröffentlichen zählen: Wie viele verschiedene Medien? Wie viele Links pro Medium? Wird eine Grenze verfehlt, Quellen austauschen.
+
+## Sprachkennung an Links
+
+Verweist ein ↗-Link auf einen Artikel in einer anderen Sprache als Deutsch, steht die Sprache im Link: `<a class="more" href="…" …>↗ <span class="lang">EN</span></a>` (EN, ES, FR, IT usw.). Deutschsprachige Links bleiben ein schlichtes ↗.
 
 ## Daten (neue Einträge an den Anfang der Arrays; JSON mit Python laden und speichern, ensure_ascii=False, indent=1)
 

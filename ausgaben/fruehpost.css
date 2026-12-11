@@ -79,3 +79,5 @@ ul.items li:first-child::before{top:12px}
   .cal td{display:block;border:0;padding:0;width:auto}
   .cal td:first-child{font-size:12px;margin-bottom:2px}
 }
+
+.more .lang{font:11px/1 "Courier Prime",monospace;letter-spacing:.06em;vertical-align:1px;opacity:.75}

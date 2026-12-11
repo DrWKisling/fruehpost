@@ -206,8 +206,12 @@ const refresh=async(manual)=>{
   const newest=[...ISS].sort((a,b)=>b.d.localeCompare(a.d)||String(b.nr).localeCompare(String(a.nr)))[0];
   const reading=!$('reader').hidden;
   drawPapers();drawSources();
-  if(!keep||!reading||(newest&&newest.f!==keep.f&&manual!=='same')){drawIssues()}
-  else{const h=$('issues').innerHTML;drawIssues();open(ISS.find(i=>i.f===keep.f)||newest)}
+  drawIssues();
+  if(keep&&reading){
+    const target=(newest&&newest.f!==keep.f&&manual!==true)?newest:(ISS.find(i=>i.f===keep.f)||newest);
+    if(target===keep||target.f===keep.f){try{keepY=$('frame').contentWindow.scrollY||0}catch(e){keepY=0}}
+    open(target);
+  }
   if(manual===true)toast('Aktualisiert');
 };
 const pull=(scroller,target)=>{let y0=null,armed=false;
@@ -217,7 +221,16 @@ const pull=(scroller,target)=>{let y0=null,armed=false;
 };
 for(const v of document.querySelectorAll('.view'))pull(v,v);
 $('frame').addEventListener('load',()=>{try{const d=$('frame').contentDocument;pull(d.scrollingElement||d.documentElement,d)}catch(e){}});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-last>60000)refresh(false)});
+// iOS legt Web-Apps im Hintergrund schlafen; danach reagiert der eingebettete Rahmen oft nicht mehr auf Tipper.
+// Darum beim Zurückkehren die geöffnete Ausgabe immer frisch laden und die Leseposition wiederherstellen.
+let keepY=0;
+$('frame').addEventListener('load',()=>{if(keepY){try{$('frame').contentWindow.scrollTo(0,keepY)}catch(e){}keepY=0}});
+const revive=()=>{
+  if(Date.now()-last>60000){refresh(false);return}
+  if(!$('reader').hidden&&cur){try{keepY=$('frame').contentWindow.scrollY||0}catch(e){keepY=0}$('frame').src=cur.f+'?v='+Date.now()}
+};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')revive()});
+window.addEventListener('pageshow',e=>{if(e.persisted)revive()});
 
 (async()=>{
   last=Date.now();
@@ -226,7 +239,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
   const h=location.hash.slice(1);if(['forschung','quellen'].includes(h))show('v-'+h);
 })();
 
-if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js?v=3').then(r=>r.update()).catch(()=>{})}catch(e){}}
+if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js?v=4').then(r=>r.update()).catch(()=>{})}catch(e){}}
 }
 </script>
 </body>
