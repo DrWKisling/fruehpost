@@ -1,5 +1,39 @@
 [
  {
+  "d": "2026-12-12",
+  "nr": "5",
+  "rub": "Das große Welttheater",
+  "thema": "Kriegsbefugnisse",
+  "frage": "Kann der Kongress einen Präsidenten wirklich von einem Krieg abhalten?",
+  "befund": "Howell und Pevehouse zeigen, dass Präsidenten seltener Truppen einsetzen, wenn die Gegenpartei den Kongress beherrscht. Der Einfluss wirkt oft weniger über bindende Gesetze als über öffentlichen Druck und Zweifel an der Entschlossenheit der USA. Mit der demokratischen Mehrheit ab Jänner wächst dieser Hebel.",
+  "lit": [
+   {
+    "a": "William G. Howell, Jon C. Pevehouse",
+    "j": 2007,
+    "t": "While Dangers Gather: Congressional Checks on Presidential War Powers",
+    "z": "Princeton University Press",
+    "u": "https://press.princeton.edu/books/ebook/9781400840830/while-dangers-gather-pdf"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-12",
+  "nr": "5",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Pressefreiheit & Justiz",
+  "frage": "Warum wirken Einschüchterungsklagen, selbst wenn sie vor Gericht wenig Aussicht haben?",
+  "befund": "Pring und Canan, die den Begriff SLAPP prägten, beschreiben Klagen gegen Bürger, die Petitionen einreichen, aussagen oder Leserbriefe schreiben. Solche Verfahren schrecken die meisten Betroffenen ab, sie werden danach weniger aktiv. Deshalb setzen Anti-SLAPP-Gesetze früh an und machen das Klagen teurer.",
+  "lit": [
+   {
+    "a": "George W. Pring, Penelope Canan",
+    "j": 1996,
+    "t": "SLAPPs: Getting Sued for Speaking Out",
+    "z": "Temple University Press",
+    "u": "https://search.worldcat.org/title/SLAPPs-:-getting-sued-for-speaking-out/oclc/32275634"
+   }
+  ]
+ },
+ {
   "d": "2026-12-11",
   "nr": "4",
   "rub": "Das große Welttheater",
