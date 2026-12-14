@@ -1,5 +1,56 @@
 [
  {
+  "d": "2026-12-14",
+  "nr": "6",
+  "rub": "Das große Welttheater",
+  "thema": "Handel & Zölle",
+  "frage": "Wer zahlt die Zölle in einem Handelskrieg zwischen den USA und China?",
+  "befund": "Fajgelbaum und Koautoren zeigen für die Zölle von 2018, dass die Importpreise in den USA fast vollständig um den Zoll stiegen, die Last also bei amerikanischen Käufern und Firmen lag. Die Vergeltungszölle trafen vor allem die Landwirtschaft. Ein Waffenstillstand entlastet damit zuerst die eigenen Konsumenten und Farmer.",
+  "lit": [
+   {
+    "a": "Pablo D. Fajgelbaum, Pinelopi K. Goldberg, Patrick J. Kennedy, Amit K. Khandelwal",
+    "j": 2020,
+    "t": "The Return to Protectionism",
+    "z": "Quarterly Journal of Economics",
+    "u": "https://doi.org/10.1093/qje/qjz036"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-14",
+  "nr": "6",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Familienpolitik",
+  "frage": "Was bewirken Geldleistungen für Familien bei Kindern?",
+  "befund": "Milligan und Stabile finden anhand kanadischer Kindergeld-Erhöhungen messbare Verbesserungen bei der psychischen Gesundheit von Müttern und Kindern sowie bei einigen Bildungsergebnissen. Wird eine Leistung nicht an die Teuerung angepasst, verliert sie real an Wert, und damit schrumpft auch diese Wirkung.",
+  "lit": [
+   {
+    "a": "Kevin Milligan, Mark Stabile",
+    "j": 2011,
+    "t": "Do Child Tax Benefits Affect the Well-Being of Children? Evidence from Canadian Child Benefit Expansions",
+    "z": "American Economic Journal: Economic Policy",
+    "u": "https://doi.org/10.1257/pol.3.3.175"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-14",
+  "nr": "6",
+  "rub": "Was das Geld macht",
+  "thema": "Rohstoffe & Konflikt",
+  "frage": "Warum reagiert der Ölpreis so stark auf Kriegsnachrichten?",
+  "befund": "Kilian unterscheidet Angebotsschocks, Nachfrageschocks und vorsorgliche Nachfrage aus Angst vor künftigen Engpässen. Gerade diese Angstkomponente kann den Preis rasch treiben und ebenso rasch fallen lassen, wenn Hoffnung auf Entspannung aufkommt.",
+  "lit": [
+   {
+    "a": "Lutz Kilian",
+    "j": 2009,
+    "t": "Not All Oil Price Shocks Are Alike: Disentangling Demand and Supply Shocks in the Crude Oil Market",
+    "z": "American Economic Review",
+    "u": "https://doi.org/10.1257/aer.99.3.1053"
+   }
+  ]
+ },
+ {
   "d": "2026-12-12",
   "nr": "5",
   "rub": "Das große Welttheater",
