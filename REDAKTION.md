@@ -19,7 +19,14 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
 
-- Prägnant: Das Niveau kommt aus der Wortwahl, nicht aus der Satzlänge. Jedes Wort muss tragen. Ein Punkt in den Listen hat meist einen Satz, selten zwei. Kein Inhalt geht verloren, nur Ballast.
+- Verständlich vor allem anderen: Jeder Satz muss beim ersten Lesen verstanden werden.
+  - Ein Satz, ein Gedanke. Höchstens etwa 20 Wörter pro Satz.
+  - Keine eingeschobenen Relativsätze („Der Waffenstillstand, für den Peking …, läuft aus“) und keine Einschübe in Kommas mitten im Satz. Stattdessen zwei Sätze.
+  - Subjekt und Verb früh. Wer tut was, dann warum.
+  - Fehlender Zusammenhang wird ergänzt, nicht vorausgesetzt (wer ist Roelf Meyer, wem gegenüber, was folgt daraus).
+  - Keine Verwaltungs- oder Fachwörter wie „wertgesichert“ ohne Not.
+  - Prägnant heißt kurz, nicht vollgepackt. Lieber zwei klare Sätze als einer, in den alles hineingestopft ist.
+- Prägnant: Das Niveau kommt aus der Wortwahl, nicht aus der Satzlänge. Jedes Wort muss tragen. Ein Punkt in den Listen hat ein bis zwei kurze Sätze. Kein Inhalt geht verloren, nur Ballast.
 - Flüssig und gut lesbar, aber mit Gewicht: präziser Wortschatz, gepflegte Syntax, ein Nebensatz ist erlaubt, wenn er den Gedanken trägt. Weder Telegrammstil noch Kindersprache.
 - Satzrhythmus variieren. Nicht drei gleich gebaute Hauptsätze hintereinander.
 - Jeder Punkt soll mehr leisten als die Schlagzeile: ein Detail, eine Folge, ein Zusammenhang, der den Leser klüger macht.
@@ -37,6 +44,8 @@ Vorher, zu simpel → Nachher, richtiges Niveau:
 - „Die ganze Vorführung dauerte 90 Minuten.“ → „Das Publikum sah eine Zukunft, die erst zwei Jahrzehnte später in den Büros ankommen sollte.“
 
 Prägnant statt lang: „Der Landtag befasst sich heute mit dem neuen Gesundheitsplan, der Deutschförderung an den Schulen und der Zukunft der Flugrettung.“ → „Der Landtag berät über Gesundheitsplan, Deutschförderung und Flugrettung.“
+
+Verschachtelt → klar: „Ihr Waffenstillstand im Handelskrieg, für den Peking Sojabohnen kauft und Exportsperren aussetzt, läuft am 10. Jänner aus.“ → „Es geht um ihren Waffenstillstand im Handelskrieg. Peking kauft dafür Sojabohnen und setzt Exportsperren aus. Am 10. Jänner läuft die Abmachung aus.“
 
 Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morgenkolumne der NZZ? Wenn es nach Schulbuch oder nach Agenturticker klingt, umschreiben.
 
