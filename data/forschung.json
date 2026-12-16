@@ -1,5 +1,56 @@
 [
  {
+  "d": "2026-12-16",
+  "nr": "7",
+  "rub": "Das große Welttheater",
+  "thema": "Sanktionen",
+  "frage": "Was bringt es, diplomatische Beziehungen abzubrechen?",
+  "befund": "Tara Maller untersucht die diplomatische Isolation als Druckmittel der USA. Sie kommt zum Schluss, dass der Abbruch von Kontakten oft übersehene Kosten hat: Es gehen Informationen über das Zielland, Gesprächskanäle und Einfluss verloren. Auch andere Druckmittel wie Wirtschaftssanktionen können dadurch schwächer werden.",
+  "lit": [
+   {
+    "a": "Tara Maller",
+    "j": 2010,
+    "t": "Diplomacy Derailed: The Consequences of Diplomatic Sanctions",
+    "z": "The Washington Quarterly",
+    "u": "https://www.belfercenter.org/publication/diplomacy-derailed-consequences-diplomatic-sanctions"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-16",
+  "nr": "7",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Löhne & Kollektivverträge",
+  "frage": "Was leisten Kollektivverträge für eine ganze Branche?",
+  "befund": "Jäger, Noy und Schoefer beschreiben das deutsche Modell aus Branchenverträgen und Mitbestimmung. Seine Flexibilität kann die Arbeitslosigkeit senken, lässt aber auch die Tarifbindung bröckeln und die Ungleichheit steigen. Zwischen Beweglichkeit und gemeinsamem Schutz besteht demnach ein Zielkonflikt.",
+  "lit": [
+   {
+    "a": "Simon Jäger, Shakked Noy, Benjamin Schoefer",
+    "j": 2022,
+    "t": "The German Model of Industrial Relations: Balancing Flexibility and Collective Action",
+    "z": "Journal of Economic Perspectives",
+    "u": "https://doi.org/10.1257/jep.36.4.53"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-16",
+  "nr": "7",
+  "rub": "Was das Geld macht",
+  "thema": "Technik & Verkehr",
+  "frage": "Bleiben Fahrer aufmerksam, wenn das Auto mitlenkt?",
+  "befund": "Morando und Koautoren werteten 290 Situationen aus, in denen Tesla-Fahrer den Autopiloten auf Autobahnen selbst abschalteten. Mit aktivem System waren die Blicke weg von der Straße länger als beim Fahren von Hand. Von den Blicken nach unten oder zur Mittelkonsole, die nichts mit dem Fahren zu tun hatten, dauerten 22 Prozent mehr als zwei Sekunden.",
+  "lit": [
+   {
+    "a": "Alberto Morando, Pnina Gershon, Bruce Mehler, Bryan Reimer",
+    "j": 2021,
+    "t": "A model for naturalistic glance behavior around Tesla Autopilot disengagements",
+    "z": "Accident Analysis & Prevention",
+    "u": "https://doi.org/10.1016/j.aap.2021.106348"
+   }
+  ]
+ },
+ {
   "d": "2026-12-14",
   "nr": "6",
   "rub": "Das große Welttheater",
