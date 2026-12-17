@@ -1,5 +1,56 @@
 [
  {
+  "d": "2026-12-17",
+  "nr": "8",
+  "rub": "Das große Welttheater",
+  "thema": "Handel & Zölle",
+  "frage": "Bringen Freihandelsabkommen wirklich mehr Handel?",
+  "befund": "Baier und Bergstrand zeigen, dass einfache Schätzungen den Effekt stark unterschätzen. Der Grund: Länder schließen solche Abkommen nicht zufällig. Berücksichtigt man das, fällt die geschätzte Wirkung auf den Handel etwa fünfmal so groß aus.",
+  "lit": [
+   {
+    "a": "Scott L. Baier, Jeffrey H. Bergstrand",
+    "j": 2007,
+    "t": "Do free trade agreements actually increase members' international trade?",
+    "z": "Journal of International Economics",
+    "u": "https://ideas.repec.org/p/fip/fedawp/2005-03.html"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-17",
+  "nr": "8",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Konsum & Preise",
+  "frage": "Wer verliert, wenn jeder Kunde seinen eigenen Preis bekommt?",
+  "befund": "Dubé und Misra testeten personalisierte Preise in einem Feldexperiment. Der erwartete Gewinn des Unternehmens stieg gegenüber einem optimalen Einheitspreis um rund 19 Prozent, die Konsumenten insgesamt verloren. Dennoch zahlte sich die Personalisierung für mehr als 60 Prozent der Kunden aus.",
+  "lit": [
+   {
+    "a": "Jean-Pierre Dubé, Sanjog Misra",
+    "j": 2023,
+    "t": "Personalized Pricing and Consumer Welfare",
+    "z": "Journal of Political Economy",
+    "u": "https://doi.org/10.1086/720793"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-17",
+  "nr": "8",
+  "rub": "Was das Geld macht",
+  "thema": "Geldpolitik & Inflation",
+  "frage": "Warum ist teure Energie für Notenbanken so heikel?",
+  "befund": "Känzig untersucht, wie Nachrichten über ein knapperes Ölangebot auf die US-Wirtschaft wirken. Der Ölpreis steigt sofort, die Wirtschaftsleistung sinkt, Preise und Inflationserwartungen steigen. Notenbanken stehen damit vor einem Zielkonflikt: Höhere Zinsen dämpfen die Teuerung, belasten aber die Konjunktur.",
+  "lit": [
+   {
+    "a": "Diego R. Känzig",
+    "j": 2021,
+    "t": "The Macroeconomic Effects of Oil Supply News: Evidence from OPEC Announcements",
+    "z": "American Economic Review",
+    "u": "https://doi.org/10.1257/aer.20190964"
+   }
+  ]
+ },
+ {
   "d": "2026-12-16",
   "nr": "7",
   "rub": "Das große Welttheater",
