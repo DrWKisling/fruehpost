@@ -34,6 +34,8 @@ Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für
 - Keine Füllwörter („also“, „ja“, „ganz“), keine Erklärsätze für Selbstverständliches, keine Floskeln.
 - Keine Strichpunkte, keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext.
 - Zahlen sparsam: nur die eine Zahl, die zählt.
+- **Übersetzen heißt neu schreiben.** Fremdsprachige Quellen nie Satz für Satz übertragen. Erst verstehen, dann auf Deutsch so formulieren, wie es ein deutschsprachiger Journalist schreiben würde. Englische Satzbau-Muster vermeiden (Partizipketten, „laut Sicherheitskreisen“ an den Satzanfang, Substantivhäufung). Prüffrage: Würde man den Satz so in Wien beim Kaffee sagen?
+- **Sätze in Originalsprache** (im Tellerrand) müssen wie von einem Muttersprachler klingen, idiomatisch, nicht wie eine Übersetzung aus dem Deutschen.
 - Fachbegriffe beim ersten Mal kurz erklären („die US-Notenbank“ statt nur „Fed“), ohne zu belehren.
 - Nichts hinzuerfinden, um einen Satz eleganter zu machen. Jede Behauptung muss durch die verlinkte Quelle gedeckt sein.
 
@@ -55,6 +57,17 @@ Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morge
 - Höchstens 3 Meldungen pro Rubrik; Kultur höchstens 3–4 Termine.
 - „Einordnung“ höchstens zweimal pro Ausgabe, je ein bis zwei Sätze.
 - Werktags etwa 500 Wörter, höchstens 600. Sonntags etwa 700. Wird es länger, zuerst kürzen, nicht verdichten: lieber einen Punkt streichen als Sätze in den Telegrammstil pressen.
+
+## Nachrichtenlage zuerst (vor jeder Themenwahl)
+
+Die Frühpost muss enthalten, worüber Europa an diesem Morgen spricht. Vielfalt kommt danach, nie statt der großen Themen.
+
+1. **Leitmedien sichten:** Vor dem Schreiben die aktuellen Top-Meldungen von mindestens sechs Leitmedien erfassen. Feste Liste: Der Standard (RSS: https://www.derstandard.at/rss), Falter, ORF (https://orf.at), Die Presse, Spiegel, Süddeutsche oder FAZ, NZZ, New York Times, The Economist, Guardian oder BBC, Le Monde oder El País. Ist eine Startseite nicht abrufbar, per WebSearch nach „[Medium] heute“ oder über den RSS-Feed suchen.
+2. **Ranking:** Ein Thema, das bei drei oder mehr dieser Medien oben steht, ist ein Pflichtthema. Pflichtthemen kommen ins Welttheater, in den Kaffeehaustisch oder ins Geld. Die zwei, drei größten stehen im kleinen Braunen.
+3. **Europa und Österreich gehören dazu:** Große Entscheidungen in Brüssel, Berlin, Paris oder Wien (EZB-Zinsentscheid, Bundestag, Nationalrat, Wahlen) haben Vorrang vor Randmeldungen aus fernen Ländern.
+4. **Erst dann** mit den Regeln zur Themenvielfalt ergänzen: Die Exoten (Uganda, Paraguay) sind Würze für den dritten Platz, nicht Ersatz für die Leitthemen.
+
+Beispiel für einen Fehler: Am 18.12. fehlten die Abstimmung im US-Kongress über die Epstein-Akten und das AfD-Verbotsverfahren im Bundesrat, während eine Festnahme in Uganda drinstand. Die EZB-Zinserhöhung war in einem Nebensatz zu Japan versteckt.
 
 ## Themenvielfalt (genauso wichtig wie Sprache und Länge)
 
@@ -139,6 +152,7 @@ Verweist ein ↗-Link auf einen Artikel in einer anderen Sprache als Deutsch, st
 ## Ablauf
 
 1. Prüfen, ob es für heute schon eine Ausgabe gibt; wenn ja, beenden.
+1a. Nachrichtenlage erfassen (Abschnitt „Nachrichtenlage zuerst“) und die Pflichtthemen festlegen.
 2. Letzte Ausgabe lesen (Wiederholungen vermeiden; angekündigte Termine nachverfolgen).
 3. Für jede Rubrik aktuell recherchieren.
 4. Ausgabe als ausgaben/JJJJ-MM-TT.html nach der passenden Vorlage schreiben.
