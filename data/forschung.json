@@ -1,5 +1,39 @@
 [
  {
+  "d": "2026-12-18",
+  "nr": "9",
+  "rub": "Das große Welttheater",
+  "thema": "Rohstoffe & Konflikt",
+  "frage": "Was kostet es die Welt, wenn die Straße von Hormus ausfällt?",
+  "befund": "Ökonomen der Federal Reserve Bank of Dallas haben im März eine Sperre durchgerechnet, die fast ein Fünftel des weltweiten Öls vom Markt nimmt. Das Wachstum der Weltwirtschaft fiele im ersten betroffenen Quartal um 2,9 Prozentpunkte, auf das Jahr hochgerechnet. Entscheidend ist die Dauer: Öffnet die Meerenge nach einem Quartal, erholt sich die Konjunktur rasch, bei drei Quartalen bleibt der Schaden groß.",
+  "lit": [
+   {
+    "a": "Lutz Kilian, Michael Plante, Alexander W. Richter",
+    "j": 2026,
+    "t": "What the closure of the Strait of Hormuz means for the global economy",
+    "z": "Federal Reserve Bank of Dallas, Dallas Fed Economics",
+    "u": "https://www.dallasfed.org/research/economics/2026/0320"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-18",
+  "nr": "9",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Digitales & Gesellschaft",
+  "frage": "Machen soziale Medien wirklich abhängig?",
+  "befund": "Ein Experiment mit zufällig ausgewählten Gruppen spricht dafür. Wer zeitweise Geld für weniger Nutzung bekam, nutzte soziale Medien auch danach seltener. Die Autoren schätzen, dass rund 31 Prozent der Nutzung auf mangelnde Selbstkontrolle zurückgehen.",
+  "lit": [
+   {
+    "a": "Hunt Allcott, Matthew Gentzkow, Lena Song",
+    "j": 2022,
+    "t": "Digital Addiction",
+    "z": "American Economic Review",
+    "u": "https://www.aeaweb.org/doi/10.1257/aer.20210867"
+   }
+  ]
+ },
+ {
   "d": "2026-12-17",
   "nr": "8",
   "rub": "Das große Welttheater",
