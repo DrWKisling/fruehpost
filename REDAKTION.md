@@ -19,9 +19,14 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
 
-- Eleganz: Die Sätze einer Meldung hängen zusammen und erzählen. Übergänge, die den Gedanken weiterführen („Was das bedeutet, zeigte sich gestern …“, „Eine Lücke hat der Kreml allerdings bestätigt: …“), statt aneinandergereihter Hauptsätze. Präzise Verben (verweigern, ausloten, kippen, drängen) statt farbloser (machen, haben, geben). Kein „laut Medienberichten“ am Satzanfang, die Quelle steht am Ende oder im Link.
-  - Vorher: „Gestern trafen Drohnen vor Rumäniens Küste drei Handelsschiffe. Bukarest macht Moskau verantwortlich.“ Nachher: „Was das bedeutet, zeigte sich gestern vor der rumänischen Küste. Drohnen trafen dort drei Handelsschiffe, Bukarest macht Moskau dafür verantwortlich.“
-  - Vorher: „1843 erschien Dickens’ ‚Weihnachtsgeschichte‘, geschrieben in Geldnot, rasch ausverkauft, trotzdem kaum ein Gewinn.“ Nachher: „Er schrieb sie aus Geldnot, und obwohl die erste Auflage rasch vergriffen war, blieb ihm kaum etwas davon.“
+- **Ton: gehobene Nachrichtensprache.** Sachlich, knapp, präzise, wie die Kurzmeldungen von NZZ, FAZ oder Standard. Nicht blumig, keine erzählerischen Überleitungen, keine Stimmungswörter. Eloquent heißt hier: genaue Wörter und sauberer Satzbau, nicht Ausschmückung.
+- **Aufbau jeder Meldung (umgekehrte Pyramide):**
+  1. Der erste Satz sagt klar, worum es geht: wer, was, wo. Wer nur ihn liest, ist informiert.
+  2. Dann ein bis zwei Sätze mit den zwei, drei wichtigsten Details: Zahl, Grund, Folge oder nächster Schritt.
+  3. Mehr nicht. Was nicht zum Kern gehört, fällt weg.
+  - Beispiel: „Der Verfassungsgerichtshof hat die geplante Überwachung von Messengerdiensten gekippt. Zulässig wäre sie im Prinzip, doch das Gesetz regelt die Kontrolle der Spähsoftware nicht ausreichend.“
+  - Beim Schwerpunkt (Welttheater) gilt dasselbe: Der erste Satz fasst die Geschichte zusammen, die folgenden liefern Hintergrund und Ausblick.
+- Präzise Verben (kippen, verweigern, ausloten, drängen) statt farbloser (machen, haben, geben). Kein „laut Medienberichten“ am Satzanfang, die Quelle steht im Link.
 - Verständlich vor allem anderen: Jeder Satz muss beim ersten Lesen verstanden werden.
   - Ein Satz, ein Gedanke. Höchstens etwa 20 Wörter pro Satz.
   - Keine eingeschobenen Relativsätze („Der Waffenstillstand, für den Peking …, läuft aus“) und keine Einschübe in Kommas mitten im Satz. Stattdessen zwei Sätze.
