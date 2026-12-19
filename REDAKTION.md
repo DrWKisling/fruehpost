@@ -50,7 +50,6 @@ Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für
 - Strichpunkte sind erlaubt, sparsam. Keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext.
 - Zahlen sparsam: nur die eine Zahl, die zählt.
 - **Übersetzen heißt neu schreiben.** Fremdsprachige Quellen nie Satz für Satz übertragen. Erst verstehen, dann auf Deutsch so formulieren, wie es ein deutschsprachiger Journalist schreiben würde. Englische Satzbau-Muster vermeiden (Partizipketten, „laut Sicherheitskreisen“ an den Satzanfang, Substantivhäufung). Prüffrage: Würde die NZZ den Satz so drucken?
-- **Sätze in Originalsprache** (im Tellerrand) müssen wie von einem Muttersprachler klingen, idiomatisch, nicht wie eine Übersetzung aus dem Deutschen.
 - Fachbegriffe beim ersten Mal kurz erklären („die US-Notenbank“ statt nur „Fed“), ohne zu belehren.
 - Nichts hinzuerfinden, um einen Satz eleganter zu machen. Jede Behauptung muss durch die verlinkte Quelle gedeckt sein.
 
@@ -94,6 +93,10 @@ Die Frühpost soll die Welt in ihrer Breite zeigen, nicht nur Krisen, Kriege und
 
 ## Aufbau werktags (Reihenfolge fest)
 
+**Reihenfolge und Titel** (Haupttitel sachlich, der Wiener Name als Untertitel):
+Der kleine Braune → **Die Nachrichten** · Für den Kaffeehaustisch → **Der Schwerpunkt** · Das große Welttheater → **Wirtschaft** · Was das Geld macht → **Was in Wien so rennt** · Stadt → **Kultur** · Für Aug' und Ohr → **Presseschau** · Über'n Tellerrand → **Wissenschaft** · Aus dem Hörsaal → **Was fürs Gemüt** · Zum Durchatmen (als Ausklang am Ende).
+Erst der Nachrichtenblock, dann die Stadt, dann der Horizont, zuletzt die Muße. Die nummerierten Beschreibungen unten verwenden noch die alten Namen, gemeint sind dieselben Rubriken. Maßgeblich für Reihenfolge und Titel sind die Vorlagen.
+
 0. Kopf, „Guten Morgen.“ und **Der kleine Braune**: das Wichtigste in genau drei Zeilen, getrennt mit `<br>`, dazu als vierte Zeile eine Kuriosität, die mit „Und:“ beginnt und neugierig macht (Beispiel: „Und: Die Sonne hat mehr Silber als gedacht.“). Die Kuriosität stammt aus derselben Ausgabe, meist aus dem Gemüt oder dem Hörsaal, damit man sie weiter unten findet. Hier und nur hier ist Telegrammstil gewollt, wie eine Schlagzeile: höchstens sechs Wörter pro Zeile, kein „und“, keine Nebensätze (Beispiel: „AfD regiert erstmals ein Bundesland.“). Die Ausnahme gilt ausschließlich für den kleinen Braunen, alle anderen Rubriken folgen dem Abschnitt Sprache.
 1. **Was in Wien so rennt** · Stadt – 2–3 Stadtmeldungen, eine davon ein Tipp für heute (mit Uhrzeit).
 2. **Für den Kaffeehaustisch** · Die wichtigsten Meldungen – die drei wichtigsten Nachrichten des Tages aus der Nachrichtenlage (siehe dort), je ein bis zwei Sätze: *was* passiert ist und warum es zählt. Hier steht, was ein gut informierter Mensch heute wissen muss, nicht das Abseitige. Die Mischung Österreich, Europa, Welt ergibt sich meist von selbst. Kuriosa und Exoten gehören nicht hierher, sondern in Gemüt, Tellerrand oder Hörsaal.
@@ -107,7 +110,7 @@ Die Frühpost soll die Welt in ihrer Breite zeigen, nicht nur Krisen, Kriege und
    - **Das Wiener Wort** mit Bedeutung in wenigen Worten und Beispielsatz.
 5. **Was das Geld macht** · Wirtschaft – Kennzahlenleiste mit 4 Werten (US-Rendite 10 J., USD/JPY oder EUR/USD, S&P 500 oder DAX/ATX, EZB-Einlagensatz), dann 2–3 Meldungen. Notenbanken nur, wenn sie an diesem Tag wirklich entscheiden. Sonst abwechseln: Unternehmen, österreichische Wirtschaft, Arbeitsmarkt, Wohnen, Konsum und Preise, Handel, Technologie.
 6. **Für Aug' und Ohr** · Kunst & Kultur – 3–4 Termine in Wien (Uhrzeit, Ort), Film, Ausstellung oder Buch.
-7. **Über'n Tellerrand** · Wie's die anderen sehen – ein Thema, das sonst nirgends in der Ausgabe vorkommt (nie das Welttheater-Thema), gesehen aus zwei Ländern. Gern auch jenseits der großen Politik: ein Kulturstreit, ein Sportereignis, eine Wirtschaftsfrage, eine Gesellschaftsdebatte (werktags nie mehr als zwei Stimmen). Pro Medium ein Satz, der zeigt, was es betont, möglichst in der Originalsprache (Englisch oder Spanisch, sonst auf Deutsch), jeweils mit ↗. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, sonntags dazu etwa Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
+7. **Über'n Tellerrand** · Wie's die anderen sehen – ein Thema, das sonst nirgends in der Ausgabe vorkommt (nie das Welttheater-Thema), gesehen aus zwei Ländern. Gern auch jenseits der großen Politik: ein Kulturstreit, ein Sportereignis, eine Wirtschaftsfrage, eine Gesellschaftsdebatte (werktags nie mehr als zwei Stimmen). Pro Medium ein bis zwei Sätze **auf Deutsch**, die referieren, was das Medium betont, mit Zuschreibung („Die Zeitung feiert …“, „Das Portal führt … zurück“), jeweils mit ↗ und Sprachkennung. Keine selbst formulierten Sätze in Englisch oder Spanisch. Bevorzugt Medien aus den beteiligten Ländern plus eine dritte Perspektive (etwa Dawn und TOLOnews zu Pakistan und Afghanistan, sonntags dazu etwa Al Jazeera). Darunter eine Einordnung in einem Satz, die den Unterschied benennt (Klasse `why`, Label „Der Unterschied“).
    - Nur echte Unterschiede: Was ein Medium betont, muss im verlinkten Artikel stehen. Keine Gegensätze erfinden. Berichten alle gleich, steht genau das da.
    - Nur frei zugängliche Artikel verlinken. Keine wörtlichen Zitate über einige Wörter hinaus, sondern in eigenen Worten wiedergeben.
    - Gibt das Welttheater-Thema international nichts her, ein anderes Thema des Tages wählen.
@@ -125,7 +128,7 @@ Wie werktags, mit diesen Unterschieden:
 - Rubrik 3 als **Schwerpunkt der Woche** (Untertitel „Der Schwerpunkt der Woche“): das größte Thema der Woche ausführlich, 8–10 Sätze mit Vorgeschichte, Stand und Ausblick, dazu eine Einordnung und ein Long Read zum Weiterlesen (großer Essay oder Reportage aus Economist, NYT, FT, Zeit, NZZ, Falter o. Ä.).
 - Die Sonntagsausgabe darf etwa 800 Wörter lang sein.
 - Nach dem Gemüt zusätzlich **Für kleine Forscher** · Zum Ausprobieren mit Kindern: ein einfaches Experiment oder Spiel und ein kindgerechter Fakt, mit Link.
-- **Über'n Tellerrand** als Presseschau (Untertitel „Presseschau“): ein großes Thema der Woche, das nicht schon im Wochenrückblick steht, aus vier bis fünf Ländern, je ein Satz, darunter „Der Unterschied“.
+- **Presseschau** (Über'n Tellerrand): ein großes Thema der Woche, das nicht schon im Wochenrückblick steht, aus vier bis fünf Ländern, je ein Satz, darunter „Der Unterschied“.
 - Vor dem Hörsaal zusätzlich **Gustostückerl** · Zwei Räder & Okkasionen: 1–2 echte, aktuelle Angebote (Preis, Händler, Link) für Kleidung oder Motorrad-/Vespa-Ausrüstung im klassischen Retro- und Café-Racer-Stil, etwa Held oder Biltwell. Lieber keins als ein beliebiges.
 
 ## Gestaltung
