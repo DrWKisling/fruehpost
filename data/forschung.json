@@ -1,5 +1,63 @@
 [
  {
+  "d": "2026-12-19",
+  "nr": "10",
+  "rub": "Das große Welttheater",
+  "thema": "Krieg & Waffenruhe",
+  "frage": "Wann hält eine Waffenruhe?",
+  "befund": "Die Politologin Virginia Page Fortna hat untersucht, wie lange der Frieden nach Kriegen hält. Entscheidend ist auch der Inhalt der Abkommen: Entmilitarisierte Zonen, Garantien Dritter, Friedenstruppen und gemeinsame Kommissionen verlängern ihn. Das gilt selbst dann, wenn man Kriegsverlauf und Kräfteverhältnis berücksichtigt.",
+  "lit": [
+   {
+    "a": "Virginia Page Fortna",
+    "j": 2003,
+    "t": "Scraps of Paper? Agreements and the Durability of Peace",
+    "z": "International Organization",
+    "u": "https://doi.org/10.1017/S0020818303572046"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-19",
+  "nr": "10",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Parteien & Demokratie",
+  "frage": "Was geschieht, wenn ein Staat eine Partei verbietet?",
+  "befund": "Fernando Casal Bértoa und Angela Bourne haben Parteiverbote in Europa von 1945 bis 2015 erfasst und Deutschland, Spanien und die Türkei genauer verglichen. Das Verbot einer bedeutenden Partei lässt die Wählerschaft stärker wandern und verringert die Zersplitterung. Auch die Bildung von Regierungen folgt danach anderen Mustern.",
+  "lit": [
+   {
+    "a": "Fernando Casal Bértoa, Angela Bourne",
+    "j": 2017,
+    "t": "Prescribing democracy? Party proscription and party system stability in Germany, Spain and Turkey",
+    "z": "European Journal of Political Research",
+    "u": "https://doi.org/10.1111/1475-6765.12179"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-19",
+  "nr": "10",
+  "rub": "Was das Geld macht",
+  "thema": "Konsum & Preise",
+  "frage": "Vernichten Weihnachtsgeschenke Geld?",
+  "befund": "Joel Waldfogel fragte 1993 Studierende, was ihnen ihre Geschenke wert seien. Im Schnitt waren es knapp 84 Prozent des Kaufpreises, bei Geschenken von Freunden und Partnern mehr als bei jenen von Tanten und Großeltern. Spätere Befragungen kamen zum Gegenteil: Viele schätzen Geschenke höher ein als ihren Preis. Die Frage bleibt umstritten.",
+  "lit": [
+   {
+    "a": "Joel Waldfogel",
+    "j": 1993,
+    "t": "The Deadweight Loss of Christmas",
+    "z": "American Economic Review",
+    "u": "https://www.aeaweb.org/research/did-holiday-gift-giving-just-create-loss"
+   },
+   {
+    "a": "Sara J. Solnick, David Hemenway",
+    "j": 1996,
+    "t": "The Deadweight Loss of Christmas: Comment",
+    "z": "American Economic Review",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v86y1996i5p1299-1305.html"
+   }
+  ]
+ },
+ {
   "d": "2026-12-18",
   "nr": "9",
   "rub": "Das große Welttheater",
