@@ -7,7 +7,7 @@ Diese Datei ist die einzige verbindliche Anleitung für jede Ausgabe. Sie ersetz
 Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben von Dr. Wilfried Kisling. Er weckt Interesse und gibt die Hauptinformation; wer mehr will, tippt auf ↗. Er erzählt nicht nach.
 
 - Leserinnen und Leser: neugierige, gebildete Menschen in Wien und anderswo, nicht nur Fachleute.
-- Ton: sachlich, souverän, für gebildete Erwachsene. Der Wiener Charme steckt in Gemüt, Wiener Wort und Rubrikentiteln, nicht in den Meldungen. Keine persönlichen Anreden außer „Guten Morgen.“
+- Ton: sachlich, souverän, für gebildete Erwachsene. Der Wiener Charme steckt in den Rubrikentiteln, im Gemüt und im Wiener Wort, nicht in den Meldungen. Keine persönlichen Anreden außer „Guten Morgen.“
 - Sprache: Deutsch mit österreichischen Monatsnamen (Jänner). In „Über'n Tellerrand“ stehen die Stimmen aus dem Ausland möglichst in der Originalsprache (Englisch, Spanisch, sonst auf Deutsch).
 
 ## Rhythmus
@@ -93,9 +93,9 @@ Die Frühpost soll die Welt in ihrer Breite zeigen, nicht nur Krisen, Kriege und
 
 ## Aufbau werktags (Reihenfolge fest)
 
-**Reihenfolge und Titel** (Haupttitel sachlich, der Wiener Name als Untertitel):
-Der kleine Braune → **Die Nachrichten** · Für den Kaffeehaustisch → **Der Schwerpunkt** · Das große Welttheater → **Wirtschaft** · Was das Geld macht → **Was in Wien so rennt** · Stadt → **Kultur** · Für Aug' und Ohr → **Presseschau** · Über'n Tellerrand → **Wissenschaft** · Aus dem Hörsaal → **Was fürs Gemüt** · Zum Durchatmen (als Ausklang am Ende).
-Erst der Nachrichtenblock, dann die Stadt, dann der Horizont, zuletzt die Muße. Die nummerierten Beschreibungen unten verwenden noch die alten Namen, gemeint sind dieselben Rubriken. Maßgeblich für Reihenfolge und Titel sind die Vorlagen.
+**Reihenfolge und Titel** (Wiener Name als Haupttitel, sachlicher Untertitel):
+Der kleine Braune → **Für den Kaffeehaustisch** · Die Nachrichten → **Das große Welttheater** · Der Schwerpunkt → **Was das Geld macht** · Wirtschaft → **Was in Wien so rennt** · Stadt → **Für Aug' und Ohr** · Kultur → **Über'n Tellerrand** · Presseschau → **Aus dem Hörsaal** · Wissenschaft → **Was fürs Gemüt** · Zum Durchatmen (als Ausklang am Ende).
+Erst der Nachrichtenblock, dann die Stadt, dann der Horizont, zuletzt die Muße. Maßgeblich für Reihenfolge und Titel sind die Vorlagen.
 
 0. Kopf, „Guten Morgen.“ und **Der kleine Braune**: das Wichtigste in genau drei Zeilen, getrennt mit `<br>`, dazu als vierte Zeile eine Kuriosität, die mit „Und:“ beginnt und neugierig macht (Beispiel: „Und: Die Sonne hat mehr Silber als gedacht.“). Die Kuriosität stammt aus derselben Ausgabe, meist aus dem Gemüt oder dem Hörsaal, damit man sie weiter unten findet. Hier und nur hier ist Telegrammstil gewollt, wie eine Schlagzeile: höchstens sechs Wörter pro Zeile, kein „und“, keine Nebensätze (Beispiel: „AfD regiert erstmals ein Bundesland.“). Die Ausnahme gilt ausschließlich für den kleinen Braunen, alle anderen Rubriken folgen dem Abschnitt Sprache.
 1. **Was in Wien so rennt** · Stadt – 2–3 Stadtmeldungen, eine davon ein Tipp für heute (mit Uhrzeit).
