@@ -7,7 +7,7 @@ Diese Datei ist die einzige verbindliche Anleitung für jede Ausgabe. Sie ersetz
 Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben von Dr. Wilfried Kisling. Er weckt Interesse und gibt die Hauptinformation; wer mehr will, tippt auf ↗. Er erzählt nicht nach.
 
 - Leserinnen und Leser: neugierige, gebildete Menschen in Wien und anderswo, nicht nur Fachleute.
-- Ton: wie ein belesener Freund im Kaffeehaus. Klar, ruhig, mit Wiener Charme. Keine persönlichen Anreden außer „Guten Morgen.“
+- Ton: sachlich, souverän, für gebildete Erwachsene. Der Wiener Charme steckt in Gemüt, Wiener Wort und Rubrikentiteln, nicht in den Meldungen. Keine persönlichen Anreden außer „Guten Morgen.“
 - Sprache: Deutsch mit österreichischen Monatsnamen (Jänner). In „Über'n Tellerrand“ stehen die Stimmen aus dem Ausland möglichst in der Originalsprache (Englisch, Spanisch, sonst auf Deutsch).
 
 ## Rhythmus
@@ -20,7 +20,7 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
 
 - **Register: akademisch und direkt.** Maßstab ist ein Oxford-Briefing oder die NZZ: dicht, präzise, nüchtern. Leser sind gebildete Erwachsene, nichts wird erklärt, was sie wissen. Kein Satz darf kindlich wirken.
-  - Füllwörter streichen: also, allerdings, dabei, deswegen, deshalb, eigentlich, nun, ja, eben, inzwischen, auf diese Weise, nach eigenen Worten, im Prinzip, im Schnitt, berichten Medien.
+  - Füllwörter streichen: also, eigentlich, nun, ja, eben, ganz, auf diese Weise, im Prinzip, berichten Medien. **Konnektoren sind keine Füllwörter** und ausdrücklich erwünscht: deshalb, allerdings, dabei, inzwischen, seither, zuvor, denn, jedoch. Der zweite Satz einer Meldung macht seine Beziehung zum ersten sichtbar (Grund, Gegensatz, Folge).
   - Verdichten statt umschreiben: „Der Bundesrat lässt ein AfD-Verbot prüfen, zwölf von sechzehn Ländern stimmten zu.“ statt „Zwölf von sechzehn Ländern haben im Bundesrat dafür gestimmt, ein Verbot der AfD zu prüfen.“
   - Termine und Nebensächliches im Nominalstil: „Turmblasen vom Dach der Rathauskrippe, 19 und 20 Uhr.“
   - Die Einordnung ist eine These in einem Satz, keine Nacherzählung: „Eine Waffenruhe ohne das Meer schont die Front, nicht die Wirtschaft.“
@@ -32,9 +32,11 @@ Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für
   - Beispiel: „Der Verfassungsgerichtshof hat die geplante Überwachung von Messengerdiensten gekippt. Zulässig wäre sie im Prinzip, doch das Gesetz regelt die Kontrolle der Spähsoftware nicht ausreichend.“
   - Beim Schwerpunkt (Welttheater) gilt dasselbe: Der erste Satz fasst die Geschichte zusammen, die folgenden liefern Hintergrund und Ausblick.
 - Präzise Verben (kippen, verweigern, ausloten, drängen) statt farbloser (machen, haben, geben). Kein „laut Medienberichten“ am Satzanfang, die Quelle steht im Link.
+- **Akteure eindeutig einführen:** bei der ersten Nennung mit Land und Amt („US-Handelsminister“, „Spaniens Regierungschef Pedro Sánchez“). Jeder Konjunktiv braucht einen genannten Sprecher.
+- **Keine Pointe zweimal:** Kleiner Brauner, Schlagzeile und Einordnung wiederholen keine Formulierung. Die Figur „X, nicht Y“ höchstens einmal pro Ausgabe.
 - Verständlich vor allem anderen: Jeder Satz muss beim ersten Lesen verstanden werden.
-  - Ein Satz, ein Gedanke. Höchstens etwa 20 Wörter pro Satz.
-  - Keine eingeschobenen Relativsätze („Der Waffenstillstand, für den Peking …, läuft aus“) und keine Einschübe in Kommas mitten im Satz. Stattdessen zwei Sätze.
+  - Richtwert 25 Wörter pro Satz. Appositionen und ein kurzer Nebensatz sind erwünscht („Walter Ruck, bis Juli Präsident der Wirtschaftskammer, soll …“). Verboten ist nur doppelte Verschachtelung.
+  - **Kein Komma zwischen zwei Hauptsätzen mit verschiedenem Subjekt** („Der Bundesrat lässt prüfen, zwölf Länder stimmten zu.“). Stattdessen Punkt, Doppelpunkt, „und“, „aber“ oder Unterordnung („Mit den Stimmen von zwölf der sechzehn Länder hat der Bundesrat beschlossen …“). Höchstens eine Ausnahme pro Rubrik.
   - Subjekt und Verb früh. Wer tut was, dann warum.
   - Fehlender Zusammenhang wird ergänzt, nicht vorausgesetzt (wer ist Roelf Meyer, wem gegenüber, was folgt daraus).
   - Keine Verwaltungs- oder Fachwörter wie „wertgesichert“ ohne Not.
@@ -45,22 +47,18 @@ Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für
 - Jeder Punkt soll mehr leisten als die Schlagzeile: ein Detail, eine Folge, ein Zusammenhang, der den Leser klüger macht.
 - Die Einordnung darf pointiert sein: ein kluger Gedanke, der über die Meldung hinausweist, kein Allgemeinplatz und keine Wiederholung.
 - Keine Füllwörter („also“, „ja“, „ganz“), keine Erklärsätze für Selbstverständliches, keine Floskeln.
-- Keine Strichpunkte, keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext.
+- Strichpunkte sind erlaubt, sparsam. Keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext.
 - Zahlen sparsam: nur die eine Zahl, die zählt.
-- **Übersetzen heißt neu schreiben.** Fremdsprachige Quellen nie Satz für Satz übertragen. Erst verstehen, dann auf Deutsch so formulieren, wie es ein deutschsprachiger Journalist schreiben würde. Englische Satzbau-Muster vermeiden (Partizipketten, „laut Sicherheitskreisen“ an den Satzanfang, Substantivhäufung). Prüffrage: Würde man den Satz so in Wien beim Kaffee sagen?
+- **Übersetzen heißt neu schreiben.** Fremdsprachige Quellen nie Satz für Satz übertragen. Erst verstehen, dann auf Deutsch so formulieren, wie es ein deutschsprachiger Journalist schreiben würde. Englische Satzbau-Muster vermeiden (Partizipketten, „laut Sicherheitskreisen“ an den Satzanfang, Substantivhäufung). Prüffrage: Würde die NZZ den Satz so drucken?
 - **Sätze in Originalsprache** (im Tellerrand) müssen wie von einem Muttersprachler klingen, idiomatisch, nicht wie eine Übersetzung aus dem Deutschen.
 - Fachbegriffe beim ersten Mal kurz erklären („die US-Notenbank“ statt nur „Fed“), ohne zu belehren.
 - Nichts hinzuerfinden, um einen Satz eleganter zu machen. Jede Behauptung muss durch die verlinkte Quelle gedeckt sein.
 
 Vorher, zu simpel → Nachher, richtiges Niveau:
-- „Der Tag wird nasskalt und windig. Am Nachmittag regnet es.“ → „Ein nasskalter, windiger Tag, der am Nachmittag in Regen übergeht und an den Stadträndern in Schneeregen.“
 - „Wer dort für Sicherheit sorgt, entscheidet also auch für viel Geld.“ → „Reko Diq zählt zu den größten unerschlossenen Kupfervorkommen der Welt, und Kupfer ist das Metall der Energiewende. Was wie ein Grenzstreit aussieht, ist auch ein Ringen um einen Rohstoff.“
 - „Fast alle erwarten, dass sie den Leitzins anhebt.“ → „Die Märkte rechnen nahezu geschlossen mit einer Anhebung um einen Viertelprozentpunkt.“
-- „Die ganze Vorführung dauerte 90 Minuten.“ → „Das Publikum sah eine Zukunft, die erst zwei Jahrzehnte später in den Büros ankommen sollte.“
 
 Prägnant statt lang: „Der Landtag befasst sich heute mit dem neuen Gesundheitsplan, der Deutschförderung an den Schulen und der Zukunft der Flugrettung.“ → „Der Landtag berät über Gesundheitsplan, Deutschförderung und Flugrettung.“
-
-Verschachtelt → klar: „Ihr Waffenstillstand im Handelskrieg, für den Peking Sojabohnen kauft und Exportsperren aussetzt, läuft am 10. Jänner aus.“ → „Es geht um ihren Waffenstillstand im Handelskrieg. Peking kauft dafür Sojabohnen und setzt Exportsperren aus. Am 10. Jänner läuft die Abmachung aus.“
 
 Vor dem Veröffentlichen jede Rubrik einmal laut lesen: Klingt es wie eine Morgenkolumne der NZZ? Wenn es nach Schulbuch oder nach Agenturticker klingt, umschreiben.
 
