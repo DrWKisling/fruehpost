@@ -165,7 +165,11 @@ Verweist ein ↗-Link auf einen Artikel in einer anderen Sprache als Deutsch, st
 
 - data/ausgaben.json: `{"d":"JJJJ-MM-TT","nr":"X","t":"Titel der Welttheater-Geschichte","s":"Stichworte, mit · getrennt","f":"ausgaben/JJJJ-MM-TT.html"}`
 - data/quellen.json, je verwendeter Quelle: `{"d","nr","rub":"Rubrikname","m":"Meldung in Stichworten","med":"Medium","tit":"Titel","u":"URL","typ":"Primär|Agentur|Presse|Sekundär","spr":"de|en|es"}`
-- data/forschung.json, 2–4 Faktenchecks zu den großen Themen: `{"d","nr","rub":"Rubrikname","thema":"Themenfeld (bestehende wiederverwenden)","frage":"die Frage, die die Nachricht aufwirft","befund":"2–3 klare Sätze, was die Forschung herausgefunden hat","lit":[{"a":"Autoren","j":Jahr,"t":"Titel","z":"Zeitschrift/Verlag","u":"DOI- oder Verlagslink, sonst Google-Scholar-Suchlink"}]}`. Nur Literatur, deren Existenz per Suche bestätigt ist.
+- data/forschung.json, **3 Einträge pro Ausgabe, sonntags 4–5**, zu den wichtigsten Themen (immer einer zum Welttheater). Format: `{"d","nr","rub":"Rubrikname","thema":"Themenfeld (bestehende wiederverwenden)","frage":"die Frage, die die Nachricht aufwirft","kurz":"die Antwort der Forschung in einem Satz","befund":"3–5 Sätze Forschungsstand","bezug":"ein Satz: was das für die heutige Nachricht bedeutet","lit":[{"a":"Autoren","j":Jahr,"t":"Titel","z":"Zeitschrift/Verlag","u":"DOI- oder Verlagslink, sonst Google-Scholar-Suchlink"}]}`.
+  - **Forschungsstand statt Einzelstudie:** 2–3 Arbeiten, darunter möglichst eine aus den letzten fünf Jahren. Gibt es Widerspruch oder Grenzen der Befunde, gehören sie in den Befund.
+  - **Historische Tiefe:** Wo es passt, eine wirtschafts- oder politikhistorische Arbeit (EHR, JEH, EREH, Explorations, QJE-Geschichte), die zeigt, wie es früher lief.
+  - **Hochwertige Quellen:** begutachtete Zeitschriften, NBER/CEPR-Papiere, Notenbanken, OECD, IWF. Keine Blogs oder Sekundärberichte als Literatur.
+  - Nur Literatur, deren Existenz per Suche bestätigt ist. Lieber zwei verifizierte Arbeiten als drei mit einer erfundenen.
 
 ## Ablauf
 
