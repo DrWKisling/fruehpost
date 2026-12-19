@@ -19,6 +19,9 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
 
+- Eleganz: Die Sätze einer Meldung hängen zusammen und erzählen. Übergänge, die den Gedanken weiterführen („Was das bedeutet, zeigte sich gestern …“, „Eine Lücke hat der Kreml allerdings bestätigt: …“), statt aneinandergereihter Hauptsätze. Präzise Verben (verweigern, ausloten, kippen, drängen) statt farbloser (machen, haben, geben). Kein „laut Medienberichten“ am Satzanfang, die Quelle steht am Ende oder im Link.
+  - Vorher: „Gestern trafen Drohnen vor Rumäniens Küste drei Handelsschiffe. Bukarest macht Moskau verantwortlich.“ Nachher: „Was das bedeutet, zeigte sich gestern vor der rumänischen Küste. Drohnen trafen dort drei Handelsschiffe, Bukarest macht Moskau dafür verantwortlich.“
+  - Vorher: „1843 erschien Dickens’ ‚Weihnachtsgeschichte‘, geschrieben in Geldnot, rasch ausverkauft, trotzdem kaum ein Gewinn.“ Nachher: „Er schrieb sie aus Geldnot, und obwohl die erste Auflage rasch vergriffen war, blieb ihm kaum etwas davon.“
 - Verständlich vor allem anderen: Jeder Satz muss beim ersten Lesen verstanden werden.
   - Ein Satz, ein Gedanke. Höchstens etwa 20 Wörter pro Satz.
   - Keine eingeschobenen Relativsätze („Der Waffenstillstand, für den Peking …, läuft aus“) und keine Einschübe in Kommas mitten im Satz. Stattdessen zwei Sätze.
@@ -85,8 +88,11 @@ Die Frühpost soll die Welt in ihrer Breite zeigen, nicht nur Krisen, Kriege und
 
 0. Kopf, „Guten Morgen.“ und **Der kleine Braune**: das Wichtigste in genau drei Zeilen, getrennt mit `<br>`, dazu als vierte Zeile eine Kuriosität, die mit „Und:“ beginnt und neugierig macht (Beispiel: „Und: Die Sonne hat mehr Silber als gedacht.“). Die Kuriosität stammt aus derselben Ausgabe, meist aus dem Gemüt oder dem Hörsaal, damit man sie weiter unten findet. Hier und nur hier ist Telegrammstil gewollt, wie eine Schlagzeile: höchstens sechs Wörter pro Zeile, kein „und“, keine Nebensätze (Beispiel: „AfD regiert erstmals ein Bundesland.“). Die Ausnahme gilt ausschließlich für den kleinen Braunen, alle anderen Rubriken folgen dem Abschnitt Sprache.
 1. **Was in Wien so rennt** · Stadt – 2–3 Stadtmeldungen, eine davon ein Tipp für heute (mit Uhrzeit).
-2. **Für den Kaffeehaustisch** · Was passiert ist – 3 Meldungen aus Österreich, Europa und der Welt. Breite, kurz: *was* passiert ist. Höchstens eine Meldung zu Krieg, Militär oder Sicherheit, mindestens eine aus Gesellschaft, Technik, Sport, Gesundheit oder Alltag.
-3. **Das große Welttheater** · Die Geschichte dahinter – genau **eine** geopolitische Geschichte des Tages mit eigener Schlagzeile (h3), 3–4 Sätze: *warum* es passiert und was es bedeutet; optional eine Einordnung. Nie dieselbe Meldung wie in Rubrik 2.
+2. **Für den Kaffeehaustisch** · Die wichtigsten Meldungen – die drei wichtigsten Nachrichten des Tages aus der Nachrichtenlage (siehe dort), je ein bis zwei Sätze: *was* passiert ist und warum es zählt. Hier steht, was ein gut informierter Mensch heute wissen muss, nicht das Abseitige. Die Mischung Österreich, Europa, Welt ergibt sich meist von selbst. Kuriosa und Exoten gehören nicht hierher, sondern in Gemüt, Tellerrand oder Hörsaal.
+3. **Das große Welttheater** · Der Schwerpunkt – das eine Thema des Tages, das am meisten Gewicht hat, ausführlich erzählt: eigene Schlagzeile (h3), 4–6 Sätze, die eine Geschichte ergeben (Anlass, Hintergrund, was als Nächstes kommt), dazu eine Einordnung. Meist ist es das größte Thema der Nachrichtenlage. Steht es hier, kommt es nicht noch einmal im Kaffeehaustisch vor. Gibt es an einem Tag zwei gleich große Themen, darf das zweite im Kaffeehaustisch mit zwei Sätzen etwas ausführlicher stehen.
+
+**Grundidee der Ausgabe:** Kaffeehaustisch und Welttheater bilden die Pflicht, also die wichtigsten Nachrichten und den Schwerpunkt. Tellerrand, Hörsaal und Gemüt öffnen danach die Horizonte. So wirkt die Ausgabe nicht zusammengewürfelt: erst das Wichtige, dann das Überraschende.
+
 4. **Was fürs Gemüt** · Zum Durchatmen – drei Elemente, jedes in einem Satz (die Rubrik soll leicht wirken, nicht lang; zusammen höchstens 70 Wörter):
    - eine kleine Geschichte („Heute vor … Jahren“ oder Kurioses aus Geschichte, Kunst, Wissenschaft) mit ↗ zum Weiterlesen (z. B. Wikipedia),
    - **Das Tagesrätsel** (Logik, Mathe oder Geschichte, für alle lösbar) mit Auflösung zum Aufklappen (Auflösung höchstens ein kurzer Satz),
@@ -107,8 +113,9 @@ Wie werktags, mit einem Unterschied: **Für Aug' und Ohr** heißt im Untertitel 
 
 Wie werktags, mit diesen Unterschieden:
 - Rubrik 1 mit dem Wetter der kommenden Woche in einem Satz.
-- Rubrik 2 als Wochenrückblick (Untertitel „Die Woche“).
-- Rubrik 3 mit einem Long Read (großer Essay oder Reportage, Link).
+- Rubrik 2 als Wochenrückblick (Untertitel „Die Woche“): die vier, fünf Themen, die die Woche bestimmt haben, je zwei Sätze mit dem Stand von heute.
+- Rubrik 3 als **Schwerpunkt der Woche** (Untertitel „Der Schwerpunkt der Woche“): das größte Thema der Woche ausführlich, 8–10 Sätze mit Vorgeschichte, Stand und Ausblick, dazu eine Einordnung und ein Long Read zum Weiterlesen (großer Essay oder Reportage aus Economist, NYT, FT, Zeit, NZZ, Falter o. Ä.).
+- Die Sonntagsausgabe darf etwa 800 Wörter lang sein.
 - Nach dem Gemüt zusätzlich **Für kleine Forscher** · Zum Ausprobieren mit Kindern: ein einfaches Experiment oder Spiel und ein kindgerechter Fakt, mit Link.
 - **Über'n Tellerrand** als Presseschau (Untertitel „Presseschau“): ein großes Thema der Woche, das nicht schon im Wochenrückblick steht, aus vier bis fünf Ländern, je ein Satz, darunter „Der Unterschied“.
 - Vor dem Hörsaal zusätzlich **Gustostückerl** · Zwei Räder & Okkasionen: 1–2 echte, aktuelle Angebote (Preis, Händler, Link) für Kleidung oder Motorrad-/Vespa-Ausrüstung im klassischen Retro- und Café-Racer-Stil, etwa Held oder Biltwell. Lieber keins als ein beliebiges.
