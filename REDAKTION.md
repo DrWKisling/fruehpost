@@ -19,6 +19,11 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 
 Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
 
+- **Register: akademisch und direkt.** Maßstab ist ein Oxford-Briefing oder die NZZ: dicht, präzise, nüchtern. Leser sind gebildete Erwachsene, nichts wird erklärt, was sie wissen. Kein Satz darf kindlich wirken.
+  - Füllwörter streichen: also, allerdings, dabei, deswegen, deshalb, eigentlich, nun, ja, eben, inzwischen, auf diese Weise, nach eigenen Worten, im Prinzip, im Schnitt, berichten Medien.
+  - Verdichten statt umschreiben: „Der Bundesrat lässt ein AfD-Verbot prüfen, zwölf von sechzehn Ländern stimmten zu.“ statt „Zwölf von sechzehn Ländern haben im Bundesrat dafür gestimmt, ein Verbot der AfD zu prüfen.“
+  - Termine und Nebensächliches im Nominalstil: „Turmblasen vom Dach der Rathauskrippe, 19 und 20 Uhr.“
+  - Die Einordnung ist eine These in einem Satz, keine Nacherzählung: „Eine Waffenruhe ohne das Meer schont die Front, nicht die Wirtschaft.“
 - **Ton: gehobene Nachrichtensprache.** Sachlich, knapp, präzise, wie die Kurzmeldungen von NZZ, FAZ oder Standard. Nicht blumig, keine erzählerischen Überleitungen, keine Stimmungswörter. Eloquent heißt hier: genaue Wörter und sauberer Satzbau, nicht Ausschmückung.
 - **Aufbau jeder Meldung (umgekehrte Pyramide):**
   1. Der erste Satz sagt klar, worum es geht: wer, was, wo. Wer nur ihn liest, ist informiert.
