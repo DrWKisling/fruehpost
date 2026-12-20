@@ -1,5 +1,109 @@
 [
  {
+  "d": "2026-12-20",
+  "nr": "11",
+  "rub": "Das große Welttheater",
+  "thema": "Rohstoffe & Konflikt",
+  "frage": "Was kostet es, wenn ein Seeweg unsicher wird?",
+  "kurz": "Mehr, als die Angreifer gewinnen: Unsichere oder gesperrte Routen verteuern Fracht, bremsen den Handel und drücken Einkommen.",
+  "befund": "Timothy Besley, Thiemo Fetzer und Hannes Mueller haben die Piraterie vor Somalia untersucht. Der Anstieg der Überfälle im Jahr 2008 verteuerte den Transport von Schüttgut auf den betroffenen Routen um rund 8 bis 12 Prozent. Rund 120 Millionen Dollar Beute standen Wohlfahrtsverluste von mehr als 630 Millionen gegenüber. James Feyrer nutzt die Schließung des Suezkanals von 1967 bis 1975 als natürliches Experiment: Längere Seewege ließen den Handel schrumpfen, und mit ihm sanken die Einkommen. Beide Fälle sind kleiner als Hormus, denn für das Öl vom Golf gibt es kaum einen Umweg auf See.",
+  "bezug": "Iran muss die Meerenge nicht lückenlos sperren: Schon das Risiko einzelner Treffer verteuert die Fahrt für alle.",
+  "lit": [
+   {
+    "a": "Timothy Besley, Thiemo Fetzer, Hannes Mueller",
+    "j": 2015,
+    "t": "The Welfare Cost of Lawlessness: Evidence from Somali Piracy",
+    "z": "Journal of the European Economic Association",
+    "u": "https://econpapers.repec.org/RePEc:bla:jeurec:v:13:y:2015:i:2:p:203-239"
+   },
+   {
+    "a": "James Feyrer",
+    "j": 2009,
+    "t": "Distance, Trade, and Income: The 1967 to 1975 Closing of the Suez Canal as a Natural Experiment",
+    "z": "NBER Working Paper 15557",
+    "u": "https://nber.org/papers/w15557"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-20",
+  "nr": "11",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Migration",
+  "frage": "Locken Rettungsschiffe mehr Menschen auf das Mittelmeer?",
+  "kurz": "Die Forschung ist sich nicht einig: Eine Studie findet keinen Sogeffekt, eine andere warnt vor unbeabsichtigten Folgen.",
+  "befund": "Alejandra Rodríguez Sánchez und ihr Team haben die Überfahrten im zentralen Mittelmeer mit Vorhersagemodellen nachgerechnet. Suche und Rettung erklären die Zahl der Abfahrten demnach nicht. Claudio Deiana, Vikram Maheshri und Giovanni Mastrobuoni kommen zu einem anderen Schluss: Schlepper reagierten auf die Einsätze und setzten häufiger auf seeuntüchtige Schlauchboote. Damit ging ein Teil des Sicherheitsgewinns verloren. Die Arbeiten verwenden verschiedene Methoden und Vergleichsgrößen, der Streit ist nicht entschieden.",
+  "bezug": "Wer nach dem Unglück von Lampedusa einfache Ursachen nennt, kann sich auf keinen gesicherten Forschungsstand berufen.",
+  "lit": [
+   {
+    "a": "Alejandra Rodríguez Sánchez u. a.",
+    "j": 2023,
+    "t": "Search-and-rescue in the Central Mediterranean Route does not induce migration",
+    "z": "Scientific Reports",
+    "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10400626/"
+   },
+   {
+    "a": "Claudio Deiana, Vikram Maheshri, Giovanni Mastrobuoni",
+    "j": 2024,
+    "t": "Migrants at Sea: Unintended Consequences of Search and Rescue Operations",
+    "z": "American Economic Journal: Economic Policy",
+    "u": "https://www.aeaweb.org/doi/10.1257/pol.20220014"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-20",
+  "nr": "11",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Digitales & Gesellschaft",
+  "frage": "Verändert Überwachung auch das Verhalten Unbescholtener?",
+  "kurz": "Vieles spricht dafür: Wer sich beobachtet glaubt, meidet heikle Themen, auch ohne etwas verbrochen zu haben.",
+  "befund": "Jonathon Penney hat die Aufrufe von Wikipedia-Artikeln zu Terrorismus vor und nach den Snowden-Enthüllungen vom Juni 2013 verglichen. Danach gingen sie deutlich zurück, obwohl das Lesen legal ist. Amy Stevens und ihr Team fanden in Interviews in Uganda und Simbabwe ähnliche Muster: Befragte zensierten sich selbst und mieden Kontakte. Die Grenzen sind klar: Penney misst nur eine Plattform, und die Interviews sind nicht repräsentativ. Beide Arbeiten betreffen zudem breite Überwachung, nicht richterlich genehmigte Einzelfälle.",
+  "bezug": "Für Österreich zählt deshalb, ob die Kontrolle der Software glaubwürdig ist, und genau daran scheiterte das Gesetz.",
+  "lit": [
+   {
+    "a": "Jonathon W. Penney",
+    "j": 2016,
+    "t": "Chilling Effects: Online Surveillance and Wikipedia Use",
+    "z": "Berkeley Technology Law Journal",
+    "u": "https://papers.ssrn.com/abstract=2769645"
+   },
+   {
+    "a": "Amy Stevens u. a.",
+    "j": 2023,
+    "t": "The Chilling Effects of Surveillance and Human Rights: Insights from Qualitative Research in Uganda and Zimbabwe",
+    "z": "Journal of Human Rights Practice",
+    "u": "https://repository.essex.ac.uk/36278/1/huad020.pdf"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-20",
+  "nr": "11",
+  "rub": "Was das Geld macht",
+  "thema": "Arbeitsmarkt",
+  "frage": "Wie lange wirkt ein verlorener Arbeitsplatz nach?",
+  "kurz": "Oft viele Jahre: Nach Werksschließungen erholen sich die Löhne langjähriger Beschäftigter nur teilweise.",
+  "befund": "Louis Jacobson, Robert LaLonde und Daniel Sullivan zeigten für Pennsylvania, dass langjährige Beschäftigte nach einem Stellenabbau dauerhaft rund ein Viertel weniger verdienten. Martin Halla, Julia Schmieder und Andrea Weber haben österreichische Ehepaare untersucht, bei denen der Mann durch Schließung oder Massenentlassung die Stelle verlor. Auch hier blieben Beschäftigung und Einkommen anhaltend niedriger. Die Partnerinnen arbeiteten danach etwas mehr, glichen aber nur einen kleinen Teil des Verlusts aus.",
+  "bezug": "Für die 190 Beschäftigten in Groß-Enzersdorf entscheidet weniger die Abfindung als die Qualität der nächsten Stelle.",
+  "lit": [
+   {
+    "a": "Louis S. Jacobson, Robert J. LaLonde, Daniel G. Sullivan",
+    "j": 1993,
+    "t": "Earnings Losses of Displaced Workers",
+    "z": "American Economic Review",
+    "u": "https://econpapers.repec.org/RePEc:aea:aecrev:v:83:y:1993:i:4:p:685-709"
+   },
+   {
+    "a": "Martin Halla, Julia Schmieder, Andrea Weber",
+    "j": 2020,
+    "t": "Job Displacement, Family Dynamics, and Spousal Labor Supply",
+    "z": "American Economic Journal: Applied Economics",
+    "u": "https://www.aeaweb.org/doi/10.1257/app.20180671"
+   }
+  ]
+ },
+ {
   "d": "2026-12-19",
   "nr": "10",
   "rub": "Das große Welttheater",
