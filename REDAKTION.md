@@ -25,6 +25,7 @@ Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für
   - Termine und Nebensächliches im Nominalstil: „Turmblasen vom Dach der Rathauskrippe, 19 und 20 Uhr.“
   - Die Einordnung ist eine These in einem Satz, keine Nacherzählung: „Eine Waffenruhe ohne das Meer schont die Front, nicht die Wirtschaft.“
 - **Ton: gehobene Nachrichtensprache.** Sachlich, knapp, präzise, wie die Kurzmeldungen von NZZ, FAZ oder Standard. Nicht blumig, keine erzählerischen Überleitungen, keine Stimmungswörter. Eloquent heißt hier: genaue Wörter und sauberer Satzbau, nicht Ausschmückung.
+- **Grundsatz: informieren, nicht erzählen.** Eine Meldung ist eine kurze Info über die Welt, keine Geschichte. Ein Satz sagt, worum es geht, verständlich ohne Vorwissen. Höchstens ein weiterer Satz bringt ein Detail, das neugierig macht. Wer mehr will, tippt auf den Link. In der Presseschau ein Satz pro Medium. Nur das Thema des Tages (Welttheater) darf länger sein.
 - **Aufbau jeder Meldung (umgekehrte Pyramide):**
   1. Der erste Satz sagt klar, worum es geht: wer, was, wo. Wer nur ihn liest, ist informiert.
   2. Dann ein bis zwei Sätze mit den zwei, drei wichtigsten Details: Zahl, Grund, Folge oder nächster Schritt.
