@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-21",
+  "nr": "12",
+  "rub": "Das große Welttheater",
+  "thema": "Krieg & Waffenruhe",
+  "frage": "Was erreichen Angriffe aus der Luft in einem Krieg?",
+  "kurz": "Sie wirken eher, wenn sie die militärische Handlungsfähigkeit des Gegners treffen, nicht die Zivilbevölkerung.",
+  "befund": "Michael Horowitz und Dan Reiter haben die Fälle von 1917 bis 1999 ausgewertet, in denen Staaten andere durch Luftangriffe zum Einlenken zwingen wollten. Der Erfolg war wahrscheinlicher, je verwundbarer das Militär des Gegners war. Die Verwundbarkeit der Zivilbevölkerung hatte dagegen keinen messbaren Einfluss. Richard Saunders und Mark Souva zeigen für konventionelle Kriege von 1932 bis 2003, dass Luftüberlegenheit die Aussicht auf den Sieg deutlich erhöht. Beide Datensätze enden vor dem Zeitalter massenhaft eingesetzter Drohnen und lassen sich deshalb nur begrenzt auf die Ukraine übertragen.",
+  "bezug": "Der Angriff auf einen Nachschubweg zielt auf die militärische Verwundbarkeit; ob er den Krieg beeinflusst, hängt davon ab, wie gut Moskau ausweichen kann.",
+  "lit": [
+   {
+    "a": "Michael Horowitz, Dan Reiter",
+    "j": 2001,
+    "t": "When Does Aerial Bombing Work?",
+    "z": "Journal of Conflict Resolution",
+    "u": "https://doi.org/10.1177/0022002701045002001"
+   },
+   {
+    "a": "Richard Saunders, Mark Souva",
+    "j": 2020,
+    "t": "Air superiority and battlefield victory",
+    "z": "Research & Politics",
+    "u": "https://doi.org/10.1177/2053168020972816"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-21",
+  "nr": "12",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Migration",
+  "frage": "Warum steigt oder fällt die Zahl der Asylanträge?",
+  "kurz": "Entscheidend sind Verfolgung und Unfreiheit in den Herkunftsländern, doch auch strengere Zugangs- und Verfahrensregeln senken die Zahlen.",
+  "befund": "Timothy Hatton hat Asylanträge in 19 OECD-Ländern untersucht. Nehmen politischer Terror und Unfreiheit im Herkunftsland zu, steigen die Anträge deutlich; höhere Einkommen dort senken sie. Strengere Regeln für Zugang und Verfahren verringerten die Anträge zwischen 2000 und 2012 zusammen um rund ein Fünftel. Für schlechtere Lebensbedingungen während des Verfahrens fand er dagegen kaum abschreckende Wirkung. In einem Überblick von 2020 betont er, dass die Grenze zwischen Flüchtlingen und anderen Migranten unschärfer geworden ist. Die Schätzungen reichen nicht bis in die Gegenwart und erklären den aktuellen Rückgang in Österreich nicht unmittelbar.",
+  "bezug": "Aus dem Rückgang in Österreich allein lässt sich nicht ablesen, welchen Anteil die Politik und welchen die Lage in den Herkunftsländern hat.",
+  "lit": [
+   {
+    "a": "Timothy J. Hatton",
+    "j": 2016,
+    "t": "60 Million Refugees: Refugees, Asylum Seekers, and Policy in OECD Countries",
+    "z": "American Economic Review: Papers & Proceedings",
+    "u": "https://repository.essex.ac.uk/17299/1/aer%20Ep20161062.pdf"
+   },
+   {
+    "a": "Timothy J. Hatton",
+    "j": 2020,
+    "t": "Asylum Migration to the Developed World: Persecution, Incentives, and Policy",
+    "z": "Journal of Economic Perspectives",
+    "u": "https://doi.org/10.1257/jep.34.1.75"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-21",
+  "nr": "12",
+  "rub": "Was das Geld macht",
+  "thema": "Steuern & Konzerne",
+  "frage": "Wie viel Gewinn verschieben Konzerne in Niedrigsteuerländer?",
+  "kurz": "Schätzungen zufolge gut ein Drittel der Gewinne multinationaler Unternehmen, wobei die Höhe stark von Daten und Methode abhängt.",
+  "befund": "Thomas Tørsløv, Ludvig Wier und Gabriel Zucman vergleichen die Rentabilität ausländischer Töchter mit jener heimischer Firmen. In mehreren Niedrigsteuerländern sind die Töchter auffallend profitabler, und nach dieser Rechnung wandern weltweit rund 36 Prozent der multinationalen Gewinne in Steueroasen. Javier Garcia-Bernardo und Petr Janský nutzen länderbezogene Konzernberichte und schätzen für 2017 mehr als 850 Milliarden Dollar verschobene Gewinne. Der größte Teil floss in Länder mit effektiven Steuersätzen unter zehn Prozent. Gemessen am Steueraufkommen verlieren ärmere Länder am meisten. Beide Arbeiten schätzen ein Phänomen, das sich nicht direkt beobachten lässt.",
+  "bezug": "Alphabets Bericht zeigt, wo Gewinne verbucht und Steuern bezahlt werden; eine Gewinnverschiebung beweist er für sich genommen nicht.",
+  "lit": [
+   {
+    "a": "Thomas Tørsløv, Ludvig Wier, Gabriel Zucman",
+    "j": 2023,
+    "t": "The Missing Profits of Nations",
+    "z": "The Review of Economic Studies",
+    "u": "https://doi.org/10.1093/restud/rdac049"
+   },
+   {
+    "a": "Javier Garcia-Bernardo, Petr Janský",
+    "j": 2023,
+    "t": "Profit Shifting of Multinational Corporations Worldwide",
+    "z": "Arbeitspapier, arXiv 2201.08444",
+    "u": "https://arxiv.org/abs/2201.08444"
+   }
+  ]
+ },
+ {
   "d": "2026-12-20",
   "nr": "11",
   "rub": "Das große Welttheater",
