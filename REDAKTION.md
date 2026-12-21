@@ -49,6 +49,13 @@ Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für
 - Keine Füllwörter („also“, „ja“, „ganz“), keine Erklärsätze für Selbstverständliches, keine Floskeln.
 - Strichpunkte sind erlaubt, sparsam. Keine Ketten aus Doppelpunkten, keine Abkürzungen wie „Fr 11.12.“ oder „%“ im Fließtext.
 - Zahlen sparsam: nur die eine Zahl, die zählt.
+- **Typische Übersetzungsfehler, die nie vorkommen dürfen** (links englisches Muster, rechts gutes Deutsch):
+  - „ist unabhängig nicht bestätigt“ (not independently confirmed) → „lässt sich bisher nicht unabhängig überprüfen“
+  - „als Siegel auf die Annexion“ (seal on) → „als Symbol der Annexion“
+  - „stellt X voran“, „betont mit Y den Schaden“ (foregrounds, highlights) → „rückt X in den Mittelpunkt“, „beruft sich auf Y und betont die Folgen“
+  - „in einem Schritt, der …“ (in a move that) → eigener Satz
+  - „sagte, dass“ am Satzanfang, Passivketten, „inmitten von“ (amid) → aktiv formulieren, „während“, „angesichts“
+  - englische Wortstellung mit nachgestelltem Partizip („der Frachter, beladen mit …“) → Relativsatz oder eigener Satz
 - **Übersetzen heißt neu schreiben.** Fremdsprachige Quellen nie Satz für Satz übertragen. Erst verstehen, dann auf Deutsch so formulieren, wie es ein deutschsprachiger Journalist schreiben würde. Englische Satzbau-Muster vermeiden (Partizipketten, „laut Sicherheitskreisen“ an den Satzanfang, Substantivhäufung). Prüffrage: Würde die NZZ den Satz so drucken?
 - Fachbegriffe beim ersten Mal kurz erklären („die US-Notenbank“ statt nur „Fed“), ohne zu belehren.
 - Nichts hinzuerfinden, um einen Satz eleganter zu machen. Jede Behauptung muss durch die verlinkte Quelle gedeckt sein.
@@ -180,3 +187,5 @@ Verweist ein ↗-Link auf einen Artikel in einer anderen Sprache als Deutsch, st
 4. Ausgabe als ausgaben/JJJJ-MM-TT.html nach der passenden Vorlage schreiben.
 5. Daten ergänzen, committen („Frühpost Nr. X“) und nach main pushen.
 6. Kurze Benachrichtigung: „Die Frühpost ist da: [Titel]“ mit https://drwkisling.github.io/fruehpost/
+
+**Pflichtschritt vor dem Commit: Sprachlektorat mit frischen Augen.** Den fertigen Text der Ausgabe (nur die Fließtexte, mit Rubrikennamen) an einen Subagenten übergeben (Agent-Werkzeug, subagent_type "general-purpose"). Auftrag: „Du bist Schlussredakteur der NZZ. Überarbeite jeden Satz dieser Morgenausgabe sprachlich nach den Regeln im Abschnitt ‚Sprache‘ von REDAKTION.md (Datei mitgeben oder Regeln einfügen). Besonders: Übersetzungsdeutsch und Anglizismen tilgen, keine Komma-Reihung von Hauptsätzen, Akteure eindeutig, Satzrhythmus. Fakten, Zahlen, Namen und Zitate nicht verändern, nichts hinzufügen. Gib für jede geänderte Stelle Original → Neu zurück.“ Die Änderungen übernehmen, dann nochmals selbst prüfen, ob eine Formulierung den Sinn verschoben hat.
