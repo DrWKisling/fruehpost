@@ -15,6 +15,23 @@ Ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben v
 - Montag bis Freitag um 7:00 Uhr Wiener Zeit, Samstag und Sonntag um 8:00 Uhr. Die Frühpost erscheint jeden Tag.
 - Nummern fortlaufend. Gibt es für das heutige Datum schon einen Eintrag in data/ausgaben.json, wird keine zweite Ausgabe erstellt.
 
+## Formatvorgabe (verbindlich, geht allen anderen Längenangaben vor)
+
+Die Ausgabe soll sich lesen wie aus einem Guss: gleicher Rhythmus, gleiche Länge, gleicher Ton in jeder Rubrik. Deshalb gilt für jedes Element ein festes Maß.
+
+| Element | Maß |
+|---|---|
+| Kleiner Brauner | 3 Zeilen Telegramm + 1 Kuriosität, je höchstens 6 Wörter |
+| Meldung (Kaffeehaustisch, Geld, Wien, Wissenschaft) | **genau 2 Sätze**: Satz 1 sagt, worum es geht, ohne Vorwissen verständlich. Satz 2 bringt ein Detail, das neugierig macht. Je höchstens 18 Wörter. |
+| Thema des Tages (Welttheater) | Schlagzeile + 5–6 kurze Sätze, keine Erzählung, nur Fakten, Hintergrund, nächster Schritt. Einordnung: 2 Sätze, der zweite eine These. |
+| Kultur (Für Aug' und Ohr) | Titel, Ort. Dann **1 Satz**, der Freude macht: charmant, warm, mit einem schönen Detail. Hier darf es leuchten. |
+| Presseschau | 1 Satz pro Medium, Medium kurz eingeordnet. „Der Unterschied“: 1 Satz. |
+| Gemüt | Geschichte 2 Sätze, Rätsel 2 Sätze, Wiener Wort: Bedeutung + Beispielsatz |
+
+Kein Element weicht von seinem Maß ab, auch nicht „weil es so viel zu sagen gibt“. Für mehr gibt es den Link.
+
+Ton: Nachrichten nüchtern und präzise. Kultur, Gemüt und Gustostückerl warm und mit Freude, denn das sind die schönen Seiten der Ausgabe.
+
 ## Sprache (gilt für jede Rubrik und jede Ausgabe, genauso wichtig wie die Länge)
 
 Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für die ganze Ausgabe, vom kleinen Braunen bis zum Hörsaal, nicht nur für das Welttheater.
