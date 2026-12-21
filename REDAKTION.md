@@ -35,6 +35,7 @@ Maßstab ist eine gute Qualitätszeitung (Der Standard, NZZ, FAZ). Das gilt für
 - **Akteure eindeutig einführen:** bei der ersten Nennung mit Land und Amt („US-Handelsminister“, „Spaniens Regierungschef Pedro Sánchez“). Jeder Konjunktiv braucht einen genannten Sprecher.
 - **Keine Pointe zweimal:** Kleiner Brauner, Schlagzeile und Einordnung wiederholen keine Formulierung. Die Figur „X, nicht Y“ höchstens einmal pro Ausgabe.
 - Verständlich vor allem anderen: Jeder Satz muss beim ersten Lesen verstanden werden.
+  - **Verständlichkeit geht vor Kürze.** Jede Meldung muss ohne Vorwissen verständlich sein: Wer streitet mit wem, worum, warum ist das wichtig. Fehlt dieser Zusammenhang, wird ein kurzer Satz ergänzt („Argentinien beansprucht die Inseln.“). Kürzen heißt Füllwörter streichen, nie Zusammenhang.
   - **Kurze Sätze: höchstens 18 Wörter, meist weniger.** Kurz heißt nicht abgehackt: Jeder Satz ist vollständig, Hauptsätze werden mit Punkt getrennt, nicht mit Komma. Eine Apposition ist erlaubt („Walter Ruck, bis Juli Präsident der Wirtschaftskammer, soll …“). Verboten ist nur doppelte Verschachtelung.
   - **Kein Komma zwischen zwei Hauptsätzen mit verschiedenem Subjekt** („Der Bundesrat lässt prüfen, zwölf Länder stimmten zu.“). Stattdessen Punkt, Doppelpunkt, „und“, „aber“ oder Unterordnung („Mit den Stimmen von zwölf der sechzehn Länder hat der Bundesrat beschlossen …“). Höchstens eine Ausnahme pro Rubrik.
   - Subjekt und Verb früh. Wer tut was, dann warum.
