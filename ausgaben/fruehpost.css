@@ -44,7 +44,10 @@ ul.items li:first-child::before{top:12px}
 .why{border-left:2px solid var(--rule);padding-left:12px;margin:14px 0 0;font-size:16px}
 .why .lbl{display:block;font:11px/1.5 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase}
 .lead{font-size:18px}
-.urteil{margin:0 0 .6em;font:600 13px/1.4 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+.check{margin:10px 0 2px;padding:10px 12px;border-left:2px solid var(--rust);background:var(--card);font-size:16px}
+.check .frage{font:600 20px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--rust);margin-right:10px}
+.check .urteil{display:inline-block;font:700 12px/1.4 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rust);color:var(--rust);padding:1px 7px;margin:0 8px 4px 0}
+.wort{margin:14px 0 0;padding-top:12px;border-top:1px dotted var(--rule)}
 
 
 /* Zahlen und Termine */
