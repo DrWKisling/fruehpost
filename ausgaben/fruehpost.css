@@ -44,10 +44,6 @@ ul.items li:first-child::before{top:12px}
 .why{border-left:2px solid var(--rule);padding-left:12px;margin:14px 0 0;font-size:16px}
 .why .lbl{display:block;font:11px/1.5 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase}
 .lead{font-size:18px}
-.check{margin:10px 0 2px;padding:10px 12px;border-left:2px solid var(--rust);background:var(--card);font-size:16px}
-.check .frage{font:600 20px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--rust);margin-right:10px}
-.check .urteil{display:inline-block;font:700 12px/1.4 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rust);color:var(--rust);padding:1px 7px;margin:0 8px 4px 0}
-.wort{margin:14px 0 0;padding-top:12px;border-top:1px dotted var(--rule)}
 
 
 /* Zahlen und Termine */
@@ -86,3 +82,27 @@ ul.items li:first-child::before{top:12px}
 }
 
 .more .lang{font:11px/1 "Courier Prime",monospace;letter-spacing:.06em;vertical-align:1px;opacity:.75}
+
+/* Puristische Gestaltung ab Nr. 14 (body.pur): keine Bänder, keine Kästen, viel Luft */
+.pur .mast .rule{border:0;border-top:1px solid var(--ink);height:0}
+.pur .mast .dateline{border-bottom:0}
+.pur .greet{margin:18px 0 0}
+.pur .sec{padding:clamp(28px,6vw,44px) 0 0}
+.pur h2{font:600 clamp(28px,6.6vw,34px)/1.1 "Cormorant Garamond",Georgia,serif;color:var(--rust);margin:0 0 10px}
+.pur ul.items li{padding:0 0 18px;border:0}
+.pur ul.items li::before{display:none}
+.pur .cal tr,.pur .cal td{border:0}
+.pur .cal td{padding:0 0 16px}
+.pur .fact{padding:0}
+.pur .foot{padding-top:44px}
+.pur .foot a{text-decoration:underline;text-underline-offset:3px}
+
+/* Faktencheck: das Urteil direkt hinter der Meldung */
+.fc{display:flex;align-items:center;gap:9px;width:fit-content;min-height:40px;margin-top:2px;font-weight:600;color:var(--rust)}
+.fc::before{content:"";flex:none;width:15px;height:15px;border:1.5px solid var(--rust);border-radius:50%}
+.fc::after{content:"→"}
+.fc.ja::before{background:var(--rust)}
+.fc.halb::before{background:linear-gradient(90deg,var(--rust) 50%,transparent 50%)}
+.fc.offen::before{content:"?";display:grid;place-items:center;font:700 11px/1 "Source Serif 4",Georgia,serif}
+.fc:hover,.fc:focus-visible{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.pur .cal tr{padding:0 0 16px}.pur .cal td{padding:0}}

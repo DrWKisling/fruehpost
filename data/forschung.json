@@ -2,6 +2,61 @@
  {
   "d": "2026-12-22",
   "nr": "13",
+  "id": "13-check",
+  "rub": "Faktencheck",
+  "thema": "Parteien & Demokratie",
+  "behauptung": "Die Debatte über ein Parteiverbot holt verunsicherte Wähler nicht zurück.",
+  "urteil": "Umstritten",
+  "frage": "Schwächt es eine Partei, wenn der Staat gegen sie vorgeht?",
+  "kurz": "Ein Verbot kostete die baskische Batasuna Stimmen, ein Strafverfahren nützte dagegen Geert Wilders.",
+  "daten": {
+   "typ": "verlauf",
+   "titel": "Während des Verfahrens legte Wilders’ Partei stark zu",
+   "unter": "Stimmenanteil der PVV bei Parlamentswahlen in den Niederlanden, in Prozent",
+   "einheit": "Prozent",
+   "punkte": [
+    {
+     "l": "2006",
+     "v": 5.9
+    },
+    {
+     "l": "2010",
+     "v": 15.5
+    },
+    {
+     "l": "2012",
+     "v": 10.1
+    }
+   ],
+   "hinweis": "Das Strafverfahren wurde 2009 angeordnet und endete 2011 mit einem Freispruch. Der Verlauf allein beweist keinen Zusammenhang. Die Wahlen liegen verschieden weit auseinander.",
+   "quelle": "Wahlergebnisse nach Wikipedia, 2006 und 2012 abgeglichen mit Parlement.com",
+   "u": "https://en.wikipedia.org/wiki/Party_for_Freedom"
+  },
+  "befund": "Kanzler Merz fragt, ob eine Verbotsdebatte verunsicherte Wähler zurückgewinnt oder den Konflikt verschärft. Für beides gibt es Hinweise. Andreu Arenas nutzt, dass das Verbot der baskischen Partei Batasuna in den Gemeinden verschieden lange galt: Je länger es dauerte, desto mehr Unterstützung verlor sie. Ein Teil der Wähler orientierte sich offenbar neu. Joost van Spanje und Claes de Vreese untersuchten das Strafverfahren gegen Geert Wilders wegen Hassrede und kamen zum gegenteiligen Schluss: Es half seiner Partei, vor allem bei gemäßigten Wählern.",
+  "grenzen": "Batasuna galt als politischer Arm der Terrororganisation ETA, Wilders stand als Person vor Gericht. Keiner der Fälle gleicht der AfD, und die bloße Debatte über ein Verbot hat keine der beiden Studien untersucht.",
+  "bezug": "Sicher ist nur, dass staatliches Vorgehen in beide Richtungen wirken kann.",
+  "lit": [
+   {
+    "a": "Andreu Arenas",
+    "j": 2021,
+    "t": "Party Bans: Deterrence or Backlash? Evidence from the Basque Country",
+    "z": "Quarterly Journal of Political Science",
+    "u": "https://nowpublishers.com/article/Details/QJPS-18119",
+    "kern": "Je länger das Verbot dauerte, desto weniger Stimmen erhielt Batasuna."
+   },
+   {
+    "a": "Joost van Spanje, Claes de Vreese",
+    "j": 2015,
+    "t": "The good, the bad and the voter: The impact of hate speech prosecution of a politician on electoral support for his party",
+    "z": "Party Politics",
+    "u": "https://doi.org/10.1177/1354068812472553",
+    "kern": "Das Verfahren erhöhte die Bereitschaft, Wilders’ Partei zu wählen."
+   }
+  ]
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
   "rub": "Das große Welttheater",
   "thema": "Iran & Atomprogramm",
   "frage": "Halten Militärschläge ein Atomprogramm auf?",
@@ -127,7 +182,62 @@
     "z": "Journal of Economic Perspectives",
     "u": "https://doi.org/10.1257/jep.34.1.75"
    }
-  ]
+  ],
+  "id": "12-asyl",
+  "daten": {
+   "typ": "verlauf",
+   "titel": "Seit 2022 sinkt die Zahl der Asylanträge stark",
+   "unter": "Asylanträge in Österreich pro Jahr",
+   "einheit": "Anträge",
+   "punkte": [
+    {
+     "l": "2015",
+     "v": 88340
+    },
+    {
+     "l": "2016",
+     "v": 42285
+    },
+    {
+     "l": "2017",
+     "v": 24735
+    },
+    {
+     "l": "2018",
+     "v": 13746
+    },
+    {
+     "l": "2019",
+     "v": 12886
+    },
+    {
+     "l": "2020",
+     "v": 14775
+    },
+    {
+     "l": "2021",
+     "v": 39930
+    },
+    {
+     "l": "2022",
+     "v": 112272
+    },
+    {
+     "l": "2023",
+     "v": 59232
+    },
+    {
+     "l": "2024",
+     "v": 25360
+    },
+    {
+     "l": "2025",
+     "v": 16668
+    }
+   ],
+   "quelle": "Innenministerium, Asylstatistik 2025",
+   "u": "https://www.bmi.gv.at/301/statistiken/files/jahresstatistiken/asylstatistik_jahr_2025.pdf"
+  }
  },
  {
   "d": "2026-12-21",
@@ -205,7 +315,10 @@
     "z": "American Economic Journal: Economic Policy",
     "u": "https://www.aeaweb.org/doi/10.1257/pol.20220014"
    }
-  ]
+  ],
+  "id": "11-check",
+  "behauptung": "Rettungsschiffe locken mehr Menschen aufs Meer.",
+  "urteil": "Umstritten"
  },
  {
   "d": "2026-12-20",
