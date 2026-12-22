@@ -87,6 +87,7 @@ nav button .neu{position:relative;top:-1px}
 .chk{padding:18px 0;border-bottom:1px dotted var(--rule)}
 .chk .lab{font:14px/1.5 "Courier Prime",ui-monospace,monospace;color:var(--cu)}
 .chk .q{font:600 21px/1.25 "Cormorant Garamond",serif;margin:4px 0 8px}
+.chk .urt{font:700 13px/1.4 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--cu);margin:0 0 8px}
 .chk .b{margin:0 0 10px}
 .chk .kz{font-weight:600;margin:4px 0 6px}
 .chk .bz{margin:8px 0;padding:8px 10px;background:var(--card)}
@@ -171,7 +172,7 @@ const drawIssues=()=>{
   badge();
 };
 
-const card=p=>'<div class="chk"><span class="lab">'+esc(p.rub||p.thema)+(p.nr?' · Frühpost Nr. '+esc(p.nr):'')+'</span>'+(p.frage?'<p class="q">'+esc(p.frage)+'</p>':'<p class="q">'+esc(p.thema)+'</p>')+(p.kurz?'<p class="kz">'+esc(p.kurz)+'</p>':'')+'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="bz"><span>Und heute</span>'+esc(p.bezug)+'</p>':'')+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+'</p>').join('')+'</div>';
+const card=p=>'<div class="chk"><span class="lab">'+esc(p.rub||p.thema)+(p.nr?' · Frühpost Nr. '+esc(p.nr):'')+'</span>'+(p.behauptung?'<p class="q">'+esc(p.behauptung)+'</p>'+(p.urteil?'<p class="urt">'+esc(p.urteil)+'</p>':''):p.frage?'<p class="q">'+esc(p.frage)+'</p>':'<p class="q">'+esc(p.thema)+'</p>')+(p.kurz?'<p class="kz">'+esc(p.kurz)+'</p>':'')+'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="bz"><span>Und heute</span>'+esc(p.bezug)+'</p>':'')+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+'</p>').join('')+'</div>';
 const drawPapers=()=>{
   $('fHeute').setAttribute('aria-pressed',mode==='heute');$('fAlle').setAttribute('aria-pressed',mode==='alle');
   const latest=[...ISS].sort((a,b)=>b.d.localeCompare(a.d))[0];

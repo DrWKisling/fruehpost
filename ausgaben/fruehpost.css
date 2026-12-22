@@ -44,6 +44,8 @@ ul.items li:first-child::before{top:12px}
 .why{border-left:2px solid var(--rule);padding-left:12px;margin:14px 0 0;font-size:16px}
 .why .lbl{display:block;font:11px/1.5 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase}
 .lead{font-size:18px}
+.urteil{margin:0 0 .6em;font:600 13px/1.4 "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+
 
 /* Zahlen und Termine */
 .ticker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin:4px 0 16px}
