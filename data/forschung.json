@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-22",
+  "nr": "13",
+  "rub": "Das große Welttheater",
+  "thema": "Iran & Atomprogramm",
+  "frage": "Halten Militärschläge ein Atomprogramm auf?",
+  "kurz": "Sie verzögern es oft nur wenig und können den Willen zur Bombe sogar stärken.",
+  "befund": "Sarah Kreps und Matthew Fuhrmann haben 16 Angriffe auf Atomanlagen von 1942 bis 2007 untersucht. Angriffe in Friedenszeiten verzögerten die Programme, allerdings nur mäßig; Angriffe im Krieg verfehlten oft ihr Ziel, weil Aufklärung fehlte. Målfrid Braut-Hegghammer zeigt am Beispiel Osirak 1981, dass Iraks Programm danach in den Untergrund ging und erst zum Waffenprogramm wurde. Beide Arbeiten betonen, dass sich die Lage im Iran von früheren Fällen unterscheidet.",
+  "bezug": "Ob Eisenkot und Trump auf weitere Schläge setzen, ist auch eine Wette darauf, dass Iran diesmal nicht ins Verborgene ausweicht.",
+  "lit": [
+   {
+    "a": "Sarah Kreps, Matthew Fuhrmann",
+    "j": 2011,
+    "t": "Attacking the Atom: Does Bombing Nuclear Facilities Affect Proliferation?",
+    "z": "Journal of Strategic Studies",
+    "u": "https://www.belfercenter.org/publication/attacking-atom-does-bombing-nuclear-facilities-affect-proliferation"
+   },
+   {
+    "a": "Målfrid Braut-Hegghammer",
+    "j": 2011,
+    "t": "Revisiting Osirak: Preventive Attacks and Nuclear Proliferation Risks",
+    "z": "International Security",
+    "u": "https://doi.org/10.1162/ISEC_a_00046"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
+  "rub": "Für den Kaffeehaustisch",
+  "thema": "Cyberangriffe & Banken",
+  "frage": "Wie gefährlich ist ein Cyberangriff auf eine Bank für das ganze Finanzsystem?",
+  "kurz": "Fällt eine große Bank aus, kann ein erheblicher Teil des Zahlungsverkehrs stocken.",
+  "befund": "Thomas Eisenbach, Anna Kovner und Michael Junho Lee simulieren für die USA den Ausfall einer der fünf aktivsten Banken: Im Schnitt wären rund 31 Prozent des Großbetragszahlungsverkehrs beeinträchtigt. Horten andere Banken daraufhin Liquidität, könnte der Ausfall das 2,5-Fache des täglichen BIP übersteigen. Der IWF stellt fest, dass sich die extremen Verluste aus Cybervorfällen seit 2017 auf 2,5 Milliarden Dollar mehr als vervierfacht haben. Echte Bankenstürme nach Cyberangriffen hat es bisher aber nicht gegeben; die Abflüsse blieben gering.",
+  "bezug": "Bargeld für den Notfall ist eine Absicherung gegen Ausfälle des Zahlungsverkehrs, nicht gegen den Verlust von Ersparnissen.",
+  "lit": [
+   {
+    "a": "Thomas Eisenbach, Anna Kovner, Michael Junho Lee",
+    "j": 2022,
+    "t": "Cyber risk and the U.S. financial system: A pre-mortem analysis",
+    "z": "Journal of Financial Economics",
+    "u": "https://doi.org/10.1016/j.jfineco.2021.10.007"
+   },
+   {
+    "a": "Internationaler Währungsfonds",
+    "j": 2024,
+    "t": "Cyber Risk: A Growing Concern for Macrofinancial Stability (Global Financial Stability Report, Kapitel 3)",
+    "z": "IWF",
+    "u": "https://www.imf.org/en/publications/gfsr/issues/2024/04/16/global-financial-stability-report-april-2024"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
+  "rub": "Was das Geld macht",
+  "thema": "Handel & Ursprungsregeln",
+  "frage": "Was bewirken strenge Ursprungsregeln für Autos?",
+  "kurz": "Sie lenken Zulieferungen in die Region um, aber nur bis zu einer Grenze, danach kippt der Effekt.",
+  "befund": "Paola Conconi und Koautoren zeigen für die NAFTA, dass Ursprungsregeln Importe von Vorprodukten aus Drittstaaten deutlich verringerten. Keith Head, Thierry Mayer und Marc Melitz finden eine Art Laffer-Kurve: Strengere Vorgaben erhöhen den regionalen Anteil zunächst, ab einer Schwelle zahlen Hersteller lieber den Zoll. Eine Anhebung des US-Anteils von 62,5 auf 75 Prozent brächte nur etwa 1,2 Prozent mehr Beschäftigung, aber höhere Preise. Beide Studien betreffen Nordamerika, die Übertragung auf Batterien ist offen.",
+  "bezug": "Die Lockerung zwischen EU und Großbritannien erkennt an, dass Europa die geforderten Batteriezellen noch nicht selbst herstellen kann.",
+  "lit": [
+   {
+    "a": "Paola Conconi, Manuel García-Santana, Laura Puccio, Roberto Venturini",
+    "j": 2018,
+    "t": "From Final Goods to Inputs: The Protectionist Effect of Rules of Origin",
+    "z": "American Economic Review",
+    "u": "https://doi.org/10.1257/aer.20161151"
+   },
+   {
+    "a": "Keith Head, Thierry Mayer, Marc Melitz",
+    "j": 2024,
+    "t": "The Laffer Curve for Rules of Origin",
+    "z": "Journal of International Economics",
+    "u": "https://doi.org/10.1016/j.jinteco.2024.103911"
+   }
+  ]
+ },
+ {
   "d": "2026-12-21",
   "nr": "12",
   "rub": "Das große Welttheater",
