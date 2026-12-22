@@ -10,7 +10,7 @@ Sie leistet in fünf Minuten zweierlei:
 1. **Die Pflicht:** die wichtigsten Nachrichten des Tages und ein Thema des Tages, knapp und verlässlich.
 2. **Die Kür:** Wien, Kultur, der Blick ins Ausland, Wissenschaft und etwas fürs Gemüt. Das öffnet Horizonte und macht Freude.
 
-Sie informiert, sie erzählt nicht. Jede Meldung gibt die Kerninformation und ein Detail, das neugierig macht. Wer mehr will, tippt auf ↗.
+Sie informiert, sie erzählt nicht. Jede Meldung gibt die Kerninformation und das, was man braucht, um sie zu verstehen. Wer mehr will, tippt auf ↗.
 
 Die Ausgabe liest sich wie aus einem Guss: gleicher Rhythmus, gleiche Länge, gleiche Sorgfalt in jeder Rubrik.
 
@@ -46,12 +46,12 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 | Element | Maß |
 |---|---|
 | Kleiner Brauner | 3 Zeilen Telegrammstil, je höchstens 6 Wörter, + 1 Zeile „Und: …“. Nur hier ist Telegrammstil erlaubt. |
-| Meldung (Kaffeehaustisch, Geld, Wien, Hörsaal) | **Genau 2 Sätze.** Satz 1: worum es geht (wer, was, wo), ohne Vorwissen verständlich. Satz 2: ein Detail, das neugierig macht (Zahl, Grund, Folge, nächster Schritt). |
-| Thema des Tages | Schlagzeile (h3) + 5–6 kurze Sätze: Anlass, Hintergrund, nächster Schritt. Einordnung: 2 Sätze, der zweite eine pointierte These. |
+| Meldung (Kaffeehaustisch, Geld, Wien, Hörsaal) | **2 Sätze, ein dritter nur, wenn sonst der Zusammenhang fehlt.** Satz 1: worum es geht (wer, was, wo), ohne Vorwissen verständlich. Satz 2 beantwortet die Frage, die Satz 1 aufwirft: warum, wie oder was folgt daraus. |
+| Thema des Tages | Schlagzeile (h3) + 5–6 kurze Sätze: Anlass, Hintergrund, nächster Schritt. Einordnung: 1–2 Sätze. Eine These nur, wenn sie aus dem Text davor folgt. |
 | Kultur | Titel, Ort. Dann **1 Satz, der Freude macht**: warm, charmant, ein schönes Detail. |
-| Presseschau | 1 Satz pro Medium, Medium kurz eingeordnet („Infobae, Argentinien“). Darunter „Der Unterschied“ in 1 Satz. |
+| Presseschau | 1–2 Sätze pro Medium, Medium kurz eingeordnet („Infobae, Argentinien“). Zuerst die Sache, dann der Blickwinkel. Darunter „Der Unterschied“ in 1 Satz. Gibt es keinen echten Unterschied, entfällt die Zeile. |
 | Gemüt | Geschichte 2 Sätze. Rätsel 2 Sätze, Auflösung 1 Satz. Wiener Wort: Bedeutung in wenigen Worten + Beispielsatz. |
-| Länge gesamt | Mo–Sa höchstens 600 Wörter, Sonntag höchstens 800. Wird es länger, eine Meldung streichen, nicht Sätze pressen. |
+| Länge gesamt | Mo–Sa höchstens 600 Wörter, Sonntag höchstens 800. Wird es länger, ganze Meldungen streichen, nie Sätze pressen. Reihenfolge: dritter Kulturtipp, Wissenschaftstermin, dritte Wien-Meldung. Diese Streichungen gehen vor die Stückzahlen in Abschnitt 2. |
 
 ## 4. Sprache
 
@@ -139,7 +139,7 @@ Neue Einträge an den Anfang der Arrays. JSON mit Python laden und speichern (en
 3. Die letzten drei Ausgaben lesen.
 4. Jede Rubrik aktuell recherchieren.
 5. Ausgabe nach Vorlage schreiben, Formatvorgabe (Abschnitt 3) Element für Element einhalten.
-6. **Lektorat mit frischen Augen (Pflicht).** Die Fließtexte an einen Subagenten geben (Agent-Werkzeug, general-purpose) mit dem Auftrag: „Du bist Schlussredakteur der NZZ. Prüfe jeden Satz dieser Morgenausgabe gegen die Abschnitte 3 und 4 von REDAKTION.md (Text beigefügt). Kürze, glätte, tilge Übersetzungsdeutsch und Füllwörter, trenne Komma-Reihungen, ergänze fehlenden Zusammenhang knapp. Kein Satz wird länger als 18 Wörter. Fakten, Zahlen, Namen nicht verändern, nichts hinzufügen. Gib jede Änderung als Original → Neu zurück.“ Änderungen übernehmen, Sinn gegenprüfen.
-7. Schlusskontrolle: Jede Meldung genau 2 Sätze? Kultur je 1 warmer Satz? Kein Thema doppelt? Mindestens 8 Medien? Wortzahl im Rahmen?
+6. **Erst streichen, dann Lektorat (Pflicht).** Die Ausgabe durch Streichen ganzer Meldungen auf Länge bringen. Danach die Fließtexte an einen Subagenten geben (Agent-Werkzeug, general-purpose) mit dem Auftrag: „Du bist Schlussredakteur der NZZ. Lies jede Meldung zuerst als Ganzes, wie ein Leser ohne Vorwissen. Folgt Satz 2 aus Satz 1? Passt jedes Verb zu seinem Objekt? Folgt jede These aus dem Text davor? Wo nicht, formuliere die ganze Meldung neu. Prüfe danach gegen die Abschnitte 3 und 4 von REDAKTION.md (Text beigefügt). Fakten, Zahlen, Namen nicht verändern. Fehlt ein Zusammenhang, erfinde ihn nicht, sondern melde ‚Lücke: …‘. Gib jede Änderung als Original → Neu zurück.“ Änderungen übernehmen, Lücken aus der Quelle schließen. **Nach dem Lektorat wird nicht mehr gekürzt.** Jede Meldung, die danach noch geändert wird, geht ein zweites Mal an den Lektor.
+7. Schlusskontrolle: Jede Meldung 2, höchstens 3 Sätze? Kultur je 1 warmer Satz? Kein Thema doppelt? Mindestens 8 Medien? Wortzahl im Rahmen?
 8. Daten ergänzen, committen („Frühpost Nr. X“), nach main pushen.
 9. Kurze Benachrichtigung: „Die Frühpost ist da: [Titel]“ mit https://drwkisling.github.io/fruehpost/
