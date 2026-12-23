@@ -12,8 +12,8 @@
    "u": "https://orf.at/stories/3451746"
   },
   "frage": "Was Exportsperren die Lieferanten kosten",
-  "befund": "Was kostet es US-Firmen, wenn ihre chinesischen Kunden auf die Exportkontrollliste kommen? Matteo Crosignani von der Federal Reserve Bank of New York und drei Mitautoren vergleichen dafür betroffene und nicht betroffene Firmen: ihre Lieferbeziehungen, Börsenkurse, Bilanzen und Bankkredite zwischen 2007 und 2023. Nach den Sperren endeten deutlich mehr Geschäfte mit chinesischen Kunden, auch mit solchen, die gar nicht auf der Liste standen. Neue Abnehmer im Inland oder in verbündeten Ländern fanden die Lieferanten in den drei Jahren danach nicht. Umsatz, Gewinn, Beschäftigung und Bankkredite gingen zurück.",
-  "wissen": "Die Sperren kosteten die betroffenen US-Lieferanten rund 130 Milliarden Dollar an Börsenwert. Das neue Paket drängt auch Verbündete zu Beschränkungen. Firmen wie ASML könnten deshalb ähnliche Folgen spüren, JPMorgan schätzt für 2028 rund 10 Prozent weniger Umsatz.",
+  "befund": "Was kostet es US-Firmen, wenn ihre chinesischen Kunden auf die Exportkontrollliste kommen? Matteo Crosignani von der Federal Reserve Bank of New York und drei Mitautoren vergleichen dafür betroffene und nicht betroffene Firmen: ihre Lieferbeziehungen, Börsenkurse, Bilanzen und Bankkredite zwischen 2007 und 2023. Nach den Sperren endeten deutlich mehr Geschäfte mit chinesischen Kunden, auch mit solchen, die gar nicht auf der Liste standen. Neue Abnehmer im Inland oder in verbündeten Ländern fanden die Lieferanten in den drei Jahren danach nicht. Das neue Paket drängt auch Verbündete der USA zu Beschränkungen. Firmen wie ASML könnten deshalb Ähnliches erleben: JPMorgan hält laut ORF für 2028 rund zehn Prozent weniger Umsatz für möglich.",
+  "wissen": "Die Sperren kosteten die betroffenen US-Lieferanten rund 130 Milliarden Dollar an Börsenwert. Umsatz, Gewinn, Beschäftigung und Bankkredite gingen zurück.",
   "grenzen": "Die Studie misst die Kosten für die Lieferanten, nicht, ob die Sperren Chinas Technik tatsächlich bremsen.",
   "lit": [
    {
@@ -62,15 +62,15 @@
     {
      "l": "Falcon Heavy (2018)",
      "v": 1.4,
-     "n": "halb so viel"
+     "n": "halb so viel wie Falcon 9"
     }
    ],
    "hinweis": "In Dollar von 2018. Für Falcon 9 und Falcon Heavy sind es beworbene Listenpreise, keine tatsächlichen Kosten.",
    "quelle": "Jones (2018), Tabelle A1",
    "u": "https://ntrs.nasa.gov/citations/20200001093"
   },
-  "befund": "Warum ist der Weg ins All so viel billiger geworden? Harry Jones vom NASA Ames Research Center vergleicht die Startkosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Kommerzielle Anbieter wie SpaceX bringen Fracht demnach weit günstiger in die erdnahe Umlaufbahn als früher die NASA mit dem Space Shuttle. Jones erklärt das vor allem mit dem kommerziellen Modell: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Die Wiederverwendung habe bis 2018 noch nicht dazu beigetragen.",
-  "wissen": "Mit dem Space Shuttle kostete ein Kilo rund 23-mal so viel wie mit der Falcon 9: 61.700 statt 2.700 Dollar. Starship setzt nun bei der Wiederverwendung an: Wer beide Stufen auffängt, kann die ganze Rakete wieder fliegen lassen. Bei der Falcon 9 hielt Jones dadurch eine Halbierung der Kosten für möglich.",
+  "befund": "Warum ist der Weg ins All so viel billiger geworden? Harry Jones vom NASA Ames Research Center vergleicht die Startkosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Kommerzielle Anbieter wie SpaceX bringen Fracht demnach weit günstiger in die erdnahe Umlaufbahn als früher die NASA mit dem Space Shuttle. Jones erklärt das vor allem mit dem kommerziellen Modell: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Die Wiederverwendung habe bis 2018 noch nicht dazu beigetragen, bei der Falcon 9 hielt er dadurch aber eine Halbierung der Kosten für möglich. Genau dort setzt Starship an: Wer beide Stufen auffängt, kann die ganze Rakete wieder fliegen lassen.",
+  "wissen": "Mit dem Space Shuttle kostete ein Kilo rund 23-mal so viel wie mit der Falcon 9: 61.700 statt 2.700 Dollar. Billiger wurde es bis 2018 vor allem durch kommerzielle Anbieter, nicht durch Wiederverwendung.",
   "grenzen": "Die Studie stammt aus dem Jahr 2018, bevor Raketenstufen routinemäßig wiederverwendet wurden. Ob ganz wiederverwendbare Raketen die Kosten weiter senken, ist offen.",
   "lit": [
    {
@@ -134,7 +134,7 @@
    "med": "Boston Globe",
    "u": "https://www.bostonglobe.com/2026/12/22/nation/trump-eisenkot-meeting/"
   },
-  "befund": "Wie verkraftet eine Volkswirtschaft, dass ihr fast alle Deviseneinnahmen wegbrechen? Patrick Clawson und Cyrus Sassanpour untersuchen das an Iran, für sie ein besonders lehrreicher Extremfall. Im März 1951 verstaatlichte das Parlament die britisch kontrollierte Anglo-Iranian Oil Company. London verhängte Sanktionen, Tanker mieden iranisches Öl, und die Förderung fiel binnen Monaten fast auf null. Die Autoren verfolgen, wie sich das Land an diesen Schock anpasste, bis im August 1953 ein von den USA und Großbritannien geplanter Putsch Premier Mohammad Mossadegh stürzte.",
+  "befund": "Wie verkraftet eine Volkswirtschaft, dass ihr fast alle Deviseneinnahmen wegbrechen? Patrick Clawson und Cyrus Sassanpour untersuchen das an Iran, für sie ein besonders lehrreicher Extremfall. Im März 1951 verstaatlichte das Parlament die britisch kontrollierte Anglo-Iranian Oil Company. London verhängte Sanktionen, Tanker mieden iranisches Öl, und die Förderung fiel binnen Monaten fast auf null. Die Autoren verfolgen, wie sich das Land an diesen Schock anpasste, bis im August 1953 ein von den USA und Großbritannien geplanter Putsch Premier Mohammad Mossadegh stürzte. Auch heute geht es darum, wer iranisches Öl auf den Weltmarkt lässt: Die USA blockieren seit Juli erneut die iranischen Häfen.",
   "daten": {
    "typ": "balken",
    "titel": "Vom Ölriesen zum Stillstand",
@@ -154,7 +154,7 @@
    "quelle": "Clawson und Sassanpour (1987)",
    "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C"
   },
-  "wissen": "Ein Boykott kann eine Ölindustrie binnen Monaten stilllegen, wenn Käufer und Tanker ausbleiben. Auch heute geht es darum, wer iranisches Öl auf den Weltmarkt lässt: Die USA blockieren seit Juli erneut die iranischen Häfen.",
+  "wissen": "Ein Boykott kann eine Ölindustrie binnen Monaten stilllegen, wenn Käufer und Tanker ausbleiben.",
   "grenzen": "Wie stark Irans Wirtschaft damals insgesamt einbrach, ist unsicher. Die Autoren nennen ihre eigene Schätzung der Wirtschaftsleistung nicht besonders genau.",
   "lit": [
    {
@@ -243,8 +243,8 @@
    "med": "The New Arab",
    "u": "https://www.newarab.com/news/security-council-picks-top-official-pollard-interim-un-chief"
   },
-  "befund": "Warum stürzte das Flugzeug von UNO-Generalsekretär Dag Hammarskjöld ab? Er war am 18. September 1961 unterwegs zu Verhandlungen über den Konflikt im Kongo, als die Maschine bei Ndola im heutigen Sambia verunglückte. Die Historikerin Susan Williams trug Hinweise auf eine Vertuschung zusammen und stieß damit eine neue Untersuchung der UNO an. Sie hält einen Angriff durch ein zweites Flugzeug für am wahrscheinlichsten, einen Beweis hat sie nicht. Die UNO stand plötzlich ohne Führung da: Die Sowjetunion wollte das Amt durch ein Dreiergremium ersetzen, die USA lehnten ab. Am 3. November ernannte die Generalversammlung den Burmesen U Thant zum geschäftsführenden Generalsekretär.",
-  "wissen": "Aus einem Übergang kann eine Ära werden: U Thant sollte nur überbrücken und blieb zehn Jahre. Auch Catherine Pollard übernimmt das Amt ab Jänner nur vorläufig.",
+  "befund": "Warum stürzte das Flugzeug von UNO-Generalsekretär Dag Hammarskjöld ab? Er war am 18. September 1961 unterwegs zu Verhandlungen über den Konflikt im Kongo, als die Maschine bei Ndola im heutigen Sambia verunglückte. Die Historikerin Susan Williams trug Hinweise auf eine Vertuschung zusammen und stieß damit eine neue Untersuchung der UNO an. Sie hält einen Angriff durch ein zweites Flugzeug für am wahrscheinlichsten, einen Beweis hat sie nicht. Die UNO stand plötzlich ohne Führung da: Die Sowjetunion wollte das Amt durch ein Dreiergremium ersetzen, die USA lehnten ab. Am 3. November ernannte die Generalversammlung den Burmesen U Thant zum geschäftsführenden Generalsekretär. Auch Catherine Pollard übernimmt das Amt ab Jänner nur vorläufig.",
+  "wissen": "Aus einem Übergang kann eine Ära werden: U Thant sollte nur überbrücken und blieb zehn Jahre.",
   "grenzen": "Die Absturzursache ist bis heute ungeklärt. Der UNO-Ermittler hält einen Angriff von außen weiter für möglich, ebenso Sabotage oder menschliches Versagen. In den Archiven einzelner Staaten liegen vermutlich noch unveröffentlichte Hinweise.",
   "lit": [
    {
@@ -280,7 +280,7 @@
    "med": "Nationalbank",
    "u": "https://www.oenb.at/news-und-events/presse/presseaussendungen/2026/20261221.html"
   },
-  "befund": "Was hat die Inflation nach der Pandemie ausgelöst? Vier Ökonomen um Óscar Arce von der Europäischen Zentralbank zerlegen dafür den Preisanstieg im Euroraum in seine Ursachen, mit Daten von 1999 bis 2023. Den größten Beitrag leistete teure Energie, dahinter folgten teure Lebensmittel und Lieferengpässe. Der enge Arbeitsmarkt trug nur wenig bei. In Österreich blieb die Inflation von 2012 bis 2021 unter drei Prozent, 2022 sprang sie auf 8,6 Prozent. Nach einer Beruhigung zog sie 2025 laut Statistik Austria wieder an. Am stärksten trug Strom bei, der um 37,3 Prozent teurer wurde, vor allem weil die Strompreisbremse auslief.",
+  "befund": "Was hat die Inflation nach der Pandemie ausgelöst? Vier Ökonomen um Óscar Arce von der Europäischen Zentralbank zerlegen dafür den Preisanstieg im Euroraum in seine Ursachen, mit Daten von 1999 bis 2023. Den größten Beitrag leistete teure Energie, dahinter folgten teure Lebensmittel und Lieferengpässe. Der enge Arbeitsmarkt trug nur wenig bei. In Österreich blieb die Inflation von 2012 bis 2021 unter drei Prozent, 2022 sprang sie auf 8,6 Prozent. Nach einer Beruhigung zog sie 2025 laut Statistik Austria wieder an. Am stärksten trug Strom bei, der um 37,3 Prozent teurer wurde, vor allem weil die Strompreisbremse auslief. Mit den 3,1 Prozent, die die Nationalbank für heuer erwartet, liegt die Inflation noch immer über den meisten Jahren davor.",
   "daten": {
    "typ": "verlauf",
    "titel": "2022 kam der Preisschock",
@@ -360,7 +360,7 @@
    "quelle": "Statistik Austria und Wifo, zusammengestellt von der WKO, Dezember 2026",
    "u": "https://www.wko.at/statistik/prognose/inflation.pdf"
   },
-  "wissen": "Der große Schub kam 2022 und ging vor allem von Energie und Lebensmitteln aus. Mit den erwarteten 3,1 Prozent liegt die Inflation heuer noch immer über den meisten Jahren davor. Auch wenn die Rate sinkt, fallen die Preise nicht, sie steigen nur langsamer.",
+  "wissen": "Der große Schub kam 2022 und ging vor allem von Energie und Lebensmitteln aus. Auch wenn die Rate sinkt, fallen die Preise nicht, sie steigen nur langsamer.",
   "grenzen": "Die Ursachenanalyse gilt für den Euroraum als Ganzes und endet 2023. Wie sich die Beiträge in Österreich verteilen, zeigt sie nicht.",
   "lit": [
    {
@@ -396,8 +396,8 @@
    "u": "https://www.tagesspiegel.de/wirtschaft/dpa-immer-mehr-und-ausgefeiltere-cyberangriffe-ezb-bankenaufseherin-rat-zu-bargeld-fur-notfalle-16439044.html"
   },
   "id": "13-cyber",
-  "befund": "Was passiert, wenn ein Cyberangriff eine Großbank lahmlegt? Thomas Eisenbach, Anna Kovner und Michael Junho Lee simulieren das für den Zahlungsverkehr zwischen US-Banken. Fällt eine der fünf aktivsten Banken aus, wären im Schnitt rund 31 Prozent des Netzes beeinträchtigt. Horten andere Banken daraufhin Geld, könnten Zahlungen im Umfang des 2,5-Fachen der täglichen Wirtschaftsleistung ausfallen. Auch Angriffe auf mehrere kleine Banken zugleich können viel Schaden anrichten. Der Internationale Währungsfonds hat Cybervorfälle weltweit ausgewertet: Die extremen Verluste haben sich seit 2017 auf 2,5 Milliarden Dollar mehr als vervierfacht.",
-  "wissen": "Der Ausfall einer einzigen Großbank kann einen erheblichen Teil des Zahlungsverkehrs stocken lassen. Bargeld für den Notfall sichert gegen einen solchen Ausfall ab, nicht gegen den Verlust von Ersparnissen.",
+  "befund": "Was passiert, wenn ein Cyberangriff eine Großbank lahmlegt? Thomas Eisenbach, Anna Kovner und Michael Junho Lee simulieren das für den Zahlungsverkehr zwischen US-Banken. Fällt eine der fünf aktivsten Banken aus, wären im Schnitt rund 31 Prozent des Netzes beeinträchtigt. Horten andere Banken daraufhin Geld, könnten Zahlungen im Umfang des 2,5-Fachen der täglichen Wirtschaftsleistung ausfallen. Auch Angriffe auf mehrere kleine Banken zugleich können viel Schaden anrichten. Der Internationale Währungsfonds hat Cybervorfälle weltweit ausgewertet: Die extremen Verluste haben sich seit 2017 auf 2,5 Milliarden Dollar mehr als vervierfacht. Bargeld für den Notfall sichert gegen einen solchen Ausfall ab, nicht gegen den Verlust von Ersparnissen.",
+  "wissen": "Der Ausfall einer einzigen Großbank kann einen erheblichen Teil des Zahlungsverkehrs stocken lassen.",
   "grenzen": "Einen solchen Ernstfall gab es noch nicht, die Zahlen für die USA stammen aus einer Simulation. Auch einen großen Bankensturm nach einem Cyberangriff hat der Währungsfonds bisher nicht beobachtet; bei kleineren US-Banken flossen nur mäßig Einlagen ab.",
   "lit": [
    {
@@ -431,8 +431,8 @@
    "med": "Im Museum",
    "u": "https://www.immuseum.at/ausstellungen-in-wien"
   },
-  "befund": "Was verrät der Austropop über das Ansehen des Dialekts? Andrea Samwald untersuchte in ihrer Diplomarbeit an der Universität Wien je sechs Lieder von Wolfgang Ambros, Georg Danzer und Rainhard Fendrich, darunter „Da Hofa“, „Jö schau“ und „Strada del Sole“. Sie prüfte Laute, Grammatik und Wortschatz der Texte und deutete, was die Wahl der Sprache sozial bedeutet. Bei Ambros und Danzer ist der Dialekt die Grundsprache, Fendrich singt eher gehobene Umgangssprache. Alle drei setzen die Sprache gezielt ein, oft für Gesellschaftskritik, Ironie oder Sarkasmus.",
-  "wissen": "In den Siebzigern hatte der Dialekt einen schlechten Ruf und galt als Sprache der Unterschicht. Der Austropop machte daraus ein Mittel des Protests gegen die Welt der Erwachsenen und Bürger. Wer die Fotos im Museum 15 gesehen hat, hört Danzers Lieder danach vielleicht anders.",
+  "befund": "Was verrät der Austropop über das Ansehen des Dialekts? Andrea Samwald untersuchte in ihrer Diplomarbeit an der Universität Wien je sechs Lieder von Wolfgang Ambros, Georg Danzer und Rainhard Fendrich, darunter „Da Hofa“, „Jö schau“ und „Strada del Sole“. Sie prüfte Laute, Grammatik und Wortschatz der Texte und deutete, was die Wahl der Sprache sozial bedeutet. Bei Ambros und Danzer ist der Dialekt die Grundsprache, Fendrich singt eher gehobene Umgangssprache. Alle drei setzen die Sprache gezielt ein, oft für Gesellschaftskritik, Ironie oder Sarkasmus. Wer die Fotos im Museum 15 gesehen hat, hört Danzers Lieder danach vielleicht anders.",
+  "wissen": "In den Siebzigern hatte der Dialekt einen schlechten Ruf und galt als Sprache der Unterschicht. Der Austropop machte daraus ein Mittel des Protests gegen die Welt der Erwachsenen und Bürger.",
   "grenzen": "Die Arbeit stützt sich auf 18 gedruckte Liedtexte. Wie die Sänger die Wörter tatsächlich aussprachen und wie das Publikum sie verstand, wurde nicht gemessen.",
   "lit": [
    {
@@ -459,8 +459,8 @@
    "u": "https://www.bostonglobe.com/2026/12/22/nation/trump-eisenkot-meeting/"
   },
   "archiv": true,
-  "befund": "Lässt sich ein Atomprogramm wegbomben? Sarah Kreps und Matthew Fuhrmann haben 16 Angriffe auf Atomanlagen zwischen 1942 und 2007 untersucht. Angriffe in Friedenszeiten verzögerten die Programme, allerdings nur mäßig. Angriffe mitten im Krieg verfehlten oft ihr Ziel, weil Aufklärung fehlte. Målfrid Braut-Hegghammer untersucht den bekanntesten Fall, Israels Angriff auf den irakischen Reaktor Osirak 1981. Danach ging der Irak in den Untergrund und begann erst ein geheimes Waffenprogramm, das es zuvor nicht gegeben hatte. Zehn Jahre später stand er an der Schwelle zur Bombe.",
-  "wissen": "Militärschläge verzögern ein Atomprogramm meist nur und können den Willen zur Bombe sogar stärken. Setzen Eisenkot und Trump auf weitere Schläge, ist das auch eine Wette darauf, dass Iran diesmal nicht ins Verborgene ausweicht.",
+  "befund": "Lässt sich ein Atomprogramm wegbomben? Sarah Kreps und Matthew Fuhrmann haben 16 Angriffe auf Atomanlagen zwischen 1942 und 2007 untersucht. Angriffe in Friedenszeiten verzögerten die Programme, allerdings nur mäßig. Angriffe mitten im Krieg verfehlten oft ihr Ziel, weil Aufklärung fehlte. Målfrid Braut-Hegghammer untersucht den bekanntesten Fall, Israels Angriff auf den irakischen Reaktor Osirak 1981. Danach ging der Irak in den Untergrund und begann erst ein geheimes Waffenprogramm, das es zuvor nicht gegeben hatte. Zehn Jahre später stand er an der Schwelle zur Bombe. Setzen Eisenkot und Trump auf weitere Schläge, ist das auch eine Wette darauf, dass Iran diesmal nicht ins Verborgene ausweicht.",
+  "wissen": "Militärschläge verzögern ein Atomprogramm meist nur und können den Willen zur Bombe sogar stärken.",
   "grenzen": "Die Lage im Iran unterscheidet sich von den früheren Fällen. Nach Kreps und Fuhrmann fehlen dort die Bedingungen, unter denen Angriffe bisher wirkten, weitgehend.",
   "lit": [
    {
@@ -494,8 +494,8 @@
    "u": "https://www.goingelectric.de/2026/12/21/news/eu-und-grossbritannien-lockern-zollnachweis-fuer-e-autos/"
   },
   "archiv": true,
-  "befund": "Was bewirkt die Vorschrift, dass ein Auto zu einem Mindestanteil aus der eigenen Handelszone stammen muss? Paola Conconi und drei Mitautoren untersuchten das für das nordamerikanische Abkommen NAFTA. Seine Ursprungsregeln drückten die Einfuhr von Vorprodukten aus Drittstaaten um rund 30 Prozentpunkte gegenüber jener aus den Partnerländern. Keith Head, Thierry Mayer und Marc Melitz bildeten die Autoindustrie Nordamerikas in einem Modell nach. Strengere Vorgaben erhöhen den regionalen Anteil zunächst, ab einer Schwelle zahlen Hersteller lieber den Zoll. Die Anhebung des Anteils von 62,5 auf 75 Prozent kostet demnach in ganz Nordamerika rund ein halbes Prozent der Beschäftigung, wenn die Hersteller ihre Werke verlegen können.",
-  "wissen": "Ursprungsregeln lenken Zulieferungen in die Region um, aber nur bis zu einer Grenze, danach kippt der Effekt. Die Lockerung zwischen EU und Großbritannien erkennt an, dass Europa die geforderten Batteriezellen noch nicht selbst herstellen kann.",
+  "befund": "Was bewirkt die Vorschrift, dass ein Auto zu einem Mindestanteil aus der eigenen Handelszone stammen muss? Paola Conconi und drei Mitautoren untersuchten das für das nordamerikanische Abkommen NAFTA. Seine Ursprungsregeln drückten die Einfuhr von Vorprodukten aus Drittstaaten um rund 30 Prozentpunkte gegenüber jener aus den Partnerländern. Keith Head, Thierry Mayer und Marc Melitz bildeten die Autoindustrie Nordamerikas in einem Modell nach. Strengere Vorgaben erhöhen den regionalen Anteil zunächst, ab einer Schwelle zahlen Hersteller lieber den Zoll. Die Anhebung des Anteils von 62,5 auf 75 Prozent kostet demnach in ganz Nordamerika rund ein halbes Prozent der Beschäftigung, wenn die Hersteller ihre Werke verlegen können. Die Lockerung zwischen EU und Großbritannien erkennt an, dass Europa die geforderten Batteriezellen noch nicht selbst herstellen kann.",
+  "wissen": "Ursprungsregeln lenken Zulieferungen in die Region um, aber nur bis zu einer Grenze, danach kippt der Effekt.",
   "grenzen": "Beide Studien betreffen Nordamerika, die Übertragung auf Batterien ist offen. Auch die Größe des Effekts hängt am Modell: Eine frühere Fassung derselben Studie kam noch auf 1,2 Prozent mehr Beschäftigung und leicht höhere Autopreise.",
   "lit": [
    {
@@ -528,8 +528,8 @@
    "med": "Salzburger Nachrichten",
    "u": "https://www.sn.at/politik/weltpolitik/ukraine-neue-angriffe-legen-verkehr-auf-krim-bruecke-lahm-art-690270"
   },
-  "befund": "Wann zwingt ein Angriff aus der Luft den Gegner zum Einlenken? Michael Horowitz und Dan Reiter haben alle Fälle von 1917 bis 1999 statistisch ausgewertet, in denen Staaten das versuchten. Der Erfolg war wahrscheinlicher, je verwundbarer das Militär des Gegners war. Die Verwundbarkeit der Zivilbevölkerung hatte keinen messbaren Einfluss, und wer einen Machtwechsel verlangte, scheiterte eher. Richard Saunders und Mark Souva erfassten für konventionelle Kriege von 1932 bis 2003, wer in der entscheidenden Schlacht den Luftraum beherrschte. Luftüberlegenheit erhöhte die Aussicht auf den Sieg deutlich und sagte den Ausgang besser voraus als die allgemeine militärische Stärke.",
-  "wissen": "Luftangriffe wirken eher, wenn sie die militärische Handlungsfähigkeit des Gegners treffen, nicht die Zivilbevölkerung. Der Angriff auf die Krim-Brücke zielt auf einen Nachschubweg. Ob er den Krieg beeinflusst, hängt davon ab, wie gut Moskau ausweichen kann.",
+  "befund": "Wann zwingt ein Angriff aus der Luft den Gegner zum Einlenken? Michael Horowitz und Dan Reiter haben alle Fälle von 1917 bis 1999 statistisch ausgewertet, in denen Staaten das versuchten. Der Erfolg war wahrscheinlicher, je verwundbarer das Militär des Gegners war. Die Verwundbarkeit der Zivilbevölkerung hatte keinen messbaren Einfluss, und wer einen Machtwechsel verlangte, scheiterte eher. Richard Saunders und Mark Souva erfassten für konventionelle Kriege von 1932 bis 2003, wer in der entscheidenden Schlacht den Luftraum beherrschte. Luftüberlegenheit erhöhte die Aussicht auf den Sieg deutlich und sagte den Ausgang besser voraus als die allgemeine militärische Stärke. Der Angriff auf die Krim-Brücke zielt auf einen Nachschubweg. Ob er den Krieg beeinflusst, hängt davon ab, wie gut Moskau ausweichen kann.",
+  "wissen": "Luftangriffe wirken eher, wenn sie die militärische Handlungsfähigkeit des Gegners treffen, nicht die Zivilbevölkerung.",
   "grenzen": "Beide Datensätze enden, bevor Drohnen massenhaft eingesetzt wurden. Auf die Ukraine lassen sie sich deshalb nur begrenzt übertragen.",
   "lit": [
    {
@@ -563,7 +563,7 @@
    "med": "Der Standard",
    "u": "https://www.derstandard.de/story/3000000355172/asyl-jahr-d252rfte-erstmals-seit-1997-mit-unter-10000-antr228gen-enden"
   },
-  "befund": "Warum kommen in manchen Jahren viele Asylwerber und in anderen wenige? Timothy Hatton verglich die Anträge aus 48 Herkunftsländern in 19 OECD-Staaten von 1997 bis 2012. Nehmen politischer Terror und Unfreiheit im Herkunftsland zu, steigen die Anträge deutlich. Zehn Prozent höhere Einkommen dort senken sie um etwa fünf Prozent. Strengere Regeln für Zugang und Verfahren verringerten die Anträge seit 2000 zusammen um rund ein Fünftel. Schlechtere Lebensbedingungen während des Verfahrens schreckten dagegen kaum ab. In einem Überblick von 2020 zeigt Hatton, dass die Politik scharf zwischen Flüchtlingen und anderen Migranten trennt, die Grenze in der Praxis aber immer unschärfer wird.",
+  "befund": "Warum kommen in manchen Jahren viele Asylwerber und in anderen wenige? Timothy Hatton verglich die Anträge aus 48 Herkunftsländern in 19 OECD-Staaten von 1997 bis 2012. Nehmen politischer Terror und Unfreiheit im Herkunftsland zu, steigen die Anträge deutlich. Zehn Prozent höhere Einkommen dort senken sie um etwa fünf Prozent. Strengere Regeln für Zugang und Verfahren verringerten die Anträge seit 2000 zusammen um rund ein Fünftel. Schlechtere Lebensbedingungen während des Verfahrens schreckten dagegen kaum ab. In einem Überblick von 2020 zeigt Hatton, dass die Politik scharf zwischen Flüchtlingen und anderen Migranten trennt, die Grenze in der Praxis aber immer unschärfer wird. Aus dem Rückgang in Österreich allein lässt sich nicht ablesen, welchen Anteil die Politik und welchen die Lage in den Herkunftsländern hat.",
   "daten": {
    "typ": "verlauf",
    "titel": "Seit 2022 sinkt die Zahl der Asylanträge stark",
@@ -618,7 +618,7 @@
    "quelle": "Innenministerium, Asylstatistik 2025",
    "u": "https://www.bmi.gv.at/301/statistiken/files/jahresstatistiken/asylstatistik_jahr_2025.pdf"
   },
-  "wissen": "Am stärksten zählen Verfolgung und Unfreiheit in den Herkunftsländern, doch auch strengere Zugangs- und Verfahrensregeln senken die Zahlen. Aus dem Rückgang in Österreich allein lässt sich nicht ablesen, welchen Anteil die Politik und welchen die Lage in den Herkunftsländern hat.",
+  "wissen": "Am stärksten zählen Verfolgung und Unfreiheit in den Herkunftsländern, doch auch strengere Zugangs- und Verfahrensregeln senken die Zahlen.",
   "grenzen": "Die Schätzungen reichen nicht bis in die Gegenwart und erklären den aktuellen Rückgang in Österreich nicht unmittelbar. Sie zeigen Zusammenhänge, keine bewiesenen Ursachen.",
   "lit": [
    {
@@ -651,8 +651,8 @@
    "med": "VOL.AT",
    "u": "https://www.vol.at/google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/11687003"
   },
-  "befund": "Wie viel Gewinn verbuchen Konzerne dort, wo kaum Steuern anfallen? Thomas Tørsløv, Ludvig Wier und Gabriel Zucman vergleichen die Rentabilität ausländischer Töchter mit jener heimischer Firmen. In mehreren Niedrigsteuerländern sind die Töchter auffallend profitabler. Nach dieser Rechnung wandern weltweit rund 36 Prozent der multinationalen Gewinne in Steueroasen, und US-Konzerne verschieben, gemessen an ihren Auslandsgewinnen, etwa doppelt so viel wie andere. Javier Garcia-Bernardo und Petr Janský nutzen länderbezogene Konzernberichte und schätzen für 2017 mehr als 850 Milliarden Dollar verschobene Gewinne. Der größte Teil floss in Länder mit effektiven Steuersätzen unter zehn Prozent. Gemessen am Steueraufkommen verlieren ärmere Länder am meisten.",
-  "wissen": "Schätzungen zufolge landet gut ein Drittel der Gewinne multinationaler Unternehmen in Steueroasen. Googles Mutterkonzern Alphabet weist in seinem Bericht aus, wo er Gewinne verbucht und Steuern bezahlt. Eine Gewinnverschiebung beweist das für sich genommen nicht.",
+  "befund": "Wie viel Gewinn verbuchen Konzerne dort, wo kaum Steuern anfallen? Thomas Tørsløv, Ludvig Wier und Gabriel Zucman vergleichen die Rentabilität ausländischer Töchter mit jener heimischer Firmen. In mehreren Niedrigsteuerländern sind die Töchter auffallend profitabler. Nach dieser Rechnung wandern weltweit rund 36 Prozent der multinationalen Gewinne in Steueroasen, und US-Konzerne verschieben, gemessen an ihren Auslandsgewinnen, etwa doppelt so viel wie andere. Javier Garcia-Bernardo und Petr Janský nutzen länderbezogene Konzernberichte und schätzen für 2017 mehr als 850 Milliarden Dollar verschobene Gewinne. Der größte Teil floss in Länder mit effektiven Steuersätzen unter zehn Prozent. Gemessen am Steueraufkommen verlieren ärmere Länder am meisten. Googles Mutterkonzern Alphabet weist in seinem Bericht aus, wo er Gewinne verbucht und Steuern bezahlt. Eine Gewinnverschiebung beweist das für sich genommen nicht.",
+  "wissen": "Schätzungen zufolge landet gut ein Drittel der Gewinne multinationaler Unternehmen in Steueroasen.",
   "grenzen": "Gewinnverschiebung lässt sich nicht direkt beobachten, nur schätzen. Die Höhe hängt stark von Daten und Methode ab.",
   "lit": [
    {
@@ -685,8 +685,8 @@
    "med": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
   },
-  "befund": "Was kostet es, wenn Schiffe eine Route nicht mehr sicher befahren können? Timothy Besley, Thiemo Fetzer und Hannes Mueller haben die Piraterie vor Somalia untersucht. Der Anstieg der Überfälle im Jahr 2008 verteuerte den Transport von Schüttgut auf den betroffenen Routen um rund 8 bis 12 Prozent. Rund 120 Millionen Dollar Beute standen Wohlfahrtsverluste von mehr als 630 Millionen gegenüber. James Feyrer nutzt die Schließung des Suezkanals von 1967 bis 1975 als natürliches Experiment: Längere Seewege ließen den Handel schrumpfen, und mit ihm sanken die Einkommen. Der Effekt der Entfernung war allerdings nur etwa halb so groß wie in üblichen Schätzungen.",
-  "wissen": "Unsichere oder gesperrte Routen kosten weit mehr, als die Angreifer gewinnen: Sie verteuern Fracht, bremsen den Handel und drücken Einkommen. Iran muss die Meerenge von Hormus deshalb nicht lückenlos sperren. Schon das Risiko einzelner Treffer verteuert die Fahrt für alle.",
+  "befund": "Was kostet es, wenn Schiffe eine Route nicht mehr sicher befahren können? Timothy Besley, Thiemo Fetzer und Hannes Mueller haben die Piraterie vor Somalia untersucht. Der Anstieg der Überfälle im Jahr 2008 verteuerte den Transport von Schüttgut auf den betroffenen Routen um rund 8 bis 12 Prozent. Rund 120 Millionen Dollar Beute standen Wohlfahrtsverluste von mehr als 630 Millionen gegenüber. James Feyrer nutzt die Schließung des Suezkanals von 1967 bis 1975 als natürliches Experiment: Längere Seewege ließen den Handel schrumpfen, und mit ihm sanken die Einkommen. Der Effekt der Entfernung war allerdings nur etwa halb so groß wie in üblichen Schätzungen. Iran muss die Meerenge von Hormus deshalb nicht lückenlos sperren, um den Handel zu treffen.",
+  "wissen": "Unsichere oder gesperrte Routen kosten weit mehr, als die Angreifer gewinnen: Sie verteuern Fracht, bremsen den Handel und drücken Einkommen. Schon das Risiko einzelner Überfälle verteuert die Fahrt für alle.",
   "grenzen": "Beide Fälle sind kleiner als Hormus, denn für das Öl vom Golf gibt es kaum einen Umweg auf See. Wie groß der Schaden dort wäre, lässt sich daraus nicht ableiten.",
   "lit": [
    {
@@ -756,8 +756,8 @@
    "med": "ORF",
    "u": "https://orf.at/stories/3451392/"
   },
-  "befund": "Ändern Menschen ihr Verhalten, wenn sie sich beobachtet glauben? Jonathon Penney hat die Aufrufe von Wikipedia-Artikeln zu Terrorismus vor und nach den Snowden-Enthüllungen vom Juni 2013 verglichen. Sie gingen sofort deutlich zurück, und auch der langfristige Trend änderte sich, obwohl das Lesen legal ist. Amy Stevens und ihr Team führten 44 Interviews in Uganda und Simbabwe und fanden ähnliche Muster: Befragte zensierten sich selbst, mieden Kontakte und vertrauten anderen weniger.",
-  "wissen": "Vieles spricht dafür, dass Überwachung auch Unbescholtene trifft: Wer sich beobachtet glaubt, meidet heikle Themen, auch ohne etwas verbrochen zu haben. Für Österreich zählt deshalb, ob die Kontrolle der Software glaubwürdig ist, und genau daran scheiterte das Gesetz.",
+  "befund": "Ändern Menschen ihr Verhalten, wenn sie sich beobachtet glauben? Jonathon Penney hat die Aufrufe von Wikipedia-Artikeln zu Terrorismus vor und nach den Snowden-Enthüllungen vom Juni 2013 verglichen. Sie gingen sofort deutlich zurück, und auch der langfristige Trend änderte sich, obwohl das Lesen legal ist. Amy Stevens und ihr Team führten 44 Interviews in Uganda und Simbabwe und fanden ähnliche Muster: Befragte zensierten sich selbst, mieden Kontakte und vertrauten anderen weniger. Für Österreich zählt deshalb, ob die Kontrolle der Software glaubwürdig ist, und genau daran scheiterte das Gesetz.",
+  "wissen": "Vieles spricht dafür, dass Überwachung auch Unbescholtene trifft: Wer sich beobachtet glaubt, meidet heikle Themen, auch ohne etwas verbrochen zu haben.",
   "grenzen": "Penney misst nur eine Plattform, und die Interviews sind nicht repräsentativ. Beide Arbeiten betreffen breite Überwachung, nicht richterlich genehmigte Einzelfälle. Ob sich die Befunde aus Uganda und Simbabwe auf Demokratien übertragen lassen, ist offen.",
   "lit": [
    {
@@ -790,8 +790,8 @@
    "med": "Der Standard",
    "u": "https://www.derstandard.at/story/3000000355170/ardo-aus-sozialplan-soll-am-montag-praesentiert-werden"
   },
-  "befund": "Wie lange spürt man den Verlust einer Stelle? Louis Jacobson, Robert LaLonde und Daniel Sullivan verfolgten in Pennsylvania langjährige Beschäftigte, die durch einen Stellenabbau ihre Arbeit verloren. Ihre Löhne sanken schon vor der Kündigung, und noch Jahre später verdienten sie rund ein Viertel weniger. Martin Halla, Julia Schmieder und Andrea Weber haben mit österreichischen Verwaltungsdaten Ehepaare untersucht, bei denen der Mann durch Schließung oder Massenentlassung die Stelle verlor. Auch hier blieben Beschäftigung und Einkommen der Männer anhaltend niedriger. Die Partnerinnen arbeiteten danach etwas mehr, glichen aber nur einen winzigen Teil des Verlusts aus. Kurzfristig halfen Sozialleistungen und niedrigere Steuern mehr.",
-  "wissen": "Nach einer Werksschließung erholen sich die Löhne langjähriger Beschäftigter oft über viele Jahre nur teilweise. Für die 190 Beschäftigten in Groß-Enzersdorf entscheidet deshalb weniger die Abfindung als die Qualität der nächsten Stelle.",
+  "befund": "Wie lange spürt man den Verlust einer Stelle? Louis Jacobson, Robert LaLonde und Daniel Sullivan verfolgten in Pennsylvania langjährige Beschäftigte, die durch einen Stellenabbau ihre Arbeit verloren. Ihre Löhne sanken schon vor der Kündigung, und noch Jahre später verdienten sie rund ein Viertel weniger. Martin Halla, Julia Schmieder und Andrea Weber haben mit österreichischen Verwaltungsdaten Ehepaare untersucht, bei denen der Mann durch Schließung oder Massenentlassung die Stelle verlor. Auch hier blieben Beschäftigung und Einkommen der Männer anhaltend niedriger. Die Partnerinnen arbeiteten danach etwas mehr, glichen aber nur einen winzigen Teil des Verlusts aus. Kurzfristig halfen Sozialleistungen und niedrigere Steuern mehr. Für die 190 Beschäftigten in Groß-Enzersdorf zählt deshalb nicht nur die Abfindung, sondern auch die Qualität der nächsten Stelle.",
+  "wissen": "Nach einer Werksschließung erholen sich die Löhne langjähriger Beschäftigter oft über viele Jahre nur teilweise.",
   "grenzen": "Beide Studien messen Durchschnitte. Wie es Einzelnen ergeht und ob ein Sozialplan die Verluste mildert, zeigen sie nicht.",
   "lit": [
    {
@@ -819,8 +819,8 @@
   "thema": "Krieg & Waffenruhe",
   "frage": "Wann hält eine Waffenruhe?",
   "kat": "politik",
-  "befund": "Sind Friedensabkommen mehr als ein Stück Papier? Die Politologin Virginia Page Fortna hat statistisch untersucht, wie lange der Frieden nach Kriegen hält und was in den Abkommen steht. Dabei berücksichtigt sie, wie klar der Sieg war, wie viel der Krieg kostete und wie die Kräfte verteilt waren. Stärkere Abkommen verlängern den Frieden auch dann. Dazu gehören entmilitarisierte Zonen, ausdrückliche Garantien Dritter, Friedenstruppen und gemeinsame Kommissionen für Streitfälle.",
-  "wissen": "Waffenruhen halten länger, wenn sie mehr sind als eine Absichtserklärung: Überwachung, Pufferzonen und Garantien Dritter machen den Unterschied. Die angebotenen Feiertags-Waffenruhen enthalten nichts davon. Nach Fortnas Befund sind sie eher eine Geste als der Beginn eines Friedens.",
+  "befund": "Sind Friedensabkommen mehr als ein Stück Papier? Die Politologin Virginia Page Fortna hat statistisch untersucht, wie lange der Frieden nach Kriegen hält und was in den Abkommen steht. Dabei berücksichtigt sie, wie klar der Sieg war, wie viel der Krieg kostete und wie die Kräfte verteilt waren. Stärkere Abkommen verlängern den Frieden auch dann. Dazu gehören entmilitarisierte Zonen, ausdrückliche Garantien Dritter, Friedenstruppen und gemeinsame Kommissionen für Streitfälle. Die angebotenen Feiertags-Waffenruhen enthalten nichts davon. Nach Fortnas Befund sind sie eher eine Geste als der Beginn eines Friedens.",
+  "wissen": "Waffenruhen halten länger, wenn sie mehr sind als eine Absichtserklärung: Überwachung, Pufferzonen und Garantien Dritter machen den Unterschied.",
   "grenzen": "Die Studie zeigt, was die Aussichten im Durchschnitt verbessert. Ob eine bestimmte Waffenruhe hält, kann sie nicht vorhersagen.",
   "lit": [
    {
@@ -840,8 +840,8 @@
   "thema": "Parteien & Demokratie",
   "frage": "Was geschieht, wenn ein Staat eine Partei verbietet?",
   "kat": "politik",
-  "befund": "Was passiert mit dem Parteiensystem, wenn der Staat eine Partei verbietet? Fernando Casal Bértoa und Angela Bourne haben Parteiverbote in Europa von 1945 bis 2015 erfasst und Deutschland, Spanien und die Türkei genauer verglichen. Das Verbot einer bedeutenden Partei lässt die Wählerschaft stärker wandern und verringert die Zersplitterung. Auch die Bildung von Regierungen folgt danach anderen Mustern.",
-  "wissen": "Ein Verbot verändert das Parteiensystem spürbar. Für Deutschland hieße das: Die Stimmen der AfD verschwinden nicht, sondern suchen sich neue Adressen. Die entscheidende Frage ist, welche.",
+  "befund": "Was passiert mit dem Parteiensystem, wenn der Staat eine Partei verbietet? Fernando Casal Bértoa und Angela Bourne haben Parteiverbote in Europa von 1945 bis 2015 erfasst und Deutschland, Spanien und die Türkei genauer verglichen. Das Verbot einer bedeutenden Partei lässt die Wählerschaft stärker wandern und verringert die Zersplitterung. Auch die Bildung von Regierungen folgt danach anderen Mustern. Für Deutschland hieße das: Die Stimmen der AfD verschwinden nicht, sondern suchen sich neue Adressen. Die entscheidende Frage ist, welche.",
+  "wissen": "Ein Verbot verändert das Parteiensystem spürbar: Die Wähler verschwinden nicht, sie wandern zu anderen Parteien.",
   "grenzen": "Einzelne Fälle weichen vom Muster ab, etwa wenn eine Nachfolgepartei entsteht oder das Wahlrecht anders wirkt. Ob Verbote eine Demokratie schützen oder ihr schaden, bleibt umstritten.",
   "lit": [
    {
@@ -861,8 +861,8 @@
   "thema": "Konsum & Preise",
   "frage": "Vernichten Weihnachtsgeschenke Geld?",
   "kat": "oekonomie",
-  "befund": "Sind Geschenke ihr Geld wert? Joel Waldfogel fragte 1993 Studierende der Universität Yale, wie viel sie selbst für ihre Weihnachtsgeschenke bezahlt hätten. Im Schnitt waren es knapp 84 Prozent des Kaufpreises, bei Geschenken von Freunden und Partnern mehr als bei jenen von Tanten und Großeltern. Sara Solnick und David Hemenway hielten Yale-Studierende für nicht repräsentativ und befragten eine größere Gruppe. Mehr als die Hälfte schätzte ihre Geschenke höher ein als den Ladenpreis.",
-  "wissen": "Nach Waldfogels berühmter Rechnung geht rund ein Sechstel des Werts verloren, spätere Befragungen widersprechen. Von den 392 Euro, die Österreichs Haushalte heuer planen, wären das rund 60 Euro, bei Geschenken unter engen Vertrauten deutlich weniger.",
+  "befund": "Sind Geschenke ihr Geld wert? Joel Waldfogel fragte 1993 Studierende der Universität Yale, wie viel sie selbst für ihre Weihnachtsgeschenke bezahlt hätten. Im Schnitt waren es knapp 84 Prozent des Kaufpreises, bei Geschenken von Freunden und Partnern mehr als bei jenen von Tanten und Großeltern. Sara Solnick und David Hemenway hielten Yale-Studierende für nicht repräsentativ und befragten eine größere Gruppe. Mehr als die Hälfte schätzte ihre Geschenke höher ein als den Ladenpreis. Nach Waldfogels Rechnung gingen von den 392 Euro, die Österreichs Haushalte heuer planen, rund 60 Euro verloren, bei Geschenken unter engen Vertrauten deutlich weniger.",
+  "wissen": "Nach Waldfogels berühmter Rechnung geht rund ein Sechstel des Werts verloren, spätere Befragungen widersprechen.",
   "grenzen": "Die Frage bleibt umstritten, denn das Ergebnis hängt davon ab, wen man fragt und wie. Die Freude am Schenken selbst erfassen die Studien nicht.",
   "lit": [
    {
@@ -1058,8 +1058,8 @@
   "thema": "Handel & Zölle",
   "frage": "Wer zahlt die Zölle in einem Handelskrieg zwischen den USA und China?",
   "kat": "oekonomie",
-  "befund": "Wer zahlt, wenn ein Land Zölle erhebt? Pablo Fajgelbaum und drei Koautoren haben die US-Zölle von 2018 und die Vergeltung der Handelspartner untersucht. Ein- und Ausfuhren brachen ein, und die Importpreise in den USA stiegen fast vollständig um den Zoll. Die Käufer importierter Waren verloren rund 51 Milliarden Dollar. Rechnet man Zolleinnahmen und Gewinne heimischer Hersteller dagegen, blieb ein Verlust von 7,2 Milliarden. Die Vergeltungszölle trafen vor allem die Landwirtschaft und Arbeiter in republikanisch geprägten Bezirken.",
-  "wissen": "Die Last der Zölle lag bei amerikanischen Käufern und Firmen. Ein Waffenstillstand im Handelskrieg entlastet damit zuerst die eigenen Konsumenten und Farmer.",
+  "befund": "Wer zahlt, wenn ein Land Zölle erhebt? Pablo Fajgelbaum und drei Koautoren haben die US-Zölle von 2018 und die Vergeltung der Handelspartner untersucht. Ein- und Ausfuhren brachen ein, und die Importpreise in den USA stiegen fast vollständig um den Zoll. Die Käufer importierter Waren verloren rund 51 Milliarden Dollar. Rechnet man Zolleinnahmen und Gewinne heimischer Hersteller dagegen, blieb ein Verlust von 7,2 Milliarden. Die Vergeltungszölle trafen vor allem die Landwirtschaft und Arbeiter in republikanisch geprägten Bezirken. Ein Waffenstillstand im Handelskrieg entlastet damit zuerst die eigenen Konsumenten und Farmer.",
+  "wissen": "Die Last der Zölle lag bei amerikanischen Käufern und Firmen.",
   "grenzen": "Die Studie misst nur die kurzfristigen Folgen. Ob ausländische Lieferanten ihre Preise auf längere Sicht senken, bleibt offen.",
   "lit": [
    {
@@ -1079,8 +1079,8 @@
   "thema": "Familienpolitik",
   "frage": "Was bewirken Geldleistungen für Familien bei Kindern?",
   "kat": "gesellschaft",
-  "befund": "Hilft Geld für Familien auch den Kindern? Kevin Milligan und Mark Stabile nutzen, dass Kanadas Kindergeld je nach Provinz, Jahr und Familientyp unterschiedlich stark stieg. Mehr Geld verbesserte Testergebnisse und die psychische Gesundheit von Müttern und Kindern. Buben profitierten stärker bei Bildung und körperlicher Gesundheit, Mädchen bei der psychischen Gesundheit.",
-  "wissen": "Höhere Familienleistungen verbessern Gesundheit und Bildung messbar. Wird eine Leistung nicht an die Teuerung angepasst, verliert sie real an Wert, und damit dürfte auch diese Wirkung schrumpfen.",
+  "befund": "Hilft Geld für Familien auch den Kindern? Kevin Milligan und Mark Stabile nutzen, dass Kanadas Kindergeld je nach Provinz, Jahr und Familientyp unterschiedlich stark stieg. Mehr Geld verbesserte Testergebnisse und die psychische Gesundheit von Müttern und Kindern. Buben profitierten stärker bei Bildung und körperlicher Gesundheit, Mädchen bei der psychischen Gesundheit. Wird eine Leistung nicht an die Teuerung angepasst, verliert sie real an Wert, und damit dürfte auch diese Wirkung schrumpfen.",
+  "wissen": "Höhere Familienleistungen verbessern Gesundheit und Bildung messbar.",
   "grenzen": "Untersucht wurden Erhöhungen in Kanada. Was eine Kürzung bewirkt und wie groß der Effekt in Österreich wäre, zeigt die Studie nicht.",
   "lit": [
    {
@@ -1121,8 +1121,8 @@
   "thema": "Kriegsbefugnisse",
   "frage": "Kann der Kongress einen Präsidenten wirklich von einem Krieg abhalten?",
   "kat": "politik",
-  "befund": "Bremst der Kongress einen Präsidenten, der Krieg führen will? William Howell und Jon Pevehouse werten ein halbes Jahrhundert US-Militärpolitik aus, mit besonderem Blick auf die Invasion im Irak 2003. Präsidenten setzen seltener Truppen ein, wenn die Gegenpartei den Kongress beherrscht. Am stärksten zeigt sich das bei großen Einsätzen in strategisch weniger wichtigen Ländern. Der Einfluss wirkt oft weniger über bindende Gesetze als über öffentlichen Druck und Zweifel an der Entschlossenheit der USA.",
-  "wissen": "Der Kongress kann einen Präsidenten bremsen, auch ohne ihm den Krieg zu verbieten. Mit der demokratischen Mehrheit ab Jänner wächst dieser Hebel.",
+  "befund": "Bremst der Kongress einen Präsidenten, der Krieg führen will? William Howell und Jon Pevehouse werten ein halbes Jahrhundert US-Militärpolitik aus, mit besonderem Blick auf die Invasion im Irak 2003. Präsidenten setzen seltener Truppen ein, wenn die Gegenpartei den Kongress beherrscht. Am stärksten zeigt sich das bei großen Einsätzen in strategisch weniger wichtigen Ländern. Der Einfluss wirkt oft weniger über bindende Gesetze als über öffentlichen Druck und Zweifel an der Entschlossenheit der USA. Mit der demokratischen Mehrheit ab Jänner wächst dieser Hebel.",
+  "wissen": "Der Kongress kann einen Präsidenten bremsen, auch ohne ihm den Krieg zu verbieten.",
   "grenzen": "Der Befund beschreibt eine Tendenz über viele Einsätze. Ob der Kongress einen bestimmten Krieg verhindert, lässt sich daraus nicht vorhersagen, bei strategisch wichtigen Zielen ist sein Einfluss kleiner.",
   "lit": [
    {
@@ -1163,8 +1163,8 @@
   "thema": "Handel & Zölle",
   "frage": "Wer zahlt im Handelsstreit zwischen den USA und China die Zölle?",
   "kat": "oekonomie",
-  "befund": "Wer trägt die Last der US-Zölle? Mary Amiti, Stephen Redding und David Weinstein verfolgten 2018, wie sich die Preise der betroffenen Importwaren entwickelten. Die Zölle schlugen nahezu vollständig auf die Preise in den USA durch. Zugleich verschoben sich Lieferketten, und die Auswahl an importierten Waren schrumpfte. Ende 2018 kostete das die USA rund 1,4 Milliarden Dollar Realeinkommen pro Monat. In den Ländern, die mit eigenen Zöllen antworteten, zeigten sich ähnliche Muster.",
-  "wissen": "Die Last trugen vor allem amerikanische Importeure und Verbraucher, nicht die chinesischen Exporteure. Ein verlängerter Handelsfrieden schont daher auch die eigene Wirtschaft.",
+  "befund": "Wer trägt die Last der US-Zölle? Mary Amiti, Stephen Redding und David Weinstein verfolgten 2018, wie sich die Preise der betroffenen Importwaren entwickelten. Die Zölle schlugen nahezu vollständig auf die Preise in den USA durch. Zugleich verschoben sich Lieferketten, und die Auswahl an importierten Waren schrumpfte. Ende 2018 kostete das die USA rund 1,4 Milliarden Dollar Realeinkommen pro Monat. In den Ländern, die mit eigenen Zöllen antworteten, zeigten sich ähnliche Muster. Ein verlängerter Handelsfrieden schont daher auch die eigene Wirtschaft.",
+  "wissen": "Die Last trugen vor allem amerikanische Importeure und Verbraucher, nicht die chinesischen Exporteure.",
   "grenzen": "Die Studie betrachtet nur das erste Jahr der Zölle. Ob sich die Last später stärker auf die Exporteure verschiebt, zeigt sie nicht.",
   "lit": [
    {
@@ -1184,8 +1184,8 @@
   "thema": "Energie & Kernkraft",
   "frage": "Werden Atomkraftwerke billiger, wenn man viele baut?",
   "kat": "natur",
-  "befund": "Wird Atomstrom billiger, je mehr Kraftwerke ein Land baut? Arnulf Grubler hat die Kosten des französischen Ausbauprogramms rekonstruiert, das als eines der erfolgreichsten der Welt gilt. Die Bedingungen waren günstig: zentrale Entscheidungen, standardisierte Serien und stabile Vorschriften. Trotzdem stiegen die Baukosten je Kilowatt mit der Zeit deutlich, statt zu fallen. Grubler nennt das negatives Lernen. Die Betriebskosten blieben dagegen ungefähr gleich.",
-  "wissen": "Viele gleiche Reaktoren zu bauen macht sie nicht zwangsläufig billiger. Die neue französische EPR2-Serie soll genau diesen Effekt umkehren.",
+  "befund": "Wird Atomstrom billiger, je mehr Kraftwerke ein Land baut? Arnulf Grubler hat die Kosten des französischen Ausbauprogramms rekonstruiert, das als eines der erfolgreichsten der Welt gilt. Die Bedingungen waren günstig: zentrale Entscheidungen, standardisierte Serien und stabile Vorschriften. Trotzdem stiegen die Baukosten je Kilowatt mit der Zeit deutlich, statt zu fallen. Grubler nennt das negatives Lernen. Die Betriebskosten blieben dagegen ungefähr gleich. Die neue französische EPR2-Serie soll den Kostenanstieg umkehren.",
+  "wissen": "Viele gleiche Reaktoren zu bauen macht sie nicht zwangsläufig billiger.",
   "grenzen": "Warum die Kosten stiegen, ist nicht restlos geklärt, als ein Grund gilt die wachsende Komplexität der Anlagen. Ob die neue Serie es besser macht, muss sich erst zeigen.",
   "lit": [
    {
@@ -1205,8 +1205,8 @@
   "thema": "Minderheitsregierungen",
   "frage": "Sind Minderheitsregierungen zwangsläufig schwach und kurzlebig?",
   "kat": "politik",
-  "befund": "Sind Minderheitsregierungen schwache Ausnahmen? Kaare Strøm hat mehr als 350 Regierungen der Nachkriegszeit in parlamentarischen Demokratien ausgewertet und Italien und Norwegen genauer untersucht. Minderheitsregierungen sind demnach häufig und schneiden oft ebenso gut ab wie Mehrheitskoalitionen oder besser. Sie entstehen vor allem dort, wo Parteien auch ohne Regierungsamt Gesetze beeinflussen können und wo knappe Wahlen bevorstehen.",
-  "wissen": "Minderheitsregierungen sind nicht zwangsläufig schwach. Parteien außerhalb der Regierung bestimmen über einzelne Sachfragen mit, ohne Verantwortung für das Ganze zu übernehmen. Anfällig dürften solche Regierungen werden, wenn die tolerierenden Parteien selbst unter Druck geraten.",
+  "befund": "Sind Minderheitsregierungen schwache Ausnahmen? Kaare Strøm hat mehr als 350 Regierungen der Nachkriegszeit in parlamentarischen Demokratien ausgewertet und Italien und Norwegen genauer untersucht. Minderheitsregierungen sind demnach häufig und schneiden oft ebenso gut ab wie Mehrheitskoalitionen oder besser. Sie entstehen vor allem dort, wo Parteien auch ohne Regierungsamt Gesetze beeinflussen können und wo knappe Wahlen bevorstehen. Anfällig dürften solche Regierungen werden, wenn die tolerierenden Parteien selbst unter Druck geraten.",
+  "wissen": "Minderheitsregierungen sind nicht zwangsläufig schwach. Parteien außerhalb der Regierung bestimmen über einzelne Sachfragen mit, ohne Verantwortung für das Ganze zu übernehmen.",
   "grenzen": "Das Buch ist von 1990. Seither sind viele Parteiensysteme zersplitterter geworden, und ob der Befund dort noch gilt, beantwortet es nicht.",
   "lit": [
    {
@@ -1247,8 +1247,8 @@
   "thema": "Wehrpflicht",
   "frage": "Was kostet eine Wehrpflicht volkswirtschaftlich?",
   "kat": "gesellschaft",
-  "befund": "Wer zahlt für die Wehrpflicht? Panu Poutvaara und Andreas Wagener untersuchen in einem ökonomischen Modell, wie sie auf die Generationen wirkt. Führt ein Staat sie ein, profitieren zunächst die Älteren, während die Jungen und alle späteren Generationen verlieren. Schafft er sie ab, müssten zum Ausgleich allein die Jungen eine eigene Steuer zahlen. Weil das kaum durchsetzbar ist, würden die Älteren verlieren. Das erklärt mit, warum die Wehrpflicht politisch so beliebt ist.",
-  "wissen": "Ökonomisch gleicht die Wehrpflicht einer versteckten Steuer auf junge Männer: Sie wirkt im Budget billig, verursacht aber Kosten durch entgangene Ausbildung und Erwerbsjahre. Für Länder mit hohem Personalbedarf kann sie trotzdem die politisch einfachere Lösung sein.",
+  "befund": "Wer zahlt für die Wehrpflicht? Panu Poutvaara und Andreas Wagener untersuchen in einem ökonomischen Modell, wie sie auf die Generationen wirkt. Führt ein Staat sie ein, profitieren zunächst die Älteren, während die Jungen und alle späteren Generationen verlieren. Schafft er sie ab, müssten zum Ausgleich allein die Jungen eine eigene Steuer zahlen. Weil das kaum durchsetzbar ist, würden die Älteren verlieren. Das erklärt mit, warum die Wehrpflicht politisch so beliebt ist. Für Länder mit hohem Personalbedarf kann sie trotzdem die politisch einfachere Lösung sein.",
+  "wissen": "Ökonomisch gleicht die Wehrpflicht einer versteckten Steuer auf junge Männer: Sie wirkt im Budget billig, verursacht aber Kosten durch entgangene Ausbildung und Erwerbsjahre.",
   "grenzen": "Die Studie ist ein theoretisches Modell und nennt keine Summe für ein bestimmtes Land. Was eine Wehrpflicht für die Sicherheit bringt, bewertet sie nicht.",
   "lit": [
    {

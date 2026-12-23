@@ -68,8 +68,6 @@ nav button[aria-selected=true]{color:var(--cu);font-weight:500}
 #inst p{margin:14px 0 0;color:var(--leise)}
 .toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:14px var(--ui);padding:10px 14px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
-.neu{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cu);vertical-align:middle}
-nav button .neu{position:relative;top:-1px}
 .ptr{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 6px);text-align:center;font:13px var(--ui);color:var(--ink);opacity:0;transform:translateY(-20px);transition:opacity .15s,transform .15s;pointer-events:none;z-index:5}
 .ptr.on{opacity:1;transform:none}
 </style>
@@ -183,6 +181,7 @@ h1,h2,.chk .q,.chk .eb,.graf h4,.graf h3{font-variant-numeric:lining-nums}
 .f input::placeholder{color:var(--leise);opacity:1}
 .f select{flex:0 0 116px;padding-right:18px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 12 8%22%3E%3Cpath fill=%22none%22 stroke=%22%238a1c2c%22 stroke-width=%221.2%22 d=%22M1.5 1.5 6 6.2 10.5 1.5%22/%3E%3C/svg%3E") right center/12px 8px no-repeat}
 .k{display:flex;justify-content:space-between;gap:12px;margin:24px 0 36px}
+@media(max-width:380px){.k{gap:8px}}
 .k b{display:block;font:var(--titel-w) calc(26px*var(--tf))/30px var(--titel)}
 .k .tw,.src .tw{font-size:12.5px;line-height:18px;color:var(--leise)}
 /* Zierschrift überall mit gleich hohen Ziffern. Steht zuletzt, weil „font“ die Einstellung löscht. */
@@ -200,7 +199,7 @@ h1,h2,.lead2,.row b,.k b,.chk .lab,.chk .q{font-variant-numeric:lining-nums}
     <div class="seg"><button id="srcAll" type="button" hidden>Alle Ausgaben zeigen</button></div>
     <div class="f">
       <input id="sq" type="search" placeholder="Suche: Medium, Titel, Meldung" aria-label="Quellen durchsuchen">
-      <select id="styp" aria-label="Quellentyp"><option value="">Alle Typen</option><option>Primär</option><option>Agentur</option><option>Presse</option><option>Sekundär</option></select>
+      <select id="styp" aria-label="Quellentyp"><option value="">Alle Typen</option><option>Primär</option><option>Agentur</option><option>Presse</option><option>Sekundär</option><option>Forschung</option></select>
     </div>
     <div class="k" id="kpi"></div>
     <div id="sources"></div>
@@ -228,9 +227,11 @@ let seen=[];try{seen=JSON.parse(localStorage.getItem('fp-seen')||'[]')}catch(e){
 const markSeen=f=>{if(!seen.includes(f)){seen.push(f);try{localStorage.setItem('fp-seen',JSON.stringify(seen.slice(-200)))}catch(e){}}};
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)};
 
+// „Frühpost“ in der Leiste führt immer zur heutigen Ausgabe. Ist sie schon offen, bleibt die Leseposition.
+const heute=()=>{const n=[...ISS].sort((a,b)=>b.d.localeCompare(a.d))[0];if(n&&($('reader').hidden||!cur||cur.f!==n.f)){keepY=0;open(n)}};
 const show=v=>{for(const b of document.querySelectorAll('nav button')){const on=b.dataset.v===v;b.setAttribute('aria-selected',on);$(b.dataset.v).hidden=!on}
   if(location.hash!=='#'+v.slice(2))history.replaceState(null,'','#'+v.slice(2))};
-document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.v==='v-post')heute();show(b.dataset.v)}));
 
 const open=i=>{cur=i;markSeen(i.f);$('frame').src=i.f+'?'+bust;$('rTitle').textContent=day(i.d)+' · Nr. '+i.nr;$('list').hidden=true;$('reader').hidden=false};
 $('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent='Nr. '+cur.nr+' · '+min+' Min.';
@@ -251,8 +252,7 @@ $('frame').addEventListener('load',()=>{try{const w=$('frame').contentWindow,f=(
 const drawIssues=()=>{kopf();
   const xs=[...ISS].sort((a,b)=>b.d.localeCompare(a.d)||String(b.nr).localeCompare(String(a.nr)));let h='',g0='';
   xs.forEach((i,n)=>{const [y,m]=i.d.split('-');const g=M[+m-1]+' '+y;if(g!==g0){h+='<h2>'+esc(g)+'</h2>';g0=g}
-    const isNew=!seen.includes(i.f);
-    h+='<button class="row" type="button" data-n="'+n+'"><span class="mt"><span>'+esc(day(i.d))+'</span> <span>Nr. '+esc(i.nr)+'</span>'+(isNew?'<span class="neu" aria-label="neu"></span>':'')+'</span><span><b>'+esc(i.t)+'</b><p>'+esc(i.s)+'</p></span></button>'});
+    h+='<button class="row" type="button" data-n="'+n+'"><span class="mt"><span>'+esc(day(i.d))+'</span> <span>Nr. '+esc(i.nr)+'</span></span><span><b>'+esc(i.t)+'</b><p>'+esc(i.s)+'</p></span></button>'});
   $('issues').innerHTML=h||'<p class="tw">Noch keine Ausgabe.</p>';
   $('issues').querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>open(xs[+b.dataset.n])));
   if(xs.length)open(xs[0]);
@@ -267,7 +267,8 @@ const grafik=d=>{
   const hit=(p,inner)=>'<g class="pt" tabindex="0" data-t="'+esc(p.l)+'" data-v="'+esc(mit(p.v))+'">'+inner+'</g>';
   let g='',H;
   if(d.typ==='balken'){
-    const breit=14+7.4*Math.max(...P.map(p=>mit(p.v).length+(p.n?p.n.length+1:0)));
+    // Platz für Wert und Vergleich. Kurze Balken lassen selbst Platz, darum zählt ihr Vergleich weniger (282: schmalstes Handy).
+    const breit=Math.max(...P.map(p=>{const w=14+7.4*(mit(p.v).length+(p.n?p.n.length+1:0));return p.n&&p.v?Math.max(14+7.4*mit(p.v).length,282-(282-w)*max/p.v):w}));
     g='<div class="hb">'+P.map(p=>'<div><span>'+esc(p.l)+'</span><i style="width:calc((100% - '+breit+'px)*'+(p.v/max).toFixed(3)+')"></i><b>'+esc(mit(p.v))+'</b>'+(p.n?'<small>'+esc(p.n)+'</small>':'')+'</div>').join('')+'</div>';
   }else{
     const W=340,top=26,h=120,base=top+h,bw=W/P.length,y=v=>base-v/max*h,x=n=>bw*n+bw/2;H=base+24;
@@ -290,14 +291,16 @@ const NAME='Wissenschaft & Fakten';
 const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesellschaft:'Gesellschaft',natur:'Natur &amp; Technik',kultur:'Kultur'};let katWahl=null;
 const nr=p=>p.nr?' · Nr. '+esc(p.nr):'';
 // Jeder Beitrag: Fachgebiet, „Die Meldung“, Titel und Zusammenfassung, Grafik, „Was wir wissen“, „Was wir nicht wissen“, „Die Studien“.
+// „23-mal“ nie am Bindestrich trennen.
+const satz=v=>esc(v).replace(/\d[\d.,]*-\p{L}+/gu,'<span style="white-space:nowrap">$&</span>');
 const urt=p=>p.urteil?'<b class="urt">'+esc(p.urteil)+'.</b> ':'';
 const card=p=>'<article class="chk k-'+(KAT[p.kat]?p.kat:'')+'"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><h2 class="lab fz '+(KAT[p.kat]?p.kat:'')+'">'+(KAT[p.kat]||esc(NAME))+'</h2>'
   +(p.meldung?'<div class="aus"><h3 class="eb">Die Meldung'+nr(p)+'</h3><p>'+esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+'&nbsp;<i class="pf"></i></a></p></div>':'')
   +(!p.meldung&&p.nr?'<p class="eb nur">Nr. '+esc(p.nr)+'</p>':'')+'<h3 class="q">'+esc(p.behauptung||p.frage||p.thema)+'</h3>'
   +(!p.wissen&&(p.kurz||p.urteil)?'<p>'+urt(p)+esc(p.kurz||'')+'</p>':'')
-  +'<p>'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p>'+esc(p.bezug)+'</p>':'')+grafik(p.daten)
-  +(p.wissen?'<div class="nicht"><b>Was wir wissen</b><p>'+urt(p)+esc(p.wissen)+'</p></div>':'')
-  +(p.grenzen?'<div class="nicht"><b>Was wir nicht wissen</b><p>'+esc(p.grenzen)+'</p></div>':'')
+  +'<p>'+satz(p.befund||p.w||'')+'</p>'+(p.bezug?'<p>'+esc(p.bezug)+'</p>':'')+grafik(p.daten)
+  +(p.wissen?'<div class="nicht"><b>Was wir wissen</b><p>'+urt(p)+satz(p.wissen)+'</p></div>':'')
+  +(p.grenzen?'<div class="nicht"><b>Was wir nicht wissen</b><p>'+satz(p.grenzen)+'</p></div>':'')
   +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u,typ:p.typ}]).map(l=>'<div class="lit"><p><a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a></p><p class="wer">'+(l.typ?esc(l.typ)+' · ':'')+esc(l.j)+' · '+esc(l.a)+' · '+esc(l.z)+'</p></div>').join('')
   +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Teilen</button></p>':'')+'</article>';
 let heftNr=null;
@@ -321,14 +324,20 @@ $('papers').addEventListener('click',async e=>{const b=e.target.closest('button'
 });
 $('fHeute').addEventListener('click',()=>{if(mode==='heute')heftNr=null;mode='heute';drawPapers()});$('fAlle').addEventListener('click',()=>{mode='alle';drawPapers()});
 
+// Quellenseite: zu den Nachrichtenquellen kommen automatisch alle Studien und Datenquellen aus forschung.json.
+const alleQuellen=()=>{const da=new Set(SRC.map(s=>s.nr+' '+s.u)),neu=[];
+  for(const p of PAP){const dazu=(m,med,tit,u)=>{const k=p.nr+' '+u;if(!u||da.has(k))return;da.add(k);neu.push({d:p.d,nr:p.nr,rub:NAME,m,med,tit,u,typ:'Forschung'})};
+    for(const l of p.lit||[])dazu(p.behauptung||p.frage||p.thema,l.a,l.t,l.u);
+    if(p.daten)dazu(p.daten.titel,'Daten',p.daten.quelle,p.daten.u)}
+  return SRC.concat(neu)};
 let srcNr=null;
 const drawSources=(nr)=>{
   if(nr!==undefined)srcNr=nr;
   const k=$('sq').value.trim().toLowerCase(),t=$('styp').value;
-  const xs=SRC.filter(s=>(!srcNr||String(s.nr)===String(srcNr))&&(!t||s.typ===t)&&(!k||(s.m+' '+s.med+' '+s.tit+' '+s.rub).toLowerCase().includes(k))).sort((a,b)=>b.d.localeCompare(a.d));
+  const xs=alleQuellen().filter(s=>(!srcNr||String(s.nr)===String(srcNr))&&(!t||s.typ===t)&&(!k||(s.m+' '+s.med+' '+s.tit+' '+s.rub).toLowerCase().includes(k))).sort((a,b)=>b.d.localeCompare(a.d));
   $('srcAll').hidden=!srcNr;$('srcNr').textContent=srcNr?'Quellen der Ausgabe Nr. '+srcNr:'Jede Quelle jeder Ausgabe';
   const c=x=>xs.filter(s=>s.typ===x).length;
-  $('kpi').innerHTML=[['Quellen',xs.length],['Primär',c('Primär')],['Agentur',c('Agentur')],['Presse',c('Presse')],['Sekundär',c('Sekundär')]].map(([l,v])=>'<div><b>'+v+'</b><span class="tw">'+l+'</span></div>').join('');
+  $('kpi').innerHTML=[['Quellen',xs.length],['Primär',c('Primär')],['Agentur',c('Agentur')],['Presse',c('Presse')],['Sekundär',c('Sekundär')],['Forschung',c('Forschung')]].map(([l,v])=>'<div><b>'+v+'</b><span class="tw">'+l+'</span></div>').join('');
   $('sources').innerHTML=xs.map(s=>'<div class="src"><p class="tw">'+esc(day(s.d))+' · Nr. '+esc(s.nr)+' · '+esc(s.rub)+' · '+esc(s.typ)+'</p><p>'+esc(s.m)+'</p><p>'+esc(s.med)+': <a href="'+esc(s.u)+'" target="_blank" rel="noopener">'+esc(s.tit)+'</a></p></div>').join('')||'<p class="tw">Nichts gefunden.</p>';
 };
 $('sq').addEventListener('input',()=>drawSources());$('styp').addEventListener('input',()=>drawSources());$('srcAll').addEventListener('click',()=>drawSources(null));
