@@ -2,6 +2,52 @@
  {
   "d": "2026-12-22",
   "nr": "13",
+  "id": "13-iran-oel",
+  "rub": "Wissenschaft & Fakten · Geschichte",
+  "thema": "Rohstoffe & Konflikt",
+  "frage": "Als Irans Öl stillstand",
+  "kurz": "1951 verstaatlichte Iran sein Öl. Ein Boykott ließ die Förderung binnen Monaten fast auf null fallen.",
+  "daten": {
+   "typ": "balken",
+   "titel": "Vom Ölriesen zum Stillstand",
+   "unter": "Irans Ölförderung, Fass pro Tag, ungefähre Werte",
+   "einheit": "Fass",
+   "punkte": [
+    {
+     "l": "vor dem Boykott",
+     "v": 600000
+    },
+    {
+     "l": "Juli 1951 bis Juli 1953",
+     "v": 20000
+    }
+   ],
+   "hinweis": "Vor dem Boykott waren es laut Studie mehr als 600.000 Fass.",
+   "quelle": "Clawson und Sassanpour (1987)",
+   "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C"
+  },
+  "befund": "Im März 1951 verstaatlichte das iranische Parlament die britisch kontrollierte Anglo-Iranian Oil Company. London verhängte Sanktionen, und Tanker mieden iranisches Öl. Im August 1953 stürzte ein von den USA und Großbritannien geplanter Putsch Premier Mohammad Mossadegh. Patrick Clawson und Cyrus Sassanpour untersuchen, wie die Wirtschaft den Verlust fast aller Deviseneinnahmen verkraftete. Für sie ist Iran ein extremer Fall, an dem sich zeigen lässt, wie sich Volkswirtschaften an Schocks anpassen.",
+  "bezug": "Auch heute geht es darum, wer iranisches Öl auf den Weltmarkt lässt. Die USA blockieren seit Juli erneut die iranischen Häfen.",
+  "lit": [
+   {
+    "a": "Patrick Clawson, Cyrus Sassanpour",
+    "j": 1987,
+    "t": "Adjustment to a Foreign Exchange Shock: Iran, 1951–1953",
+    "z": "International Journal of Middle East Studies",
+    "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C",
+    "kern": "Wie Irans Wirtschaft zwei Jahre fast ohne Öleinnahmen auskam."
+   }
+  ],
+  "kat": "geschichte",
+  "meldung": {
+   "t": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump, Thema ist der Krieg mit Iran.",
+   "med": "Boston Globe",
+   "u": "https://www.bostonglobe.com/2026/12/22/nation/trump-eisenkot-meeting/"
+  }
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
   "id": "13-check",
   "rub": "Wissenschaft & Fakten · Politik",
   "thema": "Parteien & Demokratie",
@@ -58,52 +104,6 @@
    "t": "Kanzler Merz lehnt die Arbeitsgruppe zum AfD-Verbot ab und bezweifelt, dass die Debatte Wähler zurückholt.",
    "med": "ZDFheute",
    "u": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
-  }
- },
- {
-  "d": "2026-12-22",
-  "nr": "13",
-  "id": "13-iran-oel",
-  "rub": "Wissenschaft & Fakten · Geschichte",
-  "thema": "Rohstoffe & Konflikt",
-  "frage": "Als Irans Öl stillstand",
-  "kurz": "1951 verstaatlichte Iran sein Öl. Ein Boykott ließ die Förderung binnen Monaten fast auf null fallen.",
-  "daten": {
-   "typ": "balken",
-   "titel": "Vom Ölriesen zum Stillstand",
-   "unter": "Irans Ölförderung, Fass pro Tag, ungefähre Werte",
-   "einheit": "Fass",
-   "punkte": [
-    {
-     "l": "vor dem Boykott",
-     "v": 600000
-    },
-    {
-     "l": "Juli 1951 bis Juli 1953",
-     "v": 20000
-    }
-   ],
-   "hinweis": "Vor dem Boykott waren es laut Studie mehr als 600.000 Fass.",
-   "quelle": "Clawson und Sassanpour (1987)",
-   "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C"
-  },
-  "befund": "Im März 1951 verstaatlichte das iranische Parlament die britisch kontrollierte Anglo-Iranian Oil Company. London verhängte Sanktionen, und Tanker mieden iranisches Öl. Im August 1953 stürzte ein von den USA und Großbritannien geplanter Putsch Premier Mohammad Mossadegh. Patrick Clawson und Cyrus Sassanpour untersuchen, wie die Wirtschaft den Verlust fast aller Deviseneinnahmen verkraftete. Für sie ist Iran ein extremer Fall, an dem sich zeigen lässt, wie sich Volkswirtschaften an Schocks anpassen.",
-  "bezug": "Auch heute geht es darum, wer iranisches Öl auf den Weltmarkt lässt. Die USA blockieren seit Juli erneut die iranischen Häfen.",
-  "lit": [
-   {
-    "a": "Patrick Clawson, Cyrus Sassanpour",
-    "j": 1987,
-    "t": "Adjustment to a Foreign Exchange Shock: Iran, 1951–1953",
-    "z": "International Journal of Middle East Studies",
-    "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C",
-    "kern": "Wie Irans Wirtschaft zwei Jahre fast ohne Öleinnahmen auskam."
-   }
-  ],
-  "kat": "geschichte",
-  "meldung": {
-   "t": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump, Thema ist der Krieg mit Iran.",
-   "med": "Boston Globe",
-   "u": "https://www.bostonglobe.com/2026/12/22/nation/trump-eisenkot-meeting/"
   }
  },
  {
@@ -259,6 +259,39 @@
  {
   "d": "2026-12-22",
   "nr": "13",
+  "rub": "Wissenschaft & Fakten · Ökonomie",
+  "thema": "Cyberangriffe & Banken",
+  "frage": "Wenn eine Großbank gehackt wird",
+  "kurz": "Fällt eine große Bank aus, kann ein erheblicher Teil des Zahlungsverkehrs stocken.",
+  "befund": "Thomas Eisenbach, Anna Kovner und Michael Junho Lee simulieren für die USA den Ausfall einer der fünf aktivsten Banken: Im Schnitt wären rund 31 Prozent des Großbetragszahlungsverkehrs beeinträchtigt. Horten andere Banken daraufhin Liquidität, könnte der Ausfall das 2,5-Fache des täglichen BIP übersteigen. Der IWF stellt fest, dass sich die extremen Verluste aus Cybervorfällen seit 2017 auf 2,5 Milliarden Dollar mehr als vervierfacht haben. Echte Bankenstürme nach Cyberangriffen hat es bisher aber nicht gegeben; die Abflüsse blieben gering.",
+  "bezug": "Bargeld für den Notfall ist eine Absicherung gegen Ausfälle des Zahlungsverkehrs, nicht gegen den Verlust von Ersparnissen.",
+  "lit": [
+   {
+    "a": "Thomas Eisenbach, Anna Kovner, Michael Junho Lee",
+    "j": 2022,
+    "t": "Cyber risk and the U.S. financial system: A pre-mortem analysis",
+    "z": "Journal of Financial Economics",
+    "u": "https://doi.org/10.1016/j.jfineco.2021.10.007"
+   },
+   {
+    "a": "Internationaler Währungsfonds",
+    "j": 2024,
+    "t": "Cyber Risk: A Growing Concern for Macrofinancial Stability (Global Financial Stability Report, Kapitel 3)",
+    "z": "IWF",
+    "u": "https://www.imf.org/en/publications/gfsr/issues/2024/04/16/global-financial-stability-report-april-2024"
+   }
+  ],
+  "kat": "oekonomie",
+  "meldung": {
+   "t": "EZB-Aufseherin Tuominen rät zu Bargeld für den Notfall, weil Cyberangriffe zunehmen.",
+   "med": "Tagesspiegel",
+   "u": "https://www.tagesspiegel.de/wirtschaft/dpa-immer-mehr-und-ausgefeiltere-cyberangriffe-ezb-bankenaufseherin-rat-zu-bargeld-fur-notfalle-16439044.html"
+  },
+  "id": "13-cyber"
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
   "id": "13-danzer",
   "rub": "Wissenschaft & Fakten · Kultur",
   "thema": "Sprache & Musik",
@@ -313,39 +346,8 @@
    "t": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump, Thema ist der Krieg mit Iran.",
    "med": "Boston Globe",
    "u": "https://www.bostonglobe.com/2026/12/22/nation/trump-eisenkot-meeting/"
-  }
- },
- {
-  "d": "2026-12-22",
-  "nr": "13",
-  "rub": "Für den Kaffeehaustisch",
-  "thema": "Cyberangriffe & Banken",
-  "frage": "Wie gefährlich ist ein Cyberangriff auf eine Bank für das ganze Finanzsystem?",
-  "kurz": "Fällt eine große Bank aus, kann ein erheblicher Teil des Zahlungsverkehrs stocken.",
-  "befund": "Thomas Eisenbach, Anna Kovner und Michael Junho Lee simulieren für die USA den Ausfall einer der fünf aktivsten Banken: Im Schnitt wären rund 31 Prozent des Großbetragszahlungsverkehrs beeinträchtigt. Horten andere Banken daraufhin Liquidität, könnte der Ausfall das 2,5-Fache des täglichen BIP übersteigen. Der IWF stellt fest, dass sich die extremen Verluste aus Cybervorfällen seit 2017 auf 2,5 Milliarden Dollar mehr als vervierfacht haben. Echte Bankenstürme nach Cyberangriffen hat es bisher aber nicht gegeben; die Abflüsse blieben gering.",
-  "bezug": "Bargeld für den Notfall ist eine Absicherung gegen Ausfälle des Zahlungsverkehrs, nicht gegen den Verlust von Ersparnissen.",
-  "lit": [
-   {
-    "a": "Thomas Eisenbach, Anna Kovner, Michael Junho Lee",
-    "j": 2022,
-    "t": "Cyber risk and the U.S. financial system: A pre-mortem analysis",
-    "z": "Journal of Financial Economics",
-    "u": "https://doi.org/10.1016/j.jfineco.2021.10.007"
-   },
-   {
-    "a": "Internationaler Währungsfonds",
-    "j": 2024,
-    "t": "Cyber Risk: A Growing Concern for Macrofinancial Stability (Global Financial Stability Report, Kapitel 3)",
-    "z": "IWF",
-    "u": "https://www.imf.org/en/publications/gfsr/issues/2024/04/16/global-financial-stability-report-april-2024"
-   }
-  ],
-  "kat": "oekonomie",
-  "meldung": {
-   "t": "EZB-Aufseherin Tuominen rät zu Bargeld für den Notfall, weil Cyberangriffe zunehmen.",
-   "med": "Tagesspiegel",
-   "u": "https://www.tagesspiegel.de/wirtschaft/dpa-immer-mehr-und-ausgefeiltere-cyberangriffe-ezb-bankenaufseherin-rat-zu-bargeld-fur-notfalle-16439044.html"
-  }
+  },
+  "archiv": true
  },
  {
   "d": "2026-12-22",
@@ -377,7 +379,8 @@
    "t": "Die EU und Großbritannien lockern den Ursprungsnachweis für E-Autos.",
    "med": "GoingElectric",
    "u": "https://www.goingelectric.de/2026/12/21/news/eu-und-grossbritannien-lockern-zollnachweis-fuer-e-autos/"
-  }
+  },
+  "archiv": true
  },
  {
   "d": "2026-12-21",

@@ -101,6 +101,8 @@ nav button .neu{position:relative;top:-1px}
 .chk .lab span{order:2}
 .chk .lab i:last-child{order:3;margin:0 0 0 6px;transform:scaleX(-1)}
 .chk .q{font:600 27px/1.2 "Cormorant Garamond",serif;margin:0 0 6px;text-wrap:balance}
+.chk .q{display:flex;gap:9px}
+.chk .q::before{width:26px;height:26px;margin-top:3px;color:var(--cu)}
 .chk .eb{margin:0 0 4px;font:600 16px/1.5 "Source Serif 4",Georgia,serif;color:var(--cu)}
 .chk .ml{margin:0 0 20px;font-size:15px;line-height:1.5;color:var(--leise)}
 .chk .ml a{white-space:nowrap;text-decoration:none}
@@ -251,7 +253,7 @@ const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesel
 const nr=p=>p.nr?' · Nr. '+esc(p.nr):'';
 const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><span class="lab fz '+(KAT[p.kat]?p.kat:'')+'"><i></i><span>'+(KAT[p.kat]||esc(NAME))+'</span><i></i></span>'
   +(p.meldung?'<p class="eb">Die Meldung'+nr(p)+'</p><p class="ml">'+esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+' ↗</a></p>':'')
-  +'<p class="eb">Was die Forschung sagt'+(p.meldung?'':nr(p))+'</p><p class="q">'+esc(p.behauptung||p.frage||p.thema)+'</p>'+(p.urteil?'<p class="urt">'+esc(p.urteil)+'</p>':'')
+  +'<p class="eb">Was die Forschung sagt'+(p.meldung?'':nr(p))+'</p><p class="q fz '+(KAT[p.kat]?p.kat:'')+'"><span>'+esc(p.behauptung||p.frage||p.thema)+'</span></p>'+(p.urteil?'<p class="urt">'+esc(p.urteil)+'</p>':'')
   +(p.kurz?'<p class="kz">'+esc(p.kurz)+'</p>':'')+grafik(p.daten)
   +(p.grenzen?'<p class="b"><b>Was wir nicht wissen:</b> '+esc(p.grenzen)+'</p>':'')
   +(p.urteil?'<details class="mehr"><summary>Forschungsstand im Detail</summary>':'')+'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="b">'+esc(p.bezug)+'</p>':'')+(p.urteil?'</details>':'')
@@ -262,7 +264,7 @@ const drawPapers=()=>{
   const latest=[...ISS].sort((a,b)=>b.d.localeCompare(a.d))[0],nr=heftNr||(latest&&latest.nr);
   $('fHeute').textContent=heftNr&&latest&&String(heftNr)!==String(latest.nr)?'Ausgabe Nr. '+heftNr:'Heutige Ausgabe';
   $('fHeute').setAttribute('aria-pressed',mode==='heute');$('fAlle').setAttribute('aria-pressed',mode==='alle');
-  if(mode==='heute'){const xs=PAP.filter(p=>String(p.nr)===String(nr)).sort((a,b)=>!!b.urteil-!!a.urteil);
+  if(mode==='heute'){const xs=PAP.filter(p=>String(p.nr)===String(nr)&&!p.archiv).sort((a,b)=>!!b.urteil-!!a.urteil);
     $('papers').innerHTML=xs.length?xs.map(card).join(''):'<p class="tw">Zu dieser Ausgabe gibt es noch keine Studien.</p>';return}
   const xs=PAP.filter(p=>!katWahl||p.kat===katWahl);
   $('papers').innerHTML='<div class="kat" role="group" aria-label="Fachgebiet">'+Object.keys(KAT).map(k=>'<button type="button" class="fz '+k+'" data-kat="'+k+'" aria-pressed="'+(k===katWahl)+'">'+KAT[k]+'</button>').join('')+'</div>'+(xs.length?xs.map(card).join(''):'<p class="tw">In diesem Fach gibt es noch keine Studien.</p>');

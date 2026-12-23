@@ -145,7 +145,7 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 
 ## 8. Daten
 
-Neue Einträge an den Anfang der Arrays. JSON mit Python laden und speichern (ensure_ascii=False, indent=1).
+Neue Einträge an den Anfang der Arrays, die eines Tages in der Reihenfolge der Ausgabe. JSON mit Python laden und speichern (ensure_ascii=False, indent=1).
 
 - `data/ausgaben.json`: `{"d":"JJJJ-MM-TT","nr":"X","t":"kurze Schlagzeile zur wichtigsten Weltmeldung","s":"höchstens 4 Stichworte · getrennt","fund":"Fundstück in Stichworten","f":"ausgaben/JJJJ-MM-TT.html"}`
 - `data/quellen.json`, je Quelle: `{"d","nr","rub":"Rubrikname","m":"Meldung in Stichworten","med":"Medium","tit":"Titel","u":"URL","typ":"Primär|Agentur|Presse|Sekundär","spr":"de|en|es|fr"}`
