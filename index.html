@@ -136,15 +136,16 @@ nav button .neu{position:relative;top:-1px}
 .chk .lab{gap:10px;margin:0 0 14px;color:var(--k)}
 .chk .lab::before{width:32px;height:32px;margin:0}
 .chk .lab::after{margin:4px 0 0 4px;background:linear-gradient(90deg,var(--k2),transparent)}
-/* Rangfolge: „Was die Forschung sagt“ groß, der Titel des Beitrags kleiner, dann eine einzige Textgröße. */
+/* Rangfolge: Fachgebiet, darunter kleiner der Titel des Beitrags in der Fachfarbe, dann eine einzige Textgröße. */
 .chk .eb{margin:32px 0 4px;font:500 13px/18px var(--ui);color:var(--k)}
-.chk .eb.gr{margin:34px 0 4px;font:var(--titel-w) calc(24px*var(--tf))/32px var(--titel)}
 /* Die Meldung: nur der Auslöser, darum gedämpft neben einer feinen Linie */
 .chk .aus{padding:0 0 0 14px;border-left:1px solid var(--rot2);color:var(--leise)}
 .chk .aus .eb{margin:0 0 2px;color:var(--rot)}
 .chk .aus p{margin:0}
 .chk .aus a{white-space:nowrap;text-decoration:none;font:13px/18px var(--ui);color:var(--leise)}
-.chk .q{margin:0 0 10px;font:var(--fett) var(--fs)/var(--lh) var(--titel);text-wrap:balance}
+.chk .q{margin:0 0 10px;font:var(--titel-w) calc(24px*var(--tf))/32px var(--titel);color:var(--k);text-wrap:balance}
+.chk .aus+.q{margin-top:34px}
+.chk .nur{margin:0 0 4px}
 .chk .urt{color:var(--k)}
 /* Erkennungszeichen jedes Beitrags, zwei gleiche Felder: was wir wissen, was wir nicht wissen */
 .chk .nicht{margin:26px 0 0;padding:2px 0 2px 14px;border-left:4px double var(--k)}
@@ -288,11 +289,11 @@ const grafik=d=>{
 const NAME='Wissenschaft & Fakten';
 const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesellschaft:'Gesellschaft',natur:'Natur &amp; Technik',kultur:'Kultur'};let katWahl=null;
 const nr=p=>p.nr?' · Nr. '+esc(p.nr):'';
-// Jeder Beitrag: Fachgebiet, „Die Meldung“, „Was die Forschung sagt“ mit vollem Inhalt, „Die Studien“.
+// Jeder Beitrag: Fachgebiet, „Die Meldung“, Titel und Zusammenfassung, Grafik, „Was wir wissen“, „Was wir nicht wissen“, „Die Studien“.
 const urt=p=>p.urteil?'<b class="urt">'+esc(p.urteil)+'.</b> ':'';
 const card=p=>'<article class="chk k-'+(KAT[p.kat]?p.kat:'')+'"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><h2 class="lab fz '+(KAT[p.kat]?p.kat:'')+'">'+(KAT[p.kat]||esc(NAME))+'</h2>'
   +(p.meldung?'<div class="aus"><h3 class="eb">Die Meldung'+nr(p)+'</h3><p>'+esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+'&nbsp;<i class="pf"></i></a></p></div>':'')
-  +'<h3 class="eb gr">Was die Forschung sagt'+(p.meldung?'':nr(p))+'</h3><p class="q">'+esc(p.behauptung||p.frage||p.thema)+'</p>'
+  +(!p.meldung&&p.nr?'<p class="eb nur">Nr. '+esc(p.nr)+'</p>':'')+'<h3 class="q">'+esc(p.behauptung||p.frage||p.thema)+'</h3>'
   +(!p.wissen&&(p.kurz||p.urteil)?'<p>'+urt(p)+esc(p.kurz||'')+'</p>':'')
   +'<p>'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p>'+esc(p.bezug)+'</p>':'')+grafik(p.daten)
   +(p.wissen?'<div class="nicht"><b>Was wir wissen</b><p>'+urt(p)+esc(p.wissen)+'</p></div>':'')
