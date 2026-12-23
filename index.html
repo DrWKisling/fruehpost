@@ -84,7 +84,7 @@ nav button .neu{position:relative;top:-1px}
 .seg{display:flex;gap:8px;margin:0 0 16px;flex-wrap:wrap}
 .seg button{font:15px "Source Serif 4",Georgia,serif;padding:8px 16px 8px 0;min-height:44px}
 .seg button[aria-pressed=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
-/* Wissenschaft & Fakten: klare Rangfolge: Titel 30, Abschnitt 21, Text 17, Grafiktitel 15 halbfett, Angaben 13 grau */
+/* Wissenschaft & Fakten: drei Schriftgrade (17 Text, 15 Nebentext, 13 Angaben), Angaben grau, feine Linie nur zwischen den Beiträgen */
 .chk{--leise:#6a625f;padding:32px 0 0;font-size:17px;line-height:1.5;font-variant-numeric:lining-nums}
 /* Kopf und Fachtitel wie im Newsletter */
 #v-forschung .wrap{max-width:600px;padding-left:max(6vw,20px);padding-right:max(6vw,20px)}
@@ -95,20 +95,22 @@ nav button .neu{position:relative;top:-1px}
 .chk:focus{outline:none}
 .chk p{margin:0 0 12px}
 .chk a{border:0;text-decoration:underline;text-decoration-color:#c9a9ad;text-decoration-thickness:1px;text-underline-offset:3px}
-.chk .lab{display:flex;align-items:center;gap:9px;margin:0 0 12px;font:15px/1.2 "Source Serif 4",Georgia,serif;color:var(--cu);white-space:nowrap}
+.chk .lab{display:flex;align-items:center;gap:10px;margin:0 0 14px;font:600 21px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--cu);white-space:nowrap}
 .chk .lab::before{width:34px;height:34px;order:1}
 .chk .lab i{flex:1;height:1px;margin-right:6px;background:linear-gradient(90deg,transparent,#c9a9ad)}
 .chk .lab span{order:2}
 .chk .lab i:last-child{order:3;margin:0 0 0 6px;transform:scaleX(-1)}
-.chk .q{font:600 30px/1.15 "Cormorant Garamond",serif;margin:0;text-align:center;text-wrap:balance}
-.chk .urt{margin:6px 0 0;text-align:center;font-weight:600;color:var(--cu)}
-.chk .eb{margin:24px 0 4px;font:600 21px/1.25 "Cormorant Garamond",Georgia,serif;color:var(--cu)}
-.chk .ml{margin:0}
-.chk .ml a{white-space:nowrap;text-decoration:none;font-size:13px;color:var(--leise)}
+.chk .q{font:600 27px/1.2 "Cormorant Garamond",serif;margin:0 0 6px;text-wrap:balance}
+.chk .eb{margin:0 0 4px;font:600 16px/1.5 "Source Serif 4",Georgia,serif;color:var(--cu)}
+.chk .ml{margin:0 0 20px;font-size:15px;line-height:1.5;color:var(--leise)}
+.chk .ml a{white-space:nowrap;text-decoration:none}
+.chk .urt{font-weight:600;font-size:15px;color:var(--cu);margin:0 0 6px}
+.chk .b{font-size:16px}
 .chk summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;list-style:none;font:13px "Source Serif 4",Georgia,serif;color:var(--cu)}
 .chk summary::-webkit-details-marker{display:none}
 .chk summary::after{content:"+";margin-left:6px;font-size:16px}
 .chk details[open]>summary::after{content:"–"}
+.chk .eb.st{margin:22px 0 6px}
 .chk .lit{font:13px/1.5 "Source Serif 4",Georgia,serif;color:var(--leise);margin:0 0 12px}
 .chk .lit a{color:var(--ink)}
 .chk .kern{display:block;font-size:15px;color:var(--ink);margin-top:2px}
@@ -120,7 +122,7 @@ nav button .neu{position:relative;top:-1px}
 .kat button[aria-pressed=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
 .graf{margin:22px 0 24px}
 .graf figcaption{margin-bottom:12px}
-.graf figcaption b{display:block;font:600 15px/1.35 "Source Serif 4",Georgia,serif}
+.graf figcaption b{display:block;font:600 17px/1.25 "Cormorant Garamond",serif}
 .graf figcaption span{display:block;font:13px/1.4 "Source Serif 4",Georgia,serif;color:var(--leise)}
 .chk .q,.graf figcaption b{font-variant-numeric:lining-nums}
 .graf svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
@@ -247,14 +249,13 @@ const grafik=d=>{
 const NAME='Wissenschaft & Fakten';
 const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesellschaft:'Gesellschaft',natur:'Natur',kultur:'Kultur'};let katWahl=null;
 const nr=p=>p.nr?' · Nr. '+esc(p.nr):'';
-const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><span class="lab fz '+(KAT[p.kat]?p.kat:'')+'"><i></i><span>'+(KAT[p.kat]||esc(NAME))+nr(p)+'</span><i></i></span>'
-  +'<p class="q" role="heading" aria-level="2">'+esc(p.behauptung||p.frage||p.thema)+'</p>'+(p.urteil?'<p class="urt">'+esc(p.urteil)+'</p>':'')
-  +(p.meldung?'<p class="eb" role="heading" aria-level="3">Die Meldung</p><p class="ml">'+esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+' ↗</a></p>':'')
-  +'<p class="eb" role="heading" aria-level="3">Was die Forschung sagt</p>'
+const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><span class="lab fz '+(KAT[p.kat]?p.kat:'')+'"><i></i><span>'+(KAT[p.kat]||esc(NAME))+'</span><i></i></span>'
+  +(p.meldung?'<p class="eb">Die Meldung'+nr(p)+'</p><p class="ml">'+esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+' ↗</a></p>':'')
+  +'<p class="eb">Was die Forschung sagt'+(p.meldung?'':nr(p))+'</p><p class="q">'+esc(p.behauptung||p.frage||p.thema)+'</p>'+(p.urteil?'<p class="urt">'+esc(p.urteil)+'</p>':'')
   +(p.kurz?'<p class="kz">'+esc(p.kurz)+'</p>':'')+grafik(p.daten)
   +(p.grenzen?'<p class="b"><b>Was wir nicht wissen:</b> '+esc(p.grenzen)+'</p>':'')
   +(p.urteil?'<details class="mehr"><summary>Forschungsstand im Detail</summary>':'')+'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="b">'+esc(p.bezug)+'</p>':'')+(p.urteil?'</details>':'')
-  +'<p class="eb" role="heading" aria-level="3">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</p>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+(l.kern?'<span class="kern">'+esc(l.kern)+'</span>':'')+'</p>').join('')
+  +'<p class="eb st">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</p>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+(l.kern?'<span class="kern">'+esc(l.kern)+'</span>':'')+'</p>').join('')
   +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Teilen</button></p>':'')+'</article>';
 let heftNr=null;
 const drawPapers=()=>{
