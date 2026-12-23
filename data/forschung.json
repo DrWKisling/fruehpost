@@ -159,7 +159,8 @@
     "t": "Adjustment to a Foreign Exchange Shock: Iran, 1951–1953",
     "z": "International Journal of Middle East Studies",
     "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C",
-    "kern": "Wie Irans Wirtschaft zwei Jahre fast ohne Öleinnahmen auskam."
+    "kern": "Wie Irans Wirtschaft zwei Jahre fast ohne Öleinnahmen auskam.",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "geschichte",
@@ -212,7 +213,8 @@
     "t": "Party Bans: Deterrence or Backlash? Evidence from the Basque Country",
     "z": "Quarterly Journal of Political Science",
     "u": "https://nowpublishers.com/article/Details/QJPS-18119",
-    "kern": "Je länger das Verbot dauerte, desto weniger Stimmen erhielt Batasuna."
+    "kern": "Je länger das Verbot dauerte, desto weniger Stimmen erhielt Batasuna.",
+    "typ": "Fachartikel"
    },
    {
     "a": "Joost van Spanje, Claes de Vreese",
@@ -220,7 +222,8 @@
     "t": "The good, the bad and the voter: The impact of hate speech prosecution of a politician on electoral support for his party",
     "z": "Party Politics",
     "u": "https://doi.org/10.1177/1354068812472553",
-    "kern": "Das Verfahren erhöhte die Bereitschaft, Wilders’ Partei zu wählen."
+    "kern": "Das Verfahren erhöhte die Bereitschaft, Wilders’ Partei zu wählen.",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "politik",
@@ -246,9 +249,10 @@
     "a": "Susan Williams",
     "j": 2011,
     "t": "Who Killed Hammarskjöld? The UN, the Cold War and White Supremacy in Africa",
-    "z": "Buch, Hurst",
+    "z": "Hurst",
     "u": "https://www.hurstpublishers.com/?p=14822",
-    "kern": "Die Autorin hält Sabotage für wahrscheinlich, einen endgültigen Beweis hat sie nicht."
+    "kern": "Die Autorin hält Sabotage für wahrscheinlich, einen endgültigen Beweis hat sie nicht.",
+    "typ": "Fachbuch"
    },
    {
     "a": "Vereinte Nationen",
@@ -256,7 +260,8 @@
     "t": "63 years later: mystery still surrounds death of UN chief Hammarskjöld",
     "z": "UN News",
     "u": "https://news.un.org/en/story/2024/10/1155876",
-    "kern": "Stand der UNO-Untersuchung."
+    "kern": "Stand der UNO-Untersuchung.",
+    "typ": "Bericht"
    }
   ],
   "kat": "geschichte",
@@ -362,7 +367,8 @@
     "t": "What caused the euro area post-pandemic inflation?",
     "z": "EZB, Occasional Paper 343",
     "u": "https://econpapers.repec.org/RePEc:ecb:ecbops:2024343",
-    "kern": "Die Studie führt den Schub im Euroraum auf Energie- und Lebensmittelpreise, gestörte Lieferketten und einen engen Arbeitsmarkt zurück."
+    "kern": "Die Studie führt den Schub im Euroraum auf Energie- und Lebensmittelpreise, gestörte Lieferketten und einen engen Arbeitsmarkt zurück.",
+    "typ": "Arbeitspapier"
    },
    {
     "a": "Statistik Austria",
@@ -370,7 +376,8 @@
     "t": "Verbraucherpreisindex, Jahr 2025",
     "z": "Pressemitteilung",
     "u": "https://www.statistik.at/fileadmin/announcement/2026/01/20260119VPIJahr2025.pdf",
-    "kern": "Strom war 2025 der stärkste Preistreiber."
+    "kern": "Strom war 2025 der stärkste Preistreiber.",
+    "typ": "Statistik"
    }
   ],
   "kat": "oekonomie",
@@ -395,14 +402,16 @@
     "j": 2022,
     "t": "Cyber risk and the U.S. financial system: A pre-mortem analysis",
     "z": "Journal of Financial Economics",
-    "u": "https://doi.org/10.1016/j.jfineco.2021.10.007"
+    "u": "https://doi.org/10.1016/j.jfineco.2021.10.007",
+    "typ": "Fachartikel"
    },
    {
     "a": "Internationaler Währungsfonds",
     "j": 2024,
     "t": "Cyber Risk: A Growing Concern for Macrofinancial Stability (Global Financial Stability Report, Kapitel 3)",
     "z": "IWF",
-    "u": "https://www.imf.org/en/publications/gfsr/issues/2024/04/16/global-financial-stability-report-april-2024"
+    "u": "https://www.imf.org/en/publications/gfsr/issues/2024/04/16/global-financial-stability-report-april-2024",
+    "typ": "Bericht"
    }
   ],
   "kat": "oekonomie",
@@ -428,9 +437,10 @@
     "a": "Andrea Samwald",
     "j": 2016,
     "t": "„Soziale Bedeutung“ von Sprache im Spiegel des Austropop",
-    "z": "Diplomarbeit, Universität Wien",
+    "z": "Universität Wien",
     "u": "https://utheses.univie.ac.at/detail/38430",
-    "kern": "Dialekt ist im Austropop ein bewusstes Stilmittel."
+    "kern": "Dialekt ist im Austropop ein bewusstes Stilmittel.",
+    "typ": "Diplomarbeit"
    }
   ],
   "kat": "kultur",
@@ -455,14 +465,16 @@
     "j": 2011,
     "t": "Attacking the Atom: Does Bombing Nuclear Facilities Affect Proliferation?",
     "z": "Journal of Strategic Studies",
-    "u": "https://www.belfercenter.org/publication/attacking-atom-does-bombing-nuclear-facilities-affect-proliferation"
+    "u": "https://www.belfercenter.org/publication/attacking-atom-does-bombing-nuclear-facilities-affect-proliferation",
+    "typ": "Fachartikel"
    },
    {
     "a": "Målfrid Braut-Hegghammer",
     "j": 2011,
     "t": "Revisiting Osirak: Preventive Attacks and Nuclear Proliferation Risks",
     "z": "International Security",
-    "u": "https://doi.org/10.1162/ISEC_a_00046"
+    "u": "https://doi.org/10.1162/ISEC_a_00046",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "politik",
@@ -488,14 +500,16 @@
     "j": 2018,
     "t": "From Final Goods to Inputs: The Protectionist Effect of Rules of Origin",
     "z": "American Economic Review",
-    "u": "https://doi.org/10.1257/aer.20161151"
+    "u": "https://doi.org/10.1257/aer.20161151",
+    "typ": "Fachartikel"
    },
    {
     "a": "Keith Head, Thierry Mayer, Marc Melitz",
     "j": 2024,
     "t": "The Laffer Curve for Rules of Origin",
     "z": "Journal of International Economics",
-    "u": "https://doi.org/10.1016/j.jinteco.2024.103911"
+    "u": "https://doi.org/10.1016/j.jinteco.2024.103911",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie",
@@ -521,14 +535,16 @@
     "j": 2001,
     "t": "When Does Aerial Bombing Work?",
     "z": "Journal of Conflict Resolution",
-    "u": "https://doi.org/10.1177/0022002701045002001"
+    "u": "https://doi.org/10.1177/0022002701045002001",
+    "typ": "Fachartikel"
    },
    {
     "a": "Richard Saunders, Mark Souva",
     "j": 2020,
     "t": "Air superiority and battlefield victory",
     "z": "Research & Politics",
-    "u": "https://doi.org/10.1177/2053168020972816"
+    "u": "https://doi.org/10.1177/2053168020972816",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "politik",
@@ -553,14 +569,16 @@
     "j": 2016,
     "t": "60 Million Refugees: Refugees, Asylum Seekers, and Policy in OECD Countries",
     "z": "American Economic Review: Papers & Proceedings",
-    "u": "https://repository.essex.ac.uk/17299/1/aer%20Ep20161062.pdf"
+    "u": "https://repository.essex.ac.uk/17299/1/aer%20Ep20161062.pdf",
+    "typ": "Fachartikel"
    },
    {
     "a": "Timothy J. Hatton",
     "j": 2020,
     "t": "Asylum Migration to the Developed World: Persecution, Incentives, and Policy",
     "z": "Journal of Economic Perspectives",
-    "u": "https://doi.org/10.1257/jep.34.1.75"
+    "u": "https://doi.org/10.1257/jep.34.1.75",
+    "typ": "Fachartikel"
    }
   ],
   "id": "12-asyl",
@@ -640,14 +658,16 @@
     "j": 2023,
     "t": "The Missing Profits of Nations",
     "z": "The Review of Economic Studies",
-    "u": "https://doi.org/10.1093/restud/rdac049"
+    "u": "https://doi.org/10.1093/restud/rdac049",
+    "typ": "Fachartikel"
    },
    {
     "a": "Javier Garcia-Bernardo, Petr Janský",
     "j": 2023,
     "t": "Profit Shifting of Multinational Corporations Worldwide",
-    "z": "Arbeitspapier, arXiv 2201.08444",
-    "u": "https://arxiv.org/abs/2201.08444"
+    "z": "arXiv 2201.08444",
+    "u": "https://arxiv.org/abs/2201.08444",
+    "typ": "Arbeitspapier"
    }
   ],
   "kat": "oekonomie",
@@ -672,14 +692,16 @@
     "j": 2015,
     "t": "The Welfare Cost of Lawlessness: Evidence from Somali Piracy",
     "z": "Journal of the European Economic Association",
-    "u": "https://econpapers.repec.org/RePEc:bla:jeurec:v:13:y:2015:i:2:p:203-239"
+    "u": "https://econpapers.repec.org/RePEc:bla:jeurec:v:13:y:2015:i:2:p:203-239",
+    "typ": "Fachartikel"
    },
    {
     "a": "James Feyrer",
     "j": 2009,
     "t": "Distance, Trade, and Income: The 1967 to 1975 Closing of the Suez Canal as a Natural Experiment",
     "z": "NBER Working Paper 15557",
-    "u": "https://nber.org/papers/w15557"
+    "u": "https://nber.org/papers/w15557",
+    "typ": "Arbeitspapier"
    }
   ],
   "kat": "oekonomie",
@@ -704,14 +726,16 @@
     "j": 2023,
     "t": "Search-and-rescue in the Central Mediterranean Route does not induce migration",
     "z": "Scientific Reports",
-    "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10400626/"
+    "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10400626/",
+    "typ": "Fachartikel"
    },
    {
     "a": "Claudio Deiana, Vikram Maheshri, Giovanni Mastrobuoni",
     "j": 2024,
     "t": "Migrants at Sea: Unintended Consequences of Search and Rescue Operations",
     "z": "American Economic Journal: Economic Policy",
-    "u": "https://www.aeaweb.org/doi/10.1257/pol.20220014"
+    "u": "https://www.aeaweb.org/doi/10.1257/pol.20220014",
+    "typ": "Fachartikel"
    }
   ],
   "id": "11-check",
@@ -739,14 +763,16 @@
     "j": 2016,
     "t": "Chilling Effects: Online Surveillance and Wikipedia Use",
     "z": "Berkeley Technology Law Journal",
-    "u": "https://papers.ssrn.com/abstract=2769645"
+    "u": "https://papers.ssrn.com/abstract=2769645",
+    "typ": "Fachartikel"
    },
    {
     "a": "Amy Stevens u. a.",
     "j": 2023,
     "t": "The Chilling Effects of Surveillance and Human Rights: Insights from Qualitative Research in Uganda and Zimbabwe",
     "z": "Journal of Human Rights Practice",
-    "u": "https://repository.essex.ac.uk/36278/1/huad020.pdf"
+    "u": "https://repository.essex.ac.uk/36278/1/huad020.pdf",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "gesellschaft",
@@ -771,14 +797,16 @@
     "j": 1993,
     "t": "Earnings Losses of Displaced Workers",
     "z": "American Economic Review",
-    "u": "https://econpapers.repec.org/RePEc:aea:aecrev:v:83:y:1993:i:4:p:685-709"
+    "u": "https://econpapers.repec.org/RePEc:aea:aecrev:v:83:y:1993:i:4:p:685-709",
+    "typ": "Fachartikel"
    },
    {
     "a": "Martin Halla, Julia Schmieder, Andrea Weber",
     "j": 2020,
     "t": "Job Displacement, Family Dynamics, and Spousal Labor Supply",
     "z": "American Economic Journal: Applied Economics",
-    "u": "https://www.aeaweb.org/doi/10.1257/app.20180671"
+    "u": "https://www.aeaweb.org/doi/10.1257/app.20180671",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie",
@@ -801,7 +829,8 @@
     "j": 2003,
     "t": "Scraps of Paper? Agreements and the Durability of Peace",
     "z": "International Organization",
-    "u": "https://doi.org/10.1017/S0020818303572046"
+    "u": "https://doi.org/10.1017/S0020818303572046",
+    "typ": "Fachartikel"
    }
   ],
   "kurz": "Waffenruhen halten länger, wenn sie mehr sind als eine Absichtserklärung: Überwachung, Pufferzonen und Garantien Dritter machen den Unterschied.",
@@ -821,7 +850,8 @@
     "j": 2017,
     "t": "Prescribing democracy? Party proscription and party system stability in Germany, Spain and Turkey",
     "z": "European Journal of Political Research",
-    "u": "https://doi.org/10.1111/1475-6765.12179"
+    "u": "https://doi.org/10.1111/1475-6765.12179",
+    "typ": "Fachartikel"
    }
   ],
   "kurz": "Ein Verbot verändert das Parteiensystem spürbar: Wähler wandern, die Zersplitterung sinkt.",
@@ -841,14 +871,16 @@
     "j": 1993,
     "t": "The Deadweight Loss of Christmas",
     "z": "American Economic Review",
-    "u": "https://www.aeaweb.org/research/did-holiday-gift-giving-just-create-loss"
+    "u": "https://www.aeaweb.org/research/did-holiday-gift-giving-just-create-loss",
+    "typ": "Fachartikel"
    },
    {
     "a": "Sara J. Solnick, David Hemenway",
     "j": 1996,
     "t": "The Deadweight Loss of Christmas: Comment",
     "z": "American Economic Review",
-    "u": "https://ideas.repec.org/a/aea/aecrev/v86y1996i5p1299-1305.html"
+    "u": "https://ideas.repec.org/a/aea/aecrev/v86y1996i5p1299-1305.html",
+    "typ": "Fachartikel"
    }
   ],
   "kurz": "Waldfogels berühmter Befund lautet ja, rund ein Sechstel des Werts geht verloren. Spätere Studien widersprechen.",
@@ -868,7 +900,8 @@
     "j": 2026,
     "t": "What the closure of the Strait of Hormuz means for the global economy",
     "z": "Federal Reserve Bank of Dallas, Dallas Fed Economics",
-    "u": "https://www.dallasfed.org/research/economics/2026/0320"
+    "u": "https://www.dallasfed.org/research/economics/2026/0320",
+    "typ": "Bericht"
    }
   ],
   "kat": "oekonomie"
@@ -886,7 +919,8 @@
     "j": 2022,
     "t": "Digital Addiction",
     "z": "American Economic Review",
-    "u": "https://www.aeaweb.org/doi/10.1257/aer.20210867"
+    "u": "https://www.aeaweb.org/doi/10.1257/aer.20210867",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "gesellschaft"
@@ -904,7 +938,8 @@
     "j": 2007,
     "t": "Do free trade agreements actually increase members' international trade?",
     "z": "Journal of International Economics",
-    "u": "https://ideas.repec.org/p/fip/fedawp/2005-03.html"
+    "u": "https://ideas.repec.org/p/fip/fedawp/2005-03.html",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -922,7 +957,8 @@
     "j": 2023,
     "t": "Personalized Pricing and Consumer Welfare",
     "z": "Journal of Political Economy",
-    "u": "https://doi.org/10.1086/720793"
+    "u": "https://doi.org/10.1086/720793",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -940,7 +976,8 @@
     "j": 2021,
     "t": "The Macroeconomic Effects of Oil Supply News: Evidence from OPEC Announcements",
     "z": "American Economic Review",
-    "u": "https://doi.org/10.1257/aer.20190964"
+    "u": "https://doi.org/10.1257/aer.20190964",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -958,7 +995,8 @@
     "j": 2010,
     "t": "Diplomacy Derailed: The Consequences of Diplomatic Sanctions",
     "z": "The Washington Quarterly",
-    "u": "https://www.belfercenter.org/publication/diplomacy-derailed-consequences-diplomatic-sanctions"
+    "u": "https://www.belfercenter.org/publication/diplomacy-derailed-consequences-diplomatic-sanctions",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "politik"
@@ -976,7 +1014,8 @@
     "j": 2022,
     "t": "The German Model of Industrial Relations: Balancing Flexibility and Collective Action",
     "z": "Journal of Economic Perspectives",
-    "u": "https://doi.org/10.1257/jep.36.4.53"
+    "u": "https://doi.org/10.1257/jep.36.4.53",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -994,7 +1033,8 @@
     "j": 2021,
     "t": "A model for naturalistic glance behavior around Tesla Autopilot disengagements",
     "z": "Accident Analysis & Prevention",
-    "u": "https://doi.org/10.1016/j.aap.2021.106348"
+    "u": "https://doi.org/10.1016/j.aap.2021.106348",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "natur"
@@ -1012,7 +1052,8 @@
     "j": 2020,
     "t": "The Return to Protectionism",
     "z": "Quarterly Journal of Economics",
-    "u": "https://doi.org/10.1093/qje/qjz036"
+    "u": "https://doi.org/10.1093/qje/qjz036",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -1030,7 +1071,8 @@
     "j": 2011,
     "t": "Do Child Tax Benefits Affect the Well-Being of Children? Evidence from Canadian Child Benefit Expansions",
     "z": "American Economic Journal: Economic Policy",
-    "u": "https://doi.org/10.1257/pol.3.3.175"
+    "u": "https://doi.org/10.1257/pol.3.3.175",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "gesellschaft"
@@ -1048,7 +1090,8 @@
     "j": 2009,
     "t": "Not All Oil Price Shocks Are Alike: Disentangling Demand and Supply Shocks in the Crude Oil Market",
     "z": "American Economic Review",
-    "u": "https://doi.org/10.1257/aer.99.3.1053"
+    "u": "https://doi.org/10.1257/aer.99.3.1053",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -1066,7 +1109,8 @@
     "j": 2007,
     "t": "While Dangers Gather: Congressional Checks on Presidential War Powers",
     "z": "Princeton University Press",
-    "u": "https://press.princeton.edu/books/ebook/9781400840830/while-dangers-gather-pdf"
+    "u": "https://press.princeton.edu/books/ebook/9781400840830/while-dangers-gather-pdf",
+    "typ": "Fachbuch"
    }
   ],
   "kat": "politik"
@@ -1084,7 +1128,8 @@
     "j": 1996,
     "t": "SLAPPs: Getting Sued for Speaking Out",
     "z": "Temple University Press",
-    "u": "https://search.worldcat.org/title/SLAPPs-:-getting-sued-for-speaking-out/oclc/32275634"
+    "u": "https://search.worldcat.org/title/SLAPPs-:-getting-sued-for-speaking-out/oclc/32275634",
+    "typ": "Fachbuch"
    }
   ],
   "kat": "gesellschaft"
@@ -1102,7 +1147,8 @@
     "j": 2019,
     "t": "The Impact of the 2018 Tariffs on Prices and Welfare",
     "z": "Journal of Economic Perspectives 33(4)",
-    "u": "https://doi.org/10.1257/jep.33.4.187"
+    "u": "https://doi.org/10.1257/jep.33.4.187",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -1120,7 +1166,8 @@
     "j": 2010,
     "t": "The costs of the French nuclear scale-up: A case of negative learning by doing",
     "z": "Energy Policy 38(9)",
-    "u": "https://ideas.repec.org/a/eee/enepol/v38y2010i9p5174-5188.html"
+    "u": "https://ideas.repec.org/a/eee/enepol/v38y2010i9p5174-5188.html",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "natur"
@@ -1138,7 +1185,8 @@
     "j": 1990,
     "t": "Minority Government and Majority Rule",
     "z": "Cambridge University Press",
-    "u": "https://scholar.google.com/scholar?q=Str%C3%B8m+1990+Minority+Government+and+Majority+Rule"
+    "u": "https://scholar.google.com/scholar?q=Str%C3%B8m+1990+Minority+Government+and+Majority+Rule",
+    "typ": "Fachbuch"
    }
   ],
   "kat": "politik"
@@ -1156,7 +1204,8 @@
     "j": 1993,
     "t": "Discretion versus policy rules in practice",
     "z": "Carnegie-Rochester Conference Series on Public Policy 39",
-    "u": "https://scholar.google.com/scholar?q=Taylor+1993+Discretion+versus+policy+rules+in+practice"
+    "u": "https://scholar.google.com/scholar?q=Taylor+1993+Discretion+versus+policy+rules+in+practice",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -1174,7 +1223,8 @@
     "j": 2007,
     "t": "To draft or not to draft? Inefficiency, generational incidence, and political economy of military conscription",
     "z": "European Journal of Political Economy",
-    "u": "https://scholar.google.com/scholar?q=Poutvaara+Wagener+2007+To+draft+or+not+to+draft"
+    "u": "https://scholar.google.com/scholar?q=Poutvaara+Wagener+2007+To+draft+or+not+to+draft",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "gesellschaft"
@@ -1192,7 +1242,8 @@
     "j": 2018,
     "t": "The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe",
     "z": "American Journal of Political Science",
-    "u": "https://scholar.google.com/scholar?q=Colantone+Stanig+2018+Trade+Origins+of+Economic+Nationalism"
+    "u": "https://scholar.google.com/scholar?q=Colantone+Stanig+2018+Trade+Origins+of+Economic+Nationalism",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "politik"
@@ -1210,7 +1261,8 @@
     "j": 2017,
     "t": "This Mine Is Mine! How Minerals Fuel Conflicts in Africa",
     "z": "American Economic Review",
-    "u": "https://scholar.google.com/scholar?q=Berman+Couttenier+Rohner+Thoenig+This+Mine+Is+Mine"
+    "u": "https://scholar.google.com/scholar?q=Berman+Couttenier+Rohner+Thoenig+This+Mine+Is+Mine",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -1228,7 +1280,8 @@
     "j": 2000,
     "t": "Monetary Policy Rules and Macroeconomic Stability: Evidence and Some Theory",
     "z": "Quarterly Journal of Economics",
-    "u": "https://scholar.google.com/scholar?q=Clarida+Gali+Gertler+2000+Monetary+Policy+Rules+and+Macroeconomic+Stability"
+    "u": "https://scholar.google.com/scholar?q=Clarida+Gali+Gertler+2000+Monetary+Policy+Rules+and+Macroeconomic+Stability",
+    "typ": "Fachartikel"
    }
   ],
   "kat": "oekonomie"
@@ -1244,14 +1297,16 @@
     "j": 2019,
     "t": "The Impact of the 2018 Tariffs on Prices and Welfare",
     "z": "Journal of Economic Perspectives",
-    "u": "https://scholar.google.com/scholar?q=Amiti+Redding+Weinstein+2019+Impact+of+the+2018+Tariffs"
+    "u": "https://scholar.google.com/scholar?q=Amiti+Redding+Weinstein+2019+Impact+of+the+2018+Tariffs",
+    "typ": "Fachartikel"
    },
    {
     "a": "Pablo D. Fajgelbaum, Pinelopi K. Goldberg, Patrick J. Kennedy, Amit K. Khandelwal",
     "j": 2020,
     "t": "The Return to Protectionism",
     "z": "Quarterly Journal of Economics",
-    "u": "https://scholar.google.com/scholar?q=Fajgelbaum+Goldberg+2020+The+Return+to+Protectionism"
+    "u": "https://scholar.google.com/scholar?q=Fajgelbaum+Goldberg+2020+The+Return+to+Protectionism",
+    "typ": "Fachartikel"
    }
   ],
   "d": "2026-12-06",
@@ -1269,14 +1324,16 @@
     "j": 2018,
     "t": "Temporary Protection and Technology Adoption: Evidence from the Napoleonic Blockade",
     "z": "American Economic Review 108(11)",
-    "u": "https://www.aeaweb.org/doi/10.1257/aer.20151730"
+    "u": "https://www.aeaweb.org/doi/10.1257/aer.20151730",
+    "typ": "Fachartikel"
    },
    {
     "a": "Réka Juhász, Nathan Lane, Dani Rodrik",
     "j": 2024,
     "t": "The New Economics of Industrial Policy",
     "z": "Annual Review of Economics",
-    "u": "https://scholar.google.com/scholar?q=Juh%C3%A1sz+Lane+Rodrik+The+New+Economics+of+Industrial+Policy"
+    "u": "https://scholar.google.com/scholar?q=Juh%C3%A1sz+Lane+Rodrik+The+New+Economics+of+Industrial+Policy",
+    "typ": "Fachartikel"
    }
   ],
   "d": "2026-12-06",
@@ -1294,7 +1351,8 @@
     "j": 2020,
     "t": "The Global Sanctions Data Base",
     "z": "European Economic Review",
-    "u": "https://scholar.google.com/scholar?q=Felbermayr+2020+Global+Sanctions+Data+Base"
+    "u": "https://scholar.google.com/scholar?q=Felbermayr+2020+Global+Sanctions+Data+Base",
+    "typ": "Fachartikel"
    }
   ],
   "d": "2026-12-06",
@@ -1312,7 +1370,8 @@
     "j": 2000,
     "t": "Monetary Policy Rules and Macroeconomic Stability: Evidence and Some Theory",
     "z": "Quarterly Journal of Economics",
-    "u": "https://scholar.google.com/scholar?q=Clarida+Gali+Gertler+2000+Monetary+Policy+Rules+and+Macroeconomic+Stability"
+    "u": "https://scholar.google.com/scholar?q=Clarida+Gali+Gertler+2000+Monetary+Policy+Rules+and+Macroeconomic+Stability",
+    "typ": "Fachartikel"
    }
   ],
   "d": "2026-12-06",
@@ -1330,7 +1389,8 @@
     "j": 2018,
     "t": "The Economic Implications of Housing Supply",
     "z": "Journal of Economic Perspectives",
-    "u": "https://scholar.google.com/scholar?q=Glaeser+Gyourko+2018+The+Economic+Implications+of+Housing+Supply"
+    "u": "https://scholar.google.com/scholar?q=Glaeser+Gyourko+2018+The+Economic+Implications+of+Housing+Supply",
+    "typ": "Fachartikel"
    }
   ],
   "d": "2026-12-06",
@@ -1348,7 +1408,8 @@
     "j": 1982,
     "t": "The Ends of Four Big Inflations",
     "z": "In: R. E. Hall (Hg.), Inflation: Causes and Effects, University of Chicago Press",
-    "u": "https://scholar.google.com/scholar?q=Sargent+1982+The+Ends+of+Four+Big+Inflations"
+    "u": "https://scholar.google.com/scholar?q=Sargent+1982+The+Ends+of+Four+Big+Inflations",
+    "typ": "Fachartikel"
    }
   ],
   "d": "2026-12-06",

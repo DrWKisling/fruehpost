@@ -295,7 +295,7 @@ const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"
   +(p.kurz||p.urteil?'<p class="kz">'+(p.urteil?'<b class="urt">'+esc(p.urteil)+'.</b> ':'')+esc(p.kurz||'')+'</p>':'')+grafik(p.daten)
   +'<p>'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p>'+esc(p.bezug)+'</p>':'')
   +(p.grenzen?'<div class="nicht"><b>Was wir nicht wissen</b><p>'+esc(p.grenzen)+'</p></div>':'')
-  +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<div class="lit"><p class="art">'+(l.typ?esc(l.typ)+' · ':'')+esc(l.j)+'</p><p><a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a></p><p class="wer">'+esc(l.a)+'. '+esc(l.z)+'</p>'+(l.kern?'<p>'+esc(l.kern)+'</p>':'')+'</div>').join('')
+  +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u,typ:p.typ}]).map(l=>'<div class="lit"><p class="art">'+(l.typ?esc(l.typ)+' · ':'')+esc(l.j)+'</p><p><a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a></p><p class="wer">'+esc(l.a)+'. '+esc(l.z)+'</p>'+(l.kern?'<p>'+esc(l.kern)+'</p>':'')+'</div>').join('')
   +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Teilen</button></p>':'')+'</article>';
 let heftNr=null;
 const drawPapers=()=>{
