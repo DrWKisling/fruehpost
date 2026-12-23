@@ -68,6 +68,17 @@
  {
   "d": "2026-12-23",
   "nr": "14",
+  "rub": "Das große Welttheater",
+  "m": "Zur Person: Clint Eastwood",
+  "med": "Bundeszentrale für politische Bildung",
+  "tit": "Clint Eastwood",
+  "u": "https://www.bpb.de/lernen/filmbildung/232569/clint-eastwood/",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
   "rub": "Was in Wien so rennt",
   "m": "Döblinger Bad nach Sanierung wieder offen, ohne Gas",
   "med": "wien.ORF.at",
@@ -134,11 +145,33 @@
  {
   "d": "2026-12-23",
   "nr": "14",
+  "rub": "Für Aug' und Ohr",
+  "m": "Zur Geschichte: Anker-Steinbaukasten",
+  "med": "Stadt Rudolstadt",
+  "tit": "Anker-Steinbaukästen",
+  "u": "https://www.rudolstadt.de/kultur/anker",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
   "rub": "Da schau her!",
   "m": "Thonet-Stuhl Nr. 14: 36 Stück pro Kubikmeter",
   "med": "Deutscher Kulturrat",
   "tit": "Der Stuhl der Stühle",
   "u": "https://www.kulturrat.de/themen/heimat/ost-west-perspektiven/der-stuhl-der-stuehle/",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Da schau her!",
+  "m": "Zur Person: Michael Thonet",
+  "med": "Austria-Forum",
+  "tit": "Thonet, Michael",
+  "u": "https://austria-forum.org/af/Biographien/Thonet,_Michael",
   "typ": "Sekundär",
   "spr": "de"
  },
