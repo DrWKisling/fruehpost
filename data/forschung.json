@@ -1,5 +1,123 @@
 [
  {
+  "d": "2026-12-23",
+  "nr": "14",
+  "id": "14-chips",
+  "rub": "Wissenschaft & Fakten · Ökonomie",
+  "kat": "oekonomie",
+  "thema": "Handel & Technik",
+  "meldung": {
+   "t": "Der US-Kongress beschließt strengere Chip-Exportkontrollen gegen China, die auch den niederländischen Chipmaschinenbauer ASML treffen könnten.",
+   "med": "ORF",
+   "u": "https://orf.at/stories/3451746"
+  },
+  "frage": "Was Exportsperren die Lieferanten kosten",
+  "kurz": "Nach früheren US-Exportsperren gegen chinesische Firmen verloren die betroffenen US-Lieferanten rund 130 Milliarden Dollar an Börsenwert.",
+  "befund": "Matteo Crosignani und Kollegen von der Federal Reserve Bank of New York untersuchen US-Firmen, die an chinesische Kunden auf der Exportkontrollliste lieferten. Die Lieferanten brachen die Geschäfte ab, oft auch mit chinesischen Kunden, die gar nicht betroffen waren. Neue Abnehmer im Inland oder in verbündeten Ländern fanden sie nicht. Ihr Börsenwert sank um rund 130 Milliarden Dollar, auch Gewinne und Beschäftigung gingen zurück.",
+  "grenzen": "Die Studie misst die Kosten für die Lieferanten, nicht, ob die Sperren Chinas Technik tatsächlich bremsen.",
+  "bezug": "Das neue Paket drängt auch Verbündete zu Beschränkungen. Firmen wie ASML könnten deshalb ähnliche Folgen spüren, JPMorgan schätzt für 2028 rund 10 Prozent weniger Umsatz.",
+  "lit": [
+   {
+    "a": "Matteo Crosignani, Lina Han, Marco Macchiavelli, André F. Silva",
+    "j": 2024,
+    "t": "Securing Technological Leadership? The Cost of Export Controls on Firms",
+    "z": "Federal Reserve Bank of New York Staff Reports, Nr. 1096",
+    "u": "https://www.newyorkfed.org/research/staff_reports/sr1096",
+    "kern": "Exportsperren kosteten betroffene US-Lieferanten rund 130 Milliarden Dollar Börsenwert, ohne dass sie neue Kunden fanden."
+   }
+  ]
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "id": "14-starship",
+  "rub": "Wissenschaft & Fakten · Natur",
+  "kat": "natur",
+  "thema": "Raumfahrt & Technik",
+  "meldung": {
+   "t": "Das US-Raumfahrtunternehmen SpaceX hat erstmals beide Stufen seiner Großrakete Starship nach dem Flug am Startturm aufgefangen.",
+   "med": "Nau.ch (Keystone-SDA)",
+   "u": "https://www.nau.ch/news/amerika/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-67218580"
+  },
+  "frage": "Wie Raketenstarts billiger wurden",
+  "kurz": "Ein Kilo in die erdnahe Umlaufbahn kostete mit dem Space Shuttle rund zwanzigmal so viel wie mit der Falcon 9.",
+  "daten": {
+   "typ": "balken",
+   "titel": "Kommerzielle Raketen bringen Kilos am billigsten ins All",
+   "unter": "Startkosten in die erdnahe Umlaufbahn, in Tausend Dollar je Kilo, Jahr des Erstflugs",
+   "einheit": "Tausend Dollar je Kilo",
+   "punkte": [
+    {
+     "l": "Space Shuttle (1981)",
+     "v": 61.7
+    },
+    {
+     "l": "Saturn V (1968)",
+     "v": 5.2
+    },
+    {
+     "l": "Falcon 9 (2010)",
+     "v": 2.7
+    },
+    {
+     "l": "Falcon Heavy (2018)",
+     "v": 1.4
+    }
+   ],
+   "hinweis": "Für Falcon 9 und Falcon Heavy sind es beworbene Listenpreise, keine tatsächlichen Kosten. Die Studie nennt im Text Dollar von 2018, in der Tabellenüberschrift laufende Dollar.",
+   "quelle": "Jones (2018), Tabelle A1",
+   "u": "https://ntrs.nasa.gov/citations/20200001093"
+  },
+  "befund": "Harry Jones vom NASA Ames Research Center vergleicht die Kosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Das Space Shuttle brauchte rund 54.500 Dollar je Kilo, die Falcon 9 von SpaceX laut Listenpreis etwa 2.720 Dollar. Den Rückgang um das Zwanzigfache führt Jones vor allem auf das kommerzielle Modell zurück: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Wiederverwendung habe die Kosten bis dahin nicht gesenkt.",
+  "grenzen": "Die Studie stammt aus dem Jahr 2018, bevor Raketenstufen routinemäßig wiederverwendet wurden. Ob ganz wiederverwendbare Raketen die Kosten weiter senken, ist offen.",
+  "bezug": "Starship soll als erste Rakete vollständig wiederverwendbar sein. Ob das Starts noch einmal deutlich billiger macht, muss sich erst zeigen.",
+  "lit": [
+   {
+    "a": "Harry W. Jones",
+    "j": 2018,
+    "t": "The Recent Large Reduction in Space Launch Cost",
+    "z": "48th International Conference on Environmental Systems (ICES), Albuquerque",
+    "u": "https://ntrs.nasa.gov/citations/20200001093",
+    "kern": "Kommerzielle Raketen senkten die Kosten in die erdnahe Umlaufbahn gegenüber dem Space Shuttle um etwa das Zwanzigfache."
+   }
+  ]
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "id": "14-western",
+  "rub": "Wissenschaft & Fakten · Kultur",
+  "kat": "kultur",
+  "thema": "Film & Gesellschaft",
+  "meldung": {
+   "t": "Der Western-Star und Oscar-Regisseur Clint Eastwood ist mit 96 Jahren in Kalifornien gestorben.",
+   "med": "Der Standard",
+   "u": "https://www.derstandard.at/story/3000000355667/clint-eastwood-im-alter-von-96-jahren-gestorben"
+  },
+  "frage": "Der Western, der aus Italien kam",
+  "kurz": "Berühmt wurde Eastwood mit Sergio Leones billig gedrehtem Italowestern von 1964, der eine Welle von mehreren hundert Filmen auslöste.",
+  "befund": "Hugh Maloney zeigt in seiner Dissertation über Ennio Morricone, warum Italiens Filmindustrie Anfang der 1960er-Jahre zum Western griff. Das Genre der Sandalenfilme lief aus, das Fernsehen leerte die Kinos, und die deutschen Winnetou-Filme nach Karl May bewiesen, dass das Publikum Western sehen wollte. Leones „Per un pugno di dollari“ brachte mit kleinem Budget riesige Gewinne und löste eine Welle von mehreren hundert Filmen aus. Christopher Frayling zeichnet in seiner Studie nach, wie Europäer den amerikanischen Mythos von Karl May bis Leone neu erzählten.",
+  "bezug": "Der Mann, der später als Inbegriff des amerikanischen Westens galt, wurde mit einem europäischen Blick auf diesen Westen zum Star.",
+  "lit": [
+   {
+    "a": "Hugh Benjamin Jacob Maloney",
+    "j": 2024,
+    "t": "Ennio Morricone's Film Music in the Western Genre",
+    "z": "Dissertation, University of Nottingham",
+    "u": "https://eprints.nottingham.ac.uk/77571/",
+    "kern": "Der Erfolg von „Per un pugno di dollari“ war der Auslöser der italienischen Westernwelle."
+   },
+   {
+    "a": "Christopher Frayling",
+    "j": 1981,
+    "t": "Spaghetti Westerns: Cowboys and Europeans from Karl May to Sergio Leone",
+    "z": "Routledge & Kegan Paul, London",
+    "u": "https://search.worldcat.org/title/62226040",
+    "kern": "Die Geschichte des europäischen Westerns von Karl May bis Sergio Leone."
+   }
+  ]
+ },
+ {
   "d": "2026-12-22",
   "nr": "13",
   "id": "13-iran-oel",

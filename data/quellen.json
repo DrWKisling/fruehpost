@@ -1,5 +1,126 @@
 [
  {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Heute vor 100 Jahren",
+  "m": "Alte Donau ausgefischt, große Karpfen, Hechte und Welse",
+  "med": "Innsbrucker Nachrichten",
+  "tit": "Nr. 294, 23. Dezember 1926, Seite 3",
+  "u": "https://diglib.uibk.ac.at/download/pdf/3909646.pdf",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Das große Welttheater",
+  "m": "Trump nach Treffen mit Eisenkot: kein unmittelbarer Plan zu Iran",
+  "med": "ZDFheute",
+  "tit": "Trump: Haben „keinen unmittelbaren Plan“ zu Iran",
+  "u": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Das große Welttheater",
+  "m": "US-Kongress verschärft Chip-Exportkontrollen, ASML betroffen",
+  "med": "ORF",
+  "tit": "„Unnötig und unklug“: Europa brüskiert wegen US-Chipkontrollen",
+  "u": "https://orf.at/stories/3451746",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Das große Welttheater",
+  "m": "Starship: beide Stufen am Turm aufgefangen",
+  "med": "Nau.ch (Keystone-SDA)",
+  "tit": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+  "u": "https://www.nau.ch/news/amerika/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-67218580",
+  "typ": "Agentur",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Das große Welttheater",
+  "m": "Starship Flug 16, Details",
+  "med": "Interesting Engineering",
+  "tit": "SpaceX catches both Starship stages in historic rocket recovery",
+  "u": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery",
+  "typ": "Sekundär",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Das große Welttheater",
+  "m": "Clint Eastwood mit 96 gestorben",
+  "med": "Der Standard",
+  "tit": "Clint Eastwood im Alter von 96 Jahren gestorben",
+  "u": "https://www.derstandard.at/story/3000000355667/clint-eastwood-im-alter-von-96-jahren-gestorben",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Was in Wien so rennt",
+  "m": "Döblinger Bad nach Sanierung wieder offen, ohne Gas",
+  "med": "wien.ORF.at",
+  "tit": "Döblinger Bad nach Sanierung wieder offen",
+  "u": "https://wien.orf.at/stories/3384639/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Was in Wien so rennt",
+  "m": "Gasthaus Kopp soll am 15. Jänner wieder aufsperren",
+  "med": "5 Minuten",
+  "tit": "Wunder in der Brigittenau? Gasthaus Kopp soll wieder aufsperren",
+  "u": "https://www.5min.at/wien/5202612201323/wunder-in-der-brigittenau-gasthaus-kopp-soll-wieder-aufsperren/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Was in Wien so rennt",
+  "m": "Christmas in Vienna, ORF 2, 22.30 Uhr",
+  "med": "ORF (OTS)",
+  "tit": "„Christmas in Vienna 2026“ im ORF",
+  "u": "https://www.ots.at/presseaussendung/OTS_20261221_OTS0086/christmas-in-vienna-2026-im-orf-mit-krassimira-stoyanova-andrea-carroll-levy-sekgapane-rafael-fingerlos-u-v-a",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Für Aug' und Ohr",
+  "m": "La Damnation de Faust, Staatsoper, Regie Lydia Steier",
+  "med": "News",
+  "tit": "La Damnation de Faust an der Wiener Staatsoper: Kritik",
+  "u": "https://www.news.at/menschen/la-damnation-de-faust-wiener-staatsoper-kritik",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-23",
+  "nr": "14",
+  "rub": "Da schau her!",
+  "m": "Thonet-Stuhl Nr. 14: 36 Stück pro Kubikmeter",
+  "med": "Deutscher Kulturrat",
+  "tit": "Der Stuhl der Stühle",
+  "u": "https://www.kulturrat.de/themen/heimat/ost-west-perspektiven/der-stuhl-der-stuehle/",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
   "d": "2026-12-22",
   "nr": "13",
   "rub": "Heute vor 100 Jahren",
