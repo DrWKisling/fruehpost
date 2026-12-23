@@ -53,7 +53,12 @@
     "kern": "Das Verfahren erhöhte die Bereitschaft, Wilders’ Partei zu wählen."
    }
   ],
-  "kat": "politik"
+  "kat": "politik",
+  "meldung": {
+   "t": "Kanzler Merz lehnt die Arbeitsgruppe zum AfD-Verbot ab und bezweifelt, dass die Debatte Wähler zurückholt.",
+   "med": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
+  }
  },
  {
   "d": "2026-12-22",
@@ -94,7 +99,12 @@
     "kern": "Wie Irans Wirtschaft zwei Jahre fast ohne Öleinnahmen auskam."
    }
   ],
-  "kat": "geschichte"
+  "kat": "geschichte",
+  "meldung": {
+   "t": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump, Thema ist der Krieg mit Iran.",
+   "med": "Boston Globe",
+   "u": "https://www.bostonglobe.com/2026/12/22/nation/trump-eisenkot-meeting/"
+  }
  },
  {
   "d": "2026-12-22",
@@ -125,7 +135,12 @@
     "kern": "Stand der UNO-Untersuchung."
    }
   ],
-  "kat": "geschichte"
+  "kat": "geschichte",
+  "meldung": {
+   "t": "Catherine Pollard aus Guyana soll die UNO ab Jänner übergangsweise führen.",
+   "med": "The New Arab",
+   "u": "https://www.newarab.com/news/security-council-picks-top-official-pollard-interim-un-chief"
+  }
  },
  {
   "d": "2026-12-22",
@@ -234,7 +249,12 @@
     "kern": "Strom war 2025 der stärkste Preistreiber."
    }
   ],
-  "kat": "oekonomie"
+  "kat": "oekonomie",
+  "meldung": {
+   "t": "Die Nationalbank erwartet heuer 3,1 Prozent Inflation.",
+   "med": "Nationalbank",
+   "u": "https://www.oenb.at/news-und-events/presse/presseaussendungen/2026/20261221.html"
+  }
  },
  {
   "d": "2026-12-22",
@@ -256,7 +276,12 @@
     "kern": "Dialekt ist im Austropop ein bewusstes Stilmittel."
    }
   ],
-  "kat": "kultur"
+  "kat": "kultur",
+  "meldung": {
+   "t": "Das Museum 15 zeigt Fotos vom jungen Georg Danzer.",
+   "med": "Im Museum",
+   "u": "https://www.immuseum.at/ausstellungen-in-wien"
+  }
  },
  {
   "d": "2026-12-22",
@@ -283,7 +308,12 @@
     "u": "https://doi.org/10.1162/ISEC_a_00046"
    }
   ],
-  "kat": "politik"
+  "kat": "politik",
+  "meldung": {
+   "t": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump, Thema ist der Krieg mit Iran.",
+   "med": "Boston Globe",
+   "u": "https://www.bostonglobe.com/2026/12/22/nation/trump-eisenkot-meeting/"
+  }
  },
  {
   "d": "2026-12-22",
@@ -310,7 +340,12 @@
     "u": "https://www.imf.org/en/publications/gfsr/issues/2024/04/16/global-financial-stability-report-april-2024"
    }
   ],
-  "kat": "oekonomie"
+  "kat": "oekonomie",
+  "meldung": {
+   "t": "EZB-Aufseherin Tuominen rät zu Bargeld für den Notfall, weil Cyberangriffe zunehmen.",
+   "med": "Tagesspiegel",
+   "u": "https://www.tagesspiegel.de/wirtschaft/dpa-immer-mehr-und-ausgefeiltere-cyberangriffe-ezb-bankenaufseherin-rat-zu-bargeld-fur-notfalle-16439044.html"
+  }
  },
  {
   "d": "2026-12-22",
@@ -337,7 +372,12 @@
     "u": "https://doi.org/10.1016/j.jinteco.2024.103911"
    }
   ],
-  "kat": "oekonomie"
+  "kat": "oekonomie",
+  "meldung": {
+   "t": "Die EU und Großbritannien lockern den Ursprungsnachweis für E-Autos.",
+   "med": "GoingElectric",
+   "u": "https://www.goingelectric.de/2026/12/21/news/eu-und-grossbritannien-lockern-zollnachweis-fuer-e-autos/"
+  }
  },
  {
   "d": "2026-12-21",
@@ -364,7 +404,12 @@
     "u": "https://doi.org/10.1177/2053168020972816"
    }
   ],
-  "kat": "politik"
+  "kat": "politik",
+  "meldung": {
+   "t": "Nach einem Angriff auf die Krim-Brücke ist der Bahnverkehr eingestellt.",
+   "med": "Salzburger Nachrichten",
+   "u": "https://www.sn.at/politik/weltpolitik/ukraine-neue-angriffe-legen-verkehr-auf-krim-bruecke-lahm-art-690270"
+  }
  },
  {
   "d": "2026-12-21",
@@ -446,7 +491,12 @@
    "quelle": "Innenministerium, Asylstatistik 2025",
    "u": "https://www.bmi.gv.at/301/statistiken/files/jahresstatistiken/asylstatistik_jahr_2025.pdf"
   },
-  "kat": "gesellschaft"
+  "kat": "gesellschaft",
+  "meldung": {
+   "t": "Österreich dürfte das Jahr 2026 mit weniger als 10.000 Asylanträgen beenden.",
+   "med": "Der Standard",
+   "u": "https://www.derstandard.de/story/3000000355172/asyl-jahr-d252rfte-erstmals-seit-1997-mit-unter-10000-antr228gen-enden"
+  }
  },
  {
   "d": "2026-12-21",
@@ -473,7 +523,12 @@
     "u": "https://arxiv.org/abs/2201.08444"
    }
   ],
-  "kat": "oekonomie"
+  "kat": "oekonomie",
+  "meldung": {
+   "t": "Google zahlte 2025 in der EU außerhalb Irlands nur 362 Millionen Dollar Ertragsteuern.",
+   "med": "VOL.AT",
+   "u": "https://www.vol.at/google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/11687003"
+  }
  },
  {
   "d": "2026-12-20",
@@ -500,7 +555,12 @@
     "u": "https://nber.org/papers/w15557"
    }
   ],
-  "kat": "oekonomie"
+  "kat": "oekonomie",
+  "meldung": {
+   "t": "Iran weitet seine Angriffe auf den Ölhandel am Golf auf das Umladen auf offener See aus.",
+   "med": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+  }
  },
  {
   "d": "2026-12-20",
@@ -530,7 +590,12 @@
   "id": "11-check",
   "behauptung": "Rettungsschiffe locken mehr Menschen aufs Meer.",
   "urteil": "Umstritten",
-  "kat": "gesellschaft"
+  "kat": "gesellschaft",
+  "meldung": {
+   "t": "Vor Lampedusa sind mindestens 19 Migranten ums Leben gekommen.",
+   "med": "ANSA",
+   "u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html"
+  }
  },
  {
   "d": "2026-12-20",
@@ -557,7 +622,12 @@
     "u": "https://repository.essex.ac.uk/36278/1/huad020.pdf"
    }
   ],
-  "kat": "gesellschaft"
+  "kat": "gesellschaft",
+  "meldung": {
+   "t": "Die Neos rücken von der Messenger-Überwachung in dieser Form ab.",
+   "med": "ORF",
+   "u": "https://orf.at/stories/3451392/"
+  }
  },
  {
   "d": "2026-12-20",
@@ -584,7 +654,12 @@
     "u": "https://www.aeaweb.org/doi/10.1257/app.20180671"
    }
   ],
-  "kat": "oekonomie"
+  "kat": "oekonomie",
+  "meldung": {
+   "t": "Das Ardo-Werk in Groß-Enzersdorf schließt, für 190 Beschäftigte kommt ein Sozialplan.",
+   "med": "Der Standard",
+   "u": "https://www.derstandard.at/story/3000000355170/ardo-aus-sozialplan-soll-am-montag-praesentiert-werden"
+  }
  },
  {
   "d": "2026-12-19",
