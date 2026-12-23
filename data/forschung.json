@@ -12,10 +12,9 @@
    "u": "https://orf.at/stories/3451746"
   },
   "frage": "Was Exportsperren die Lieferanten kosten",
-  "kurz": "Nach früheren US-Exportsperren gegen chinesische Firmen verloren die betroffenen US-Lieferanten rund 130 Milliarden Dollar an Börsenwert.",
-  "befund": "Matteo Crosignani und Kollegen von der Federal Reserve Bank of New York untersuchen US-Firmen, die an chinesische Kunden auf der Exportkontrollliste lieferten. Die Lieferanten brachen die Geschäfte ab, oft auch mit chinesischen Kunden, die gar nicht betroffen waren. Neue Abnehmer im Inland oder in verbündeten Ländern fanden sie nicht. Auch ihre Gewinne, ihre Beschäftigung und die Kredite der Banken an sie gingen zurück.",
+  "befund": "Was kostet es US-Firmen, wenn ihre chinesischen Kunden auf die Exportkontrollliste kommen? Matteo Crosignani von der Federal Reserve Bank of New York und drei Mitautoren vergleichen dafür betroffene und nicht betroffene Firmen: ihre Lieferbeziehungen, Börsenkurse, Bilanzen und Bankkredite zwischen 2007 und 2023. Nach den Sperren endeten deutlich mehr Geschäfte mit chinesischen Kunden, auch mit solchen, die gar nicht auf der Liste standen. Neue Abnehmer im Inland oder in verbündeten Ländern fanden die Lieferanten in den drei Jahren danach nicht. Umsatz, Gewinn, Beschäftigung und Bankkredite gingen zurück.",
+  "wissen": "Die Sperren kosteten die betroffenen US-Lieferanten rund 130 Milliarden Dollar an Börsenwert. Das neue Paket drängt auch Verbündete zu Beschränkungen. Firmen wie ASML könnten deshalb ähnliche Folgen spüren, JPMorgan schätzt für 2028 rund 10 Prozent weniger Umsatz.",
   "grenzen": "Die Studie misst die Kosten für die Lieferanten, nicht, ob die Sperren Chinas Technik tatsächlich bremsen.",
-  "bezug": "Das neue Paket drängt auch Verbündete zu Beschränkungen. Firmen wie ASML könnten deshalb ähnliche Folgen spüren, JPMorgan schätzt für 2028 rund 10 Prozent weniger Umsatz.",
   "lit": [
    {
     "a": "Matteo Crosignani, Lina Han, Marco Macchiavelli, André F. Silva",
@@ -41,7 +40,6 @@
    "u": "https://www.nau.ch/news/amerika/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-67218580"
   },
   "frage": "Wie Raketenstarts billiger wurden",
-  "kurz": "Ein Kilo in die erdnahe Umlaufbahn kostete mit dem Space Shuttle rund 23-mal so viel wie mit der Falcon 9.",
   "daten": {
    "typ": "balken",
    "titel": "Kommerzielle Raketen bringen Kilos am billigsten ins All",
@@ -71,9 +69,9 @@
    "quelle": "Jones (2018), Tabelle A1",
    "u": "https://ntrs.nasa.gov/citations/20200001093"
   },
-  "befund": "Harry Jones vom NASA Ames Research Center vergleicht die Kosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Seine Zahlen zeigen, von welchem Preis Starship ausgeht: In Dollar von 2018 kostete ein Kilo mit dem Space Shuttle rund 61.700 Dollar, mit der Falcon 9 von SpaceX laut Listenpreis 2.700. Den Rückgang führt Jones vor allem auf das kommerzielle Modell zurück: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Wiederverwendung habe die Kosten bis dahin nicht gesenkt.",
+  "befund": "Warum ist der Weg ins All so viel billiger geworden? Harry Jones vom NASA Ames Research Center vergleicht die Startkosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Kommerzielle Anbieter wie SpaceX bringen Fracht demnach weit günstiger in die erdnahe Umlaufbahn als früher die NASA mit dem Space Shuttle. Jones erklärt das vor allem mit dem kommerziellen Modell: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Die Wiederverwendung habe bis 2018 noch nicht dazu beigetragen.",
+  "wissen": "Mit dem Space Shuttle kostete ein Kilo rund 23-mal so viel wie mit der Falcon 9: 61.700 statt 2.700 Dollar. Starship setzt nun bei der Wiederverwendung an: Wer beide Stufen auffängt, kann die ganze Rakete wieder fliegen lassen. Bei der Falcon 9 hielt Jones dadurch eine Halbierung der Kosten für möglich.",
   "grenzen": "Die Studie stammt aus dem Jahr 2018, bevor Raketenstufen routinemäßig wiederverwendet wurden. Ob ganz wiederverwendbare Raketen die Kosten weiter senken, ist offen.",
-  "bezug": "Genau hier setzt Starship an: Wer beide Stufen auffängt, kann die ganze Rakete wieder fliegen lassen. Bei der Falcon 9 hielt Jones durch Wiederverwendung eine Halbierung der Kosten für möglich. Was Starship spart, muss sich erst zeigen.",
   "lit": [
    {
     "a": "Harry W. Jones",
@@ -99,9 +97,9 @@
    "u": "https://www.derstandard.at/story/3000000355667/clint-eastwood-im-alter-von-96-jahren-gestorben"
   },
   "frage": "Der Western, der aus Italien kam",
-  "kurz": "Berühmt wurde Eastwood mit Sergio Leones billig gedrehtem Italowestern von 1964, der eine Welle von mehreren hundert Filmen auslöste.",
-  "befund": "Hugh Maloney zeigt in seiner Dissertation über Ennio Morricone, warum Italiens Filmindustrie Anfang der 1960er-Jahre zum Western griff. Das Genre der Sandalenfilme lief aus, das Fernsehen leerte die Kinos, und die deutschen Winnetou-Filme nach Karl May bewiesen, dass das Publikum Western sehen wollte. Leones „Per un pugno di dollari“ brachte mit kleinem Budget riesige Gewinne und löste eine Welle von mehreren hundert Filmen aus. Christopher Frayling zeichnet in seiner Studie nach, wie Europäer den amerikanischen Mythos von Karl May bis Leone neu erzählten.",
-  "bezug": "Der Mann, der später als Inbegriff des amerikanischen Westens galt, wurde mit einem europäischen Blick auf diesen Westen zum Star.",
+  "befund": "Wie kam der Western nach Italien? Hugh Maloney untersucht in einer Dissertation Ennio Morricones Musik für 34 Western und beschreibt dafür auch Italiens Filmindustrie Anfang der 1960er-Jahre. Die Sandalenfilme liefen aus, das Fernsehen leerte die Kinos, und Hollywood drehte kaum noch Western: 1953 waren es 92, zehn Jahre später nur elf. Die deutschen Winnetou-Filme nach Karl May bewiesen, dass das Publikum sie weiter sehen wollte. Christopher Frayling zeichnet in seiner Studie nach, wie Europäer den amerikanischen Mythos von Karl May bis Sergio Leone neu erzählten.",
+  "wissen": "Berühmt wurde Eastwood 1964 mit Leones „Per un pugno di dollari“. Der Film brachte mit kleinem Budget riesige Gewinne und löste eine Welle von mehreren hundert Italowestern aus. Der Mann, der später als Inbegriff des amerikanischen Westens galt, wurde also mit einem europäischen Blick auf diesen Westen zum Star.",
+  "grenzen": "Ob der Italowestern einen eigenen Stil hat, ist umstritten. Manche Forscher sehen nur bekannte Geschichten in billiger Machart, Frayling erkennt darin eine Huldigung an das amerikanische Vorbild.",
   "lit": [
    {
     "a": "Hugh Benjamin Jacob Maloney",
