@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Frühpost</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wiener Frühpost">
+<meta property="og:title" content="Wiener Frühpost">
+<meta property="og:description" content="Der tägliche Newsletter über Wien und Welt, mit Wissenschaft &amp; Fakten">
+<meta property="og:image" content="https://drwkisling.github.io/fruehpost/icons/icon-512.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Frühpost">
@@ -237,8 +242,8 @@ const open=i=>{cur=i;markSeen(i.f);$('frame').src=i.f+'?'+bust;$('rTitle').textC
 $('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent='Nr. '+cur.nr+' · '+min+' Min.';
   for(const a of $('frame').contentDocument.querySelectorAll('a[href*="#forschung"],a[href$="#ausgaben"],a[href$="#quellen"]'))a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();goTo(a.getAttribute('href').split('#')[1])})}catch(e){}});
 $('toList').addEventListener('click',()=>{$('reader').hidden=true;$('list').hidden=false});
-$('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;const data={title:'Wiener Frühpost · Nr. '+cur.nr+' · '+cur.t,url};
-  try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e&&e.name==='AbortError')return}
+$('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;
+  try{if(navigator.share){await navigator.share({url});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(e){toast(url)}});
 
 const badge=()=>{try{const n=ISS.filter(i=>!seen.includes(i.f)).length;if(navigator.setAppBadge){n?navigator.setAppBadge(n):navigator.clearAppBadge()}}catch(e){}};
@@ -319,7 +324,7 @@ $('papers').addEventListener('click',async e=>{const b=e.target.closest('button'
   if(b.dataset.kat){katWahl=katWahl===b.dataset.kat?null:b.dataset.kat;drawPapers()}
   if(b.dataset.heft){const i=ISS.find(x=>String(x.nr)===b.dataset.heft);if(i){if(!cur||cur.f!==i.f||$('reader').hidden)open(i);show('v-post')}}
   if(b.dataset.teil){const url=new URL('#forschung/'+b.dataset.teil,location.href).href,p=PAP.find(x=>x.id===b.dataset.teil);
-    try{if(navigator.share){await navigator.share({title:(p.behauptung||p.frage)+(p.urteil?' '+p.urteil+'.':'')+' · Wiener Frühpost',url});return}}catch(x){if(x&&x.name==='AbortError')return}
+    try{if(navigator.share){await navigator.share({url});return}}catch(x){if(x&&x.name==='AbortError')return}
     try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(x){toast(url)}}
 });
 $('fHeute').addEventListener('click',()=>{if(mode==='heute')heftNr=null;mode='heute';drawPapers()});$('fAlle').addEventListener('click',()=>{mode='alle';drawPapers()});
