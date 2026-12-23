@@ -40,7 +40,7 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 
 | Element | Maß |
 |---|---|
-| Begrüßung | „Guten Morgen.“ Sonst nichts. |
+| Der kleine Braune | Steht statt einer Begrüßung oben, ohne Kasten: „Der kleine Braune“ und darunter **ein einziger Satz, höchstens 18 Wörter**, jeden Tag neu. Er greift den Tag auf (Datum, Wetter, Jahreszeit, Wiener Alltag), hat Wiener Schmäh und macht Lust aufs Lesen. Er fasst nichts zusammen, nimmt keine Meldung vorweg und scherzt nie über Leid, Krieg oder Tod. Was er behauptet, muss stimmen. Vorher die Sätze der letzten fünf Ausgaben lesen und nichts wiederholen. |
 | Meldung (Welt, Wien) | **Ein einziger Satz, höchstens 16 Wörter.** Wer, was und das eine Detail, das man zum Verstehen braucht. Alles Weitere steht hinter dem Link oder im Faktencheck. |
 | Faktencheck | Zwei Zeilen direkt unter der Meldung, höchstens einer je Meldung. Zeile 1: „Faktencheck [Fachgebiet]“ mit Zeichen. Zeile 2: Aufhänger mit höchstens 6 Wörtern, der neugierig macht („Als Irans Öl stillstand“). Wird eine Behauptung geprüft, beginnt Zeile 2 mit dem Urteil, danach folgt die geprüfte Frage („**Umstritten:** Holt die Debatte Wähler zurück?“). |
 | Kultur | Titel, Ort. Dann **1 Satz, der Freude macht**: gemütlich, warm, ein schönes Detail. Hier darf sich die Sprache Zeit lassen. |
@@ -50,7 +50,7 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 
 ## 4. Sprache
 
-**Ton.** Die Nachrichten (Welt, Wien) und der Faktencheck sind nüchtern, präzise, gehobene Nachrichtensprache wie die Kurzmeldungen von NZZ, FAZ oder Standard. Kultur, Wiener Wort und Gustostückerl sind warm und machen Freude. Das Fundstück ist lebendig und staunt mit, bleibt aber genau. Der Wiener Charme steckt in den Rubrikentiteln und im Schluss, nicht in den Meldungen. Keine Anrede außer „Guten Morgen.“
+**Ton.** Die Nachrichten (Welt, Wien) und der Faktencheck sind nüchtern, präzise, gehobene Nachrichtensprache wie die Kurzmeldungen von NZZ, FAZ oder Standard. Kultur, Wiener Wort und Gustostückerl sind warm und machen Freude. Das Fundstück ist lebendig und staunt mit, bleibt aber genau. Der Wiener Charme steckt im kleinen Braunen, in den Rubrikentiteln und im Schluss, nicht in den Meldungen. Keine Anrede, auch kein „Guten Morgen“.
 
 **Sieben Regeln für jeden Satz:**
 1. **Kurz.** Höchstens 18 Wörter. Ein Satz, ein Gedanke.
@@ -157,6 +157,6 @@ Neue Einträge an den Anfang der Arrays. JSON mit Python laden und speichern (en
 4. Jede Rubrik aktuell recherchieren. Mit Faktencheck und Fundstück beginnen, sie brauchen die meiste Sorgfalt.
 5. Ausgabe nach Vorlage schreiben, Formatvorgabe (Abschnitt 3) Element für Element einhalten.
 6. **Erst streichen, dann Lektorat (Pflicht).** Die Ausgabe durch Streichen ganzer Meldungen auf Länge bringen. Danach die Fließtexte an einen Subagenten geben (Agent-Werkzeug, general-purpose) mit dem Auftrag: „Du bist Schlussredakteur der NZZ. Lies jede Meldung zuerst als Ganzes, wie ein Leser ohne Vorwissen. Ist jede Meldung sofort verständlich? Passt jedes Verb zu seinem Objekt? Folgt jede These aus dem Text davor? Wo nicht, formuliere die ganze Meldung neu. Prüfe danach gegen die Abschnitte 3 und 4 von REDAKTION.md (Text beigefügt). Fakten, Zahlen, Namen nicht verändern. Fehlt ein Zusammenhang, erfinde ihn nicht, sondern melde ‚Lücke: …‘. Gib jede Änderung als Original → Neu zurück.“ Änderungen übernehmen, Lücken aus der Quelle schließen. **Nach dem Lektorat wird nicht mehr gekürzt.** Jede Meldung, die danach noch geändert wird, geht ein zweites Mal an den Lektor.
-7. Schlusskontrolle: Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Faktenchecks aus zwei Fachgebieten, jeder mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil im Faktencheck aus den verlinkten Studien? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jeder Faktencheck-Link zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen?
+7. Schlusskontrolle: Kleiner Brauner ein neuer Satz mit Schmäh, ohne Zusammenfassung? Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Faktenchecks aus zwei Fachgebieten, jeder mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil im Faktencheck aus den verlinkten Studien? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jeder Faktencheck-Link zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen?
 8. Daten ergänzen, committen („Frühpost Nr. X“), nach main pushen.
 9. Kurze Benachrichtigung: „Die Frühpost ist da: [Titel]“ mit https://drwkisling.github.io/fruehpost/
