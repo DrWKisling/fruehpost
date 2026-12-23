@@ -237,7 +237,7 @@ const open=i=>{cur=i;markSeen(i.f);$('frame').src=i.f+'?'+bust;$('rTitle').textC
 $('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent='Nr. '+cur.nr+' · '+min+' Min.';
   for(const a of $('frame').contentDocument.querySelectorAll('a[href*="#forschung"],a[href$="#ausgaben"],a[href$="#quellen"]'))a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();goTo(a.getAttribute('href').split('#')[1])})}catch(e){}});
 $('toList').addEventListener('click',()=>{$('reader').hidden=true;$('list').hidden=false});
-$('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;const data={title:'Wiener Frühpost · Nr. '+cur.nr,text:cur.t,url};
+$('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;const data={title:'Wiener Frühpost · Nr. '+cur.nr+' · '+cur.t,url};
   try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(e){toast(url)}});
 
@@ -319,7 +319,7 @@ $('papers').addEventListener('click',async e=>{const b=e.target.closest('button'
   if(b.dataset.kat){katWahl=katWahl===b.dataset.kat?null:b.dataset.kat;drawPapers()}
   if(b.dataset.heft){const i=ISS.find(x=>String(x.nr)===b.dataset.heft);if(i){if(!cur||cur.f!==i.f||$('reader').hidden)open(i);show('v-post')}}
   if(b.dataset.teil){const url=new URL('#forschung/'+b.dataset.teil,location.href).href,p=PAP.find(x=>x.id===b.dataset.teil);
-    try{if(navigator.share){await navigator.share({title:NAME+' · Wiener Frühpost',text:(p.behauptung||p.frage)+(p.urteil?' '+p.urteil+'.':''),url});return}}catch(x){if(x&&x.name==='AbortError')return}
+    try{if(navigator.share){await navigator.share({title:(p.behauptung||p.frage)+(p.urteil?' '+p.urteil+'.':'')+' · Wiener Frühpost',url});return}}catch(x){if(x&&x.name==='AbortError')return}
     try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(x){toast(url)}}
 });
 $('fHeute').addEventListener('click',()=>{if(mode==='heute')heftNr=null;mode='heute';drawPapers()});$('fAlle').addEventListener('click',()=>{mode='alle';drawPapers()});

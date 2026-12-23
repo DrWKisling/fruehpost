@@ -16,6 +16,9 @@ try{const p=window.parent;if(p!==window&&p.document.getElementById('frame')&&!p.
   const wort=b.lastChild,[nr,tag]=[...z.children].map(e=>e.textContent.trim()),url=location.origin+location.pathname;
   z.parentElement.append(b);
   b.addEventListener('click',async()=>{
-    try{if(navigator.share){await navigator.share({title:'Wiener Frühpost · '+nr,text:'Wiener Frühpost, '+nr+', '+tag,url});return}}catch(e){if(e&&e.name==='AbortError')return}
+    // Nur Titel und Link, kein Zusatztext: Sonst landet beim Kopieren Text vor der Adresse und der Link öffnet nicht.
+    // Verweigert das iPhone das Teilen aus dem Rahmen der App, versucht es die App selbst.
+    const data={title:'Wiener Frühpost · '+nr+' · '+tag,url};let orte=[navigator];try{if(window.parent!==window)orte.push(window.parent.navigator)}catch(e){}
+    for(const o of orte){try{if(o.share){await o.share(data);return}}catch(e){if(e&&e.name==='AbortError')return}}
     try{await navigator.clipboard.writeText(url);b.classList.add('ok');wort.textContent='Kopiert';setTimeout(()=>{b.classList.remove('ok');wort.textContent='Teilen'},2000)}catch(e){prompt('Link zur Ausgabe',url)}});
 }}
