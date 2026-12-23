@@ -127,17 +127,18 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 
 - Vorlagen exakt übernehmen, nur Inhalte, Nummer und Datum ändern. Stylesheet, Logo und Skript nur einbinden, nie verändern.
 - `<body class="pur">`. Rubrik: `<section class="sec"><h2>Name</h2>…</section>`. Keine Untertitel, Bänder, Kästen oder Symbole.
-- Jede Meldung endet mit `<a class="more" href="URL" target="_blank" rel="noopener" aria-label="Zum Artikel">↗</a>`. Bei fremdsprachigen Artikeln: `↗ <span class="lang">EN</span>` (ES, FR …).
-- Faktencheck, am Ende des `<li>` nach dem Artikellink, bei Kulturtipps vor `</td>`: `<a class="fc fz geschichte" href="../#forschung/NR-stichwort" target="_top"><b>Faktencheck Geschichte</b><span>Als Irans Öl stillstand</span></a>`. Mit Urteil: `<span><strong>Umstritten:</strong> Holt die Debatte Wähler zurück?</span>`. Zeichen und Pfeil kommen automatisch über die Klasse des Fachgebiets. Der Teil nach dem Schrägstrich ist die `id` des Eintrags in `data/forschung.json`.
+- Jede Meldung endet mit `<a class="more" href="URL" target="_blank" rel="noopener" aria-label="Zum Artikel">↗</a>`. Keine Sprachkürzel.
+- Faktencheck, am Ende des `<li>` nach dem Artikellink, bei Kulturtipps vor `</td>`: `<a class="fc fz geschichte" href="../#forschung/NR-stichwort" target="_top"><b>Faktencheck Geschichte</b><span>Als Irans Öl stillstand</span></a>`. Mit Urteil: `<span><strong>Umstritten:</strong> Holt die Debatte Wähler zurück?</span>`. Das Zeichen kommt automatisch über die Klasse des Fachgebiets. Der Teil nach dem Schrägstrich ist die `id` des Eintrags in `data/forschung.json`.
 - Schluss: `<h3>Schlagzeile</h3><p>Fundstück</p><p><b>Das Wiener Wort: das Packerl.</b> Text</p>`.
-- Keine eigenen Farben, keine Kursive, keine zusätzlichen Kästen.
+- **Unaufgeregt.** Wer aufwacht, will Ruhe: perlweißer Hintergrund, dunkles Rot nur für Rubriktitel, Zeichen und Links, zwei Schriften, viel Weißraum. Keine weiteren Farben, Linien, Kästen, Kursive, Symbole oder Emojis. Das gilt für Newsletter und App.
+- Kopf: Logo, Name, darunter „Wochentag, Datum · Nr. X“.
 - Fuß: Link „Quellen dieser Ausgabe“ wie in der Vorlage, dazu „Einen schönen [Wochentag]. Bis morgen um sieben.“ Freitag und Samstag „Bis morgen um acht.“, Sonntag „Bis Montag um sieben.“
 
 ## 8. Daten
 
 Neue Einträge an den Anfang der Arrays. JSON mit Python laden und speichern (ensure_ascii=False, indent=1).
 
-- `data/ausgaben.json`: `{"d":"JJJJ-MM-TT","nr":"X","t":"kurze Schlagzeile zur wichtigsten Weltmeldung","s":"Stichworte · getrennt","fund":"Fundstück in Stichworten","f":"ausgaben/JJJJ-MM-TT.html"}`
+- `data/ausgaben.json`: `{"d":"JJJJ-MM-TT","nr":"X","t":"kurze Schlagzeile zur wichtigsten Weltmeldung","s":"höchstens 4 Stichworte · getrennt","fund":"Fundstück in Stichworten","f":"ausgaben/JJJJ-MM-TT.html"}`
 - `data/quellen.json`, je Quelle: `{"d","nr","rub":"Rubrikname","m":"Meldung in Stichworten","med":"Medium","tit":"Titel","u":"URL","typ":"Primär|Agentur|Presse|Sekundär","spr":"de|en|es|fr"}`
 - `data/forschung.json`, genau ein Eintrag je Faktencheck der Ausgabe: `{"d","nr","id":"NR-stichwort","rub":"Faktencheck Geschichte","kat":"geschichte","thema","behauptung":"die geprüfte Behauptung als kurzer Aussagesatz","urteil":"wie in der Ausgabe","frage":"Frage dahinter","kurz":"Antwort der Forschung in einem Satz","daten":{…},"grenzen":"was wir nicht wissen, 1–2 Sätze","befund":"3–5 Sätze Forschungsstand mit Methode","bezug":"1 Satz: was das für die heutige Nachricht heißt","lit":[{"a","j","t","z","u","kern":"Kernergebnis dieser Arbeit in einem Satz"}]}`
   - Beim Einordnen ist `frage` der Aufhänger wie in der Ausgabe; `behauptung` und `urteil` entfallen, `grenzen` nur bei offenen Fragen.

@@ -8,24 +8,23 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Frühpost">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#191714" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfaf8">
 <link rel="stylesheet" href="ausgaben/zeichen.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png?v=3">
 <link rel="icon" href="icons/icon-192.png?v=3">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Courier+Prime&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <style>
 /* VOICE: die Frühpost als Gegenstand – ruhig, klassisch, ein Ding zum Aufschlagen
    IDEA: eine kleine Wiener Zeitung mit drei Registern: Ausgabe, Faktencheck, Quellen
    PICTURE: die heutige Ausgabe füllt den Bildschirm; oben eine schmale Kopfleiste mit Logo, unten drei Reiter
-   COLOUR and TYPE: Zeitungsgrau, Tinte, Kupfer nur für Titel · Cormorant, Source Serif, Courier
+   COLOUR and TYPE: Perlweiß, Tinte, ein dunkles Rot für Titel und Zeichen · Cormorant, Source Serif
    LAYOUT: Vollbild-App, feste Reiterleiste unten, Inhalte scrollen darüber */
-:root{color-scheme:light dark;--bg:light-dark(#f3f1ec,#191714);--ink:light-dark(#1f1b17,#ece4d6);--rule:light-dark(#d6d2c9,#3a342d);--cu:light-dark(#b25a2e,#e3925f);--card:light-dark(#e9e6df,#221f1b)}
+:root{color-scheme:light;--bg:#fbfaf8;--ink:#2a2726;--rule:#e4e0db;--cu:#8a1c2c;--card:#f4f1ed}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow:hidden}
-.tw{font:14px/1.5 "Courier Prime",ui-monospace,monospace;color:var(--ink)}
+.tw{font:14px/1.5 "Source Serif 4",Georgia,serif;color:var(--ink)}
 h1{font:600 clamp(34px,8vw,48px)/1.05 "Cormorant Garamond",Georgia,serif;margin:6px 0 14px;color:var(--cu)}
 h2{font:600 22px/1.2 "Cormorant Garamond",Georgia,serif;margin:28px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
 a{color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}
@@ -34,8 +33,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .view{position:fixed;inset:0 0 calc(62px + env(safe-area-inset-bottom)) 0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-top:env(safe-area-inset-top)}
 .view[hidden]{display:none}
 .wrap{max-width:720px;margin:0 auto;padding:24px max(5vw,18px) 40px}
-nav{position:fixed;left:0;right:0;bottom:0;height:calc(62px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);background:var(--bg)}
-nav button{font:15px "Courier Prime",monospace;color:var(--ink);min-height:44px}
+nav{position:fixed;left:0;right:0;bottom:0;height:calc(62px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule);background:var(--bg)}
+nav button{font:15px "Source Serif 4",Georgia,serif;color:var(--ink);min-height:44px}
 nav button[aria-selected=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cu)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -48,19 +47,19 @@ nav button[aria-selected=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cu
 .bar .home{display:flex;align-items:center;gap:8px;min-height:44px;padding-right:6px}
 .bar .home img{width:34px;height:34px;border-radius:8px}
 .bar .home span{font:600 19px/1 "Cormorant Garamond",serif}
-.bar .meta{flex:1;text-align:right;font:13px/1.3 "Courier Prime",monospace;white-space:nowrap}
-.bar .share{font:13px "Courier Prime",monospace;border:1px solid var(--ink);border-radius:2px;padding:6px 10px;min-height:36px}
+.bar .meta{flex:1;text-align:right;font:13px/1.3 "Source Serif 4",Georgia,serif;white-space:nowrap}
+.bar .share{font:13px "Source Serif 4",Georgia,serif;border-radius:2px;padding:6px 10px;min-height:36px}
 #frame{width:100%;flex:1;border:0;display:block;background:var(--bg)}
 .row{display:grid;grid-template-columns:6em minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px dotted var(--rule);width:100%;text-align:left}
 .row b{font-weight:600}
 .row p{margin:2px 0 0}
 #inst{background:var(--card);padding:14px 16px;margin:0 0 18px}
 #inst p{margin:0}
-.toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:14px "Courier Prime",monospace;padding:10px 14px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:14px "Source Serif 4",Georgia,serif;padding:10px 14px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 .neu{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cu);margin-left:6px;vertical-align:middle}
 nav button .neu{position:relative;top:-1px}
-.ptr{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 6px);text-align:center;font:13px "Courier Prime",monospace;color:var(--ink);opacity:0;transform:translateY(-20px);transition:opacity .15s,transform .15s;pointer-events:none;z-index:5}
+.ptr{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 6px);text-align:center;font:13px "Source Serif 4",Georgia,serif;color:var(--ink);opacity:0;transform:translateY(-20px);transition:opacity .15s,transform .15s;pointer-events:none;z-index:5}
 .ptr.on{opacity:1;transform:none}
 </style>
 <section class="view" id="v-post" role="tabpanel">
@@ -83,32 +82,32 @@ nav button .neu{position:relative;top:-1px}
 
 <style>
 .seg{display:flex;gap:8px;margin:0 0 16px;flex-wrap:wrap}
-.seg button{font:14px "Courier Prime",monospace;border:1px solid var(--ink);padding:8px 12px;min-height:40px;border-radius:2px}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.chk{padding:18px 0;border-bottom:1px dotted var(--rule)}
-.chk .lab{display:flex;align-items:center;gap:10px;margin-bottom:8px;font:14px/1.5 "Courier Prime",ui-monospace,monospace;color:var(--cu)}
+.seg button{font:15px "Source Serif 4",Georgia,serif;padding:8px 16px 8px 0;min-height:44px}
+.seg button[aria-pressed=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
+.chk{padding:28px 0 36px}
+.chk .lab{display:flex;align-items:center;gap:10px;margin-bottom:8px;font:14px/1.5 "Source Serif 4",Georgia,serif;color:var(--cu)}
 .chk .q{font:600 21px/1.25 "Cormorant Garamond",serif;margin:4px 0 8px}
-.chk .lab::before{width:26px;height:26px}
+.chk .lab::before{width:20px;height:20px}
 .kat{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 8px}
-.kat button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0;font:14px "Courier Prime",monospace;color:var(--ink)}
-.kat button::before{width:22px;height:22px}
+.kat button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0;font:14px "Source Serif 4",Georgia,serif;color:var(--ink)}
+.kat button::before{width:18px;height:18px;color:var(--cu)}
 .kat button[aria-pressed=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
 .chk .urt{font-weight:600;font-size:18px;color:var(--cu);margin:0 0 10px}
-.chk .mehr summary{cursor:pointer;font:14px "Courier Prime",monospace;padding:10px 0}
+.chk .mehr summary{cursor:pointer;font:14px "Source Serif 4",Georgia,serif;padding:10px 0}
 .chk .b{margin:0 0 10px}
 .chk .kz{font-weight:600;margin:4px 0 6px}
 .chk .bz{margin:8px 0;padding:8px 10px;background:var(--card)}
-.chk .bz span{display:block;font:12px/1.4 "Courier Prime",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--cu);margin-bottom:2px}
+.chk .bz span{display:block;font:12px/1.4 "Source Serif 4",Georgia,serif;color:var(--cu);margin-bottom:2px}
 .chk:focus{outline:none}
 .chk .kern{display:block;font:15px/1.5 "Source Serif 4",Georgia,serif;margin-top:2px}
-.chk .lh{font:12px/1.4 "Courier Prime",monospace;text-transform:uppercase;letter-spacing:.06em;margin:14px 0 4px}
+.chk .lh{font:12px/1.4 "Source Serif 4",Georgia,serif;margin:14px 0 4px}
 .chk .akt{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
-.chk .akt button{font:13px "Courier Prime",monospace;border:1px solid var(--ink);border-radius:2px;padding:8px 12px;min-height:44px}
+.chk .akt button{font:13px "Source Serif 4",Georgia,serif;color:var(--cu);padding:8px 16px 8px 0;min-height:44px}
 .graf{margin:20px 0}
 .graf figcaption b{display:block;font:600 19px/1.25 "Cormorant Garamond",serif}
-.graf figcaption span{display:block;font:13px/1.4 "Courier Prime",monospace;margin-bottom:8px}
+.graf figcaption span{display:block;font:13px/1.4 "Source Serif 4",Georgia,serif;margin-bottom:8px}
 .graf svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
-.graf text{font:12px "Courier Prime",monospace;fill:var(--ink)}
+.graf text{font:12px "Source Serif 4",Georgia,serif;fill:var(--ink)}
 .graf .val{font:600 14px "Source Serif 4",serif}
 .graf .ax{stroke:var(--rule);stroke-width:1}
 .graf .col{fill:var(--cu)}
@@ -121,10 +120,10 @@ nav button .neu{position:relative;top:-1px}
 .graf .hb>div{margin:8px 0;font-size:15px}.graf .hb span{display:block}
 .graf .hb i{display:inline-block;height:14px;border-radius:0 4px 4px 0;background:var(--cu);vertical-align:middle}
 .graf .hb b{margin-left:8px;white-space:nowrap}
-.graf summary{cursor:pointer;font:13px "Courier Prime",monospace;padding:6px 0}
+.graf summary{cursor:pointer;font:13px "Source Serif 4",Georgia,serif;padding:6px 0}
 .graf table{border-collapse:collapse;font-size:15px}.graf th{text-align:left;font-weight:400;padding:2px 24px 2px 0}.graf td{text-align:right;font-variant-numeric:tabular-nums}
 .graf .hw,.graf .qu{font-size:14px;margin:6px 0 0}
-.chk .lit{font:13px/1.5 "Courier Prime",monospace;border-left:2px solid var(--ink);padding-left:10px;margin:6px 0}
+.chk .lit{font:13px/1.5 "Source Serif 4",Georgia,serif;margin:0 0 14px}
 .lead2{margin:0 0 6px}
 </style>
 <section class="view" id="v-forschung" role="tabpanel" hidden>
@@ -139,7 +138,7 @@ nav button .neu{position:relative;top:-1px}
 
 <style>
 .f{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
-.f input,.f select{font:16px "Courier Prime",monospace;min-height:44px;padding:8px 12px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:2px;flex:1 1 180px}
+.f input,.f select{font:16px "Source Serif 4",Georgia,serif;min-height:44px;padding:8px 12px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:2px;flex:1 1 180px}
 .src{padding:12px 0;border-bottom:1px dotted var(--rule)}
 .src p{margin:2px 0}
 .k{display:flex;flex-wrap:wrap;gap:24px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:10px 0;margin-bottom:6px}
