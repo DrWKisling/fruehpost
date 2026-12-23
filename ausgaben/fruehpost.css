@@ -134,4 +134,5 @@ ul.items li:first-child::before{top:12px}
 .pur .fc b{grid-area:1/2;font:500 13px/22px var(--ui);color:var(--k)}
 .pur .fc span{grid-area:2/1/auto/3;font-size:calc(var(--fs) - 1.500px);line-height:21px;color:var(--leise)}
 .pur h2,.pur h3,.pur .greet,.pur .greet b,.pur .mast .dateline{font-variant-numeric:lining-nums}
-@media(max-width:350px){.pur h2{font-size:27px}.pur .mast .dateline{font-size:12px;gap:6px}}
+@media(max-width:380px){.pur .mast .dateline{font-size:12px}}
+@media(max-width:350px){.pur h2{font-size:27px}.pur .mast .dateline{font-size:11px;gap:6px}}

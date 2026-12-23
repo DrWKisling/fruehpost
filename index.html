@@ -100,13 +100,13 @@ nav button .neu{position:relative;top:-1px}
 .seg button{color:var(--leise)}
 .seg button[aria-pressed=true],.seg button:not([aria-pressed]){color:var(--cu);font-weight:500}
 .kat{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:4px 12px;margin:4px 0 0}
-@media(max-width:374px){.kat{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:32px}}
-.kat button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0;font:14px var(--ui);color:var(--ink)}
+@media(max-width:410px){.kat{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:32px}}
+.kat button{display:flex;white-space:nowrap;align-items:center;gap:7px;min-height:44px;padding:0;font:14px var(--ui);color:var(--ink)}
 .kat button::before{width:28px;height:28px;color:var(--k)}
 .kat button[aria-pressed=true]{color:var(--k);font-weight:500}
 .graf{margin:30px 0 32px}
 .graf figcaption{margin-bottom:16px}
-.graf figcaption b{display:block;margin-bottom:4px;text-wrap:balance;font:var(--fett) calc(19px*var(--tf))/25px var(--titel)}
+.graf figcaption b{display:block;margin-bottom:4px;text-wrap:balance;font:var(--fett) var(--fs)/var(--lh) var(--text)}
 .graf figcaption span{display:block;font:13px/19px var(--ui);color:var(--leise)}
 .graf figcaption b{font-variant-numeric:lining-nums}
 .graf svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
@@ -136,25 +136,23 @@ nav button .neu{position:relative;top:-1px}
 .chk .lab{gap:10px;margin:0 0 14px;color:var(--k)}
 .chk .lab::before{width:32px;height:32px;margin:0}
 .chk .lab::after{margin:4px 0 0 4px;background:linear-gradient(90deg,var(--k2),transparent)}
-.chk .eb{margin:34px 0 6px;font:var(--titel-w) calc(21px*var(--tf))/28px var(--titel);color:var(--k)}
+/* Eine Regel für jeden Abschnitt: kleines Label, darunter der Inhalt. Groß ist nur der Titel, alles andere hat eine Textgröße. */
+.chk .eb{margin:32px 0 4px;font:500 13px/18px var(--ui);color:var(--k)}
 /* Die Meldung: nur der Auslöser, darum gedämpft neben einer feinen Linie */
 .chk .aus{padding:0 0 0 14px;border-left:1px solid var(--rot2);color:var(--leise)}
-.chk .aus .eb{margin:0 0 2px;font:500 13px/18px var(--ui);color:var(--rot)}
+.chk .aus .eb{margin:0 0 2px;color:var(--rot)}
 .chk .aus p{margin:0}
 .chk .aus a{white-space:nowrap;text-decoration:none;font:13px/18px var(--ui);color:var(--leise)}
-.chk .q{margin:0 0 8px;font:var(--titel-w) calc(27px*var(--tf))/32px var(--titel);text-wrap:balance}
-.chk .kz{margin-bottom:16px;font-size:var(--vor);line-height:var(--vor-lh)}
+.chk .q{margin:0 0 10px;font:var(--titel-w) calc(27px*var(--tf))/32px var(--titel);text-wrap:balance}
 .chk .urt{color:var(--k)}
 /* Erkennungszeichen jedes Beitrags: was die Forschung nicht weiß */
 .chk .nicht{margin:26px 0 0;padding:2px 0 2px 14px;border-left:4px double var(--k)}
 .chk .nicht b{display:block;margin-bottom:3px;font:500 12px/18px var(--ui);letter-spacing:.07em;text-transform:uppercase;color:var(--k)}
 .chk .nicht p{margin:0}
-/* Belege: Art der Quelle und Jahr, Titel, Autoren, Kernaussage */
-.chk .lit{margin:0 0 22px}
+/* Belege: nur der Link zur Studie und eine Zeile Herkunft */
+.chk .lit{margin:0 0 16px}
 .chk .lit>*{display:block;margin:0}
-.chk .lit .art,.chk .lit .wer{font:13px/19px var(--ui);color:var(--leise)}
-.chk .lit .art{color:var(--k);font-weight:500}
-.chk .lit .wer{margin:3px 0 8px}
+.chk .lit .wer{margin:4px 0 0;font:13px/19px var(--ui);color:var(--leise)}
 .chk .lit a{display:inline}
 .chk summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;list-style:none;font:13px var(--ui);color:var(--k)}
 .chk summary::-webkit-details-marker{display:none}
@@ -163,7 +161,8 @@ nav button .neu{position:relative;top:-1px}
 .chk .akt{display:flex;gap:24px;margin:0}
 .chk .akt button{font:13px var(--ui);color:var(--cu);padding:0;min-height:44px}
 h1,h2,.chk .q,.chk .eb,.graf h4,.graf h3{font-variant-numeric:lining-nums}
-@media(max-width:350px){h1{font-size:31px;line-height:36px}h2{font-size:27px}.kopf .dl{font-size:12px;gap:6px}}
+@media(max-width:380px){h1{font-size:34px}.kopf .dl{font-size:12px}}
+@media(max-width:350px){h1{font-size:31px;line-height:36px}h2{font-size:27px}.kopf .dl{font-size:11px;gap:6px}}
 </style>
 <section class="view" id="v-forschung" role="tabpanel" hidden>
   <div class="wrap">
@@ -285,7 +284,7 @@ const grafik=d=>{
     +'<p class="qu">'+(d.hinweis?esc(d.hinweis)+' ':'')+'Daten: '+(d.u?'<a href="'+esc(d.u)+'" target="_blank" rel="noopener">'+esc(d.quelle)+'</a>':esc(d.quelle))+'</p></figure>';
 };
 const NAME='Wissenschaft & Fakten';
-const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesellschaft:'Gesellschaft',natur:'Natur',kultur:'Kultur'};let katWahl=null;
+const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesellschaft:'Gesellschaft',natur:'Natur &amp; Technik',kultur:'Kultur'};let katWahl=null;
 const nr=p=>p.nr?' · Nr. '+esc(p.nr):'';
 // Jeder Beitrag: Fachgebiet, „Die Meldung“, „Was die Forschung sagt“ mit vollem Inhalt, „Die Studien“.
 const card=p=>'<article class="chk k-'+(KAT[p.kat]?p.kat:'')+'"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><h2 class="lab fz '+(KAT[p.kat]?p.kat:'')+'">'+(KAT[p.kat]||esc(NAME))+'</h2>'
@@ -294,7 +293,7 @@ const card=p=>'<article class="chk k-'+(KAT[p.kat]?p.kat:'')+'"'+(p.id?' id="fc-
   +(p.kurz||p.urteil?'<p class="kz">'+(p.urteil?'<b class="urt">'+esc(p.urteil)+'.</b> ':'')+esc(p.kurz||'')+'</p>':'')+grafik(p.daten)
   +'<p>'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p>'+esc(p.bezug)+'</p>':'')
   +(p.grenzen?'<div class="nicht"><b>Was wir nicht wissen</b><p>'+esc(p.grenzen)+'</p></div>':'')
-  +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u,typ:p.typ}]).map(l=>'<div class="lit"><p class="art">'+(l.typ?esc(l.typ)+' · ':'')+esc(l.j)+'</p><p><a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a></p><p class="wer">'+esc(l.a)+'. '+esc(l.z)+'</p>'+(l.kern?'<p>'+esc(l.kern)+'</p>':'')+'</div>').join('')
+  +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u,typ:p.typ}]).map(l=>'<div class="lit"><p><a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a></p><p class="wer">'+(l.typ?esc(l.typ)+' · ':'')+esc(l.j)+' · '+esc(l.a)+' · '+esc(l.z)+'</p></div>').join('')
   +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Teilen</button></p>':'')+'</article>';
 let heftNr=null;
 const drawPapers=()=>{
