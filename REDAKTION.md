@@ -9,7 +9,7 @@ Die Wiener Frühpost ist ein kurzer, eleganter Morgen-Newsletter „Über Wien &
 Jeden Tag gibt es zu viele Informationen und zu viele falsche. Die Frühpost filtert, prüft und macht neugierig. Ihr Grundsatz ist **Purismus**: einfach, ruhig, interessant. Sie ist kein weiterer Nachrichtenüberblick, sondern das Gegenmittel zur Informationsflut. Im Zweifel fällt etwas weg.
 
 1. **Filtern:** nur das Wichtigste, zuerst aus der Welt, dann aus Wien. Was fehlt, fehlt mit Absicht.
-2. **Prüfen:** Der Faktencheck ist das Markenzeichen. Hinter der Meldung steht ein Urteil, das man in einer Sekunde erfasst („Faktencheck: trifft nur halb zu“). Ein Tipp darauf öffnet Studien, Daten und Grafik in der App. Andere Meldungen führen zu einer Geschichte, einer Zahl oder einer Studie, die sie in neuem Licht zeigt.
+2. **Faktencheck:** Das ist das Markenzeichen und das eigene Produkt der Frühpost. Jede wichtige Meldung wird mit Forschung verknüpft, immer in derselben Form: Zeichen, „Faktencheck“ und Fachgebiet, darunter ein Aufhänger. Oben steht die Nachricht, dahinter das, was die Wissenschaft dazu weiß. Ein Tipp öffnet Studien, Daten und Grafik in der App.
 3. **Neugierig machen:** Kultur, die Lust aufs Hingehen macht, und zum Schluss etwas Kurioses, nach dem niemand gesucht hätte.
 
 Die Nachrichten lesen sich wie ein Ticker: ein Satz, eine Information. Kultur und Kurioses dürfen gemütlicher sein. Wer mehr will, tippt auf ↗.
@@ -22,9 +22,9 @@ Jede Rubrik trägt nur ihren Wiener Namen. Maßgeblich für Markup und Reihenfol
 
 | # | Rubrik | Inhalt |
 |---|---|---|
-| 1 | Das große Welttheater | News-Ticker: die 4–5 wichtigsten Meldungen aus Welt, Europa und Österreich, die wichtigste zuerst. Wirtschaft nur, wenn sie zu den wichtigsten zählt. Hinter mindestens drei Meldungen steht eine Vertiefung, darunter immer mindestens ein Faktencheck. |
-| 2 | Was in Wien so rennt | News-Ticker: 3–4 Meldungen, eine davon ein Tipp für heute mit Uhrzeit. Eine Vertiefung nur, wenn sie sich anbietet. |
-| 3 | Für Aug' und Ohr | 2 Tipps (Konzert, Kino, Theater, Ausstellung, Buch), nicht zweimal dieselbe Gattung. Samstags für das Wochenende, mit Tag, Uhrzeit, Ort. Hinter einem Tipp eine Vertiefung, wenn es dazu eine gute Studie, ein Buch oder eine Geschichte gibt. |
+| 1 | Das große Welttheater | News-Ticker: die 4–5 wichtigsten Meldungen aus Welt, Europa und Österreich, die wichtigste zuerst. Wirtschaft nur, wenn sie zu den wichtigsten zählt. Hinter mindestens drei Meldungen steht ein Faktencheck aus mindestens zwei Fachgebieten. |
+| 2 | Was in Wien so rennt | News-Ticker: 3–4 Meldungen, eine davon ein Tipp für heute mit Uhrzeit. Ein Faktencheck nur, wenn er sich anbietet. |
+| 3 | Für Aug' und Ohr | 2 Tipps (Konzert, Kino, Theater, Ausstellung, Buch), nicht zweimal dieselbe Gattung. Samstags für das Wochenende, mit Tag, Uhrzeit, Ort. Hinter einem Tipp ein Faktencheck Kultur, wenn es dazu gute Forschung gibt. |
 | 4 | Da schau her! | Das Fundstück, danach das Wiener Wort als Ausklang |
 
 Weitere Rubriken, Untertitel, Kurzüberblicke und Kennzahlen gibt es nicht.
@@ -41,9 +41,8 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 | Element | Maß |
 |---|---|
 | Begrüßung | „Guten Morgen.“ Sonst nichts. |
-| Meldung (Welt, Wien) | **Ein einziger Satz, höchstens 16 Wörter.** Wer, was und das eine Detail, das man zum Verstehen braucht. Alles Weitere steht hinter dem Link oder in der Vertiefung. |
-| Faktencheck | Eine Zeile direkt unter der Meldung: „Faktencheck: [Urteil]“. **Die Meldung nennt die geprüfte Behauptung und wer sie aufstellt**, damit klar ist, wofür das Urteil gilt. |
-| Andere Vertiefung | Eine Zeile direkt unter der Meldung: Art, Doppelpunkt, Aufhänger mit höchstens 6 Wörtern, der neugierig macht. Beispiel: „Geschichte: Als Irans Öl stillstand“. Je Meldung höchstens eine Vertiefung oder ein Faktencheck. |
+| Meldung (Welt, Wien) | **Ein einziger Satz, höchstens 16 Wörter.** Wer, was und das eine Detail, das man zum Verstehen braucht. Alles Weitere steht hinter dem Link oder im Faktencheck. |
+| Faktencheck | Zwei Zeilen direkt unter der Meldung, höchstens einer je Meldung. Zeile 1: „Faktencheck [Fachgebiet]“ mit Zeichen. Zeile 2: Aufhänger mit höchstens 6 Wörtern, der neugierig macht („Als Irans Öl stillstand“). Wird eine Behauptung geprüft, beginnt Zeile 2 mit dem Urteil, danach folgt die geprüfte Frage („**Umstritten:** Holt die Debatte Wähler zurück?“). |
 | Kultur | Titel, Ort. Dann **1 Satz, der Freude macht**: gemütlich, warm, ein schönes Detail. Hier darf sich die Sprache Zeit lassen. |
 | Fundstück | Schlagzeile (h3), die neugierig macht, + 3 kurze Sätze, höchstens 40 Wörter. Satz 1 ist das Erstaunliche selbst, danach das Wie oder Warum. |
 | Wiener Wort | Bedeutung in wenigen Worten + Beispielsatz, möglichst passend zum Tag. |
@@ -96,19 +95,15 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 9. **Kultur:** Dinge, an denen man sich freut. Lieber ein schönes kleines Konzert als ein beliebiger Großtermin.
 
 **Faktencheck**
-1. **Behauptung finden.** Mindestens eine, höchstens drei pro Ausgabe. Vorrang hat eine prüfbare Aussage, die heute in den Nachrichten steht: von Politikern, Konzernen, Verbänden oder als viel geteilte Falschmeldung. Gibt es keine, wird ein nachweislich verbreitetes Argument zu einer Meldung geprüft. Behauptungen werden nie selbst erfunden.
-2. **Prüfbar heißt:** Die Forschung oder amtliche Daten können sie beantworten. Meinungen, Prognosen und Absichten werden nicht geprüft.
-3. **Urteil aus dieser Skala, nichts anderes** (in Klammern die Klasse im Markup): Trifft zu (`ja`) · Trifft nur halb zu (`halb`) · Trifft nicht zu (`nein`) · Umstritten (`offen`) · Nicht belegt (`offen`). „Trifft nur halb zu“: Ein Teil stimmt, ein Teil nicht oder nur unter Bedingungen. „Umstritten“: Gute Studien widersprechen sich. „Nicht belegt“: Es fehlt passende Forschung. Das Urteil folgt aus den Belegen, nie aus einer Vermutung.
-4. **Belege:** zwei voneinander unabhängige, vorrangig begutachtete Studien. Bei Falschmeldungen die Primärquelle und ein Faktencheck-Team (APA, AFP, dpa, Correctiv, Mimikama). Nie eine Studie anhängen, die nicht genau zur Behauptung passt.
-5. **Fair bleiben:** Geprüft wird die Aussage, nicht die Person. Anführungszeichen nur bei wörtlichen Zitaten. Über die Woche verschiedene politische Lager und Themen prüfen.
-6. **Lieber einer, der sitzt, als drei halbe.** Jeder Faktencheck bekommt einen vollständigen Eintrag in der App (Abschnitt 8), nach Möglichkeit mit Grafik.
-
-**Andere Vertiefungen**
-1. **Arten, nichts anderes:** Geschichte (Vorgeschichte, gern wirtschaftshistorisch) · In Zahlen (Entwicklung mit Grafik) · Studie · Buch.
-2. **Probe:** Sieht man die Meldung danach anders? Eine bloße Zusatzinformation ist keine Vertiefung.
-3. **Abwechslung:** in jeder Ausgabe mindestens zwei verschiedene Arten. Bei Inflation, Arbeitslosigkeit, Wahlen oder Preisen bieten sich Zahlen an, bei Konflikten und Institutionen die Geschichte.
-4. **Belegt:** Studien, Bücher und Zahlen müssen echt, heute nachgeschlagen und verlinkt sein. Passt nichts wirklich, bleibt die Meldung ohne Vertiefung.
-5. **Reicht die Zeit nicht für alle,** gehen Faktencheck und pünktliches Erscheinen vor. Dann genügen ein Faktencheck und eine weitere Vertiefung.
+1. **Sechs Fachgebiete, nichts anderes** (in Klammern die Klasse im Markup): Geschichte (`geschichte`) · Ökonomie (`oekonomie`) · Politik (`politik`) · Gesellschaft (`gesellschaft`) · Natur (`natur`, auch Klima, Medizin, Technik) · Kultur (`kultur`, auch Sprache, Musik, Kunst). Das Fachgebiet richtet sich nach der Forschung, nicht nach der Meldung: Ein Faktencheck zu Iran kann Geschichte, Ökonomie oder Politik sein. Besonders gern Wirtschaftsgeschichte.
+2. **Immer Forschung.** Jeder Faktencheck beruht auf mindestens einer wissenschaftlichen Arbeit. Statistiken, Berichte und Grafiken kommen dazu, ersetzen sie aber nicht. Passt keine Forschung wirklich, bleibt die Meldung ohne Faktencheck.
+3. **Zwei Formen.** *Einordnen:* Forschung zeigt die Meldung in neuem Licht, durch Vorgeschichte, Entwicklung oder Erklärung. *Prüfen:* Forschung misst eine Behauptung und fällt ein Urteil. Wo eine prüfbare Behauptung in den Nachrichten steht, wird geprüft; mindestens eine Prüfung pro Ausgabe, wenn die Nachrichtenlage sie hergibt.
+4. **Probe:** Sieht man die Meldung danach anders? Eine bloße Zusatzinformation ist kein Faktencheck.
+5. **Behauptungen** stammen von Politikern, Konzernen, Verbänden, aus viel geteilten Falschmeldungen oder sind nachweislich verbreitete Argumente. Nie selbst erfinden. Die Meldung nennt die Behauptung und wer sie aufstellt. Meinungen, Prognosen und Absichten werden nicht geprüft.
+6. **Urteil aus dieser Skala, nur beim Prüfen:** Stimmt · Stimmt nur halb · Stimmt nicht · Umstritten · Nicht belegt. „Stimmt nur halb“: Ein Teil stimmt, ein Teil nicht oder nur unter Bedingungen. „Umstritten“: Gute Studien widersprechen sich. „Nicht belegt“: Es fehlt passende Forschung. Das Urteil beantwortet die Frage, die danach steht, und folgt aus den Belegen, nie aus einer Vermutung.
+7. **Belege beim Prüfen:** zwei voneinander unabhängige, vorrangig begutachtete Studien. Bei Falschmeldungen die Primärquelle und ein Faktencheck-Team (APA, AFP, dpa, Correctiv, Mimikama); hier genügen diese statt der Studien. Nie eine Arbeit anhängen, die nicht genau passt.
+8. **Fair bleiben:** Geprüft wird die Aussage, nicht die Person. Anführungszeichen nur bei wörtlichen Zitaten. Über die Woche verschiedene politische Lager, Themen und Fachgebiete.
+9. **Lieber zwei, die sitzen, als fünf halbe.** Wird die Zeit knapp, geht pünktliches Erscheinen vor, dann genügen zwei Faktenchecks.
 
 **Fundstück („Da schau her!“)**
 1. **Probe:** Würde man es heute jemandem weitererzählen? Wenn nicht, weitersuchen. Mindestens drei Kandidaten vergleichen, den überraschendsten nehmen.
@@ -133,8 +128,7 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 - Vorlagen exakt übernehmen, nur Inhalte, Nummer und Datum ändern. Stylesheet, Logo und Skript nur einbinden, nie verändern.
 - `<body class="pur">`. Rubrik: `<section class="sec"><h2>Name</h2>…</section>`. Keine Untertitel, Bänder, Kästen oder Symbole.
 - Jede Meldung endet mit `<a class="more" href="URL" target="_blank" rel="noopener" aria-label="Zum Artikel">↗</a>`. Bei fremdsprachigen Artikeln: `↗ <span class="lang">EN</span>` (ES, FR …).
-- Faktencheck, am Ende des `<li>` nach dem Artikellink: `<a class="fc offen" href="../#forschung/NR-stichwort" target="_top">Faktencheck: umstritten</a>`. Die Klasse passt zum Urteil (Abschnitt 5), der Teil nach dem Schrägstrich ist die `id` des Eintrags in `data/forschung.json`.
-- Andere Vertiefung an derselben Stelle: `<a class="tief" href="../#forschung/NR-stichwort" target="_top">Geschichte: Als Irans Öl stillstand</a>`. Der Pfeil kommt automatisch. Bei Kulturtipps am Ende der Zelle, vor `</td>`.
+- Faktencheck, am Ende des `<li>` nach dem Artikellink, bei Kulturtipps vor `</td>`: `<a class="fc fz geschichte" href="../#forschung/NR-stichwort" target="_top"><b>Faktencheck Geschichte</b><span>Als Irans Öl stillstand</span></a>`. Mit Urteil: `<span><strong>Umstritten:</strong> Holt die Debatte Wähler zurück?</span>`. Zeichen und Pfeil kommen automatisch über die Klasse des Fachgebiets. Der Teil nach dem Schrägstrich ist die `id` des Eintrags in `data/forschung.json`.
 - Schluss: `<h3>Schlagzeile</h3><p>Fundstück</p><p><b>Das Wiener Wort: das Packerl.</b> Text</p>`.
 - Keine eigenen Farben, keine Kursive, keine zusätzlichen Kästen.
 - Fuß: Link „Quellen dieser Ausgabe“ wie in der Vorlage, dazu „Einen schönen [Wochentag]. Bis morgen um sieben.“ Freitag und Samstag „Bis morgen um acht.“, Sonntag „Bis Montag um sieben.“
@@ -145,14 +139,14 @@ Neue Einträge an den Anfang der Arrays. JSON mit Python laden und speichern (en
 
 - `data/ausgaben.json`: `{"d":"JJJJ-MM-TT","nr":"X","t":"kurze Schlagzeile zur wichtigsten Weltmeldung","s":"Stichworte · getrennt","fund":"Fundstück in Stichworten","f":"ausgaben/JJJJ-MM-TT.html"}`
 - `data/quellen.json`, je Quelle: `{"d","nr","rub":"Rubrikname","m":"Meldung in Stichworten","med":"Medium","tit":"Titel","u":"URL","typ":"Primär|Agentur|Presse|Sekundär","spr":"de|en|es|fr"}`
-- `data/forschung.json`, genau ein Eintrag je Faktencheck und je Vertiefung der Ausgabe, Faktenchecks zuerst: `{"d","nr","id":"NR-stichwort","rub":"Faktencheck","thema","behauptung":"die geprüfte Behauptung als kurzer Aussagesatz","urteil":"wie in der Ausgabe","frage":"Frage dahinter","kurz":"Antwort der Forschung in einem Satz","daten":{…},"grenzen":"was wir nicht wissen, 1–2 Sätze","befund":"3–5 Sätze Forschungsstand mit Methode","bezug":"1 Satz: was das für die heutige Nachricht heißt","lit":[{"a","j","t","z","u","kern":"Kernergebnis dieser Arbeit in einem Satz"}]}`
-  - Für andere Vertiefungen: `rub` ist die Art („Geschichte“, „In Zahlen“, „Studie“, „Buch“), `frage` ist der Aufhänger wie in der Ausgabe, `behauptung` und `urteil` entfallen, `grenzen` nur bei offenen Fragen. Eine gute Quelle in `lit` genügt; Bücher aus seriösen Verlagen, Hochschulschriften und amtliche Stellen sind erlaubt.
-  - `id`: nur Kleinbuchstaben, Ziffern und Bindestrich, etwa `14-mindestlohn`, nie doppelt. „Trifft“ und „Umstritten“ in `urteil` groß.
+- `data/forschung.json`, genau ein Eintrag je Faktencheck der Ausgabe: `{"d","nr","id":"NR-stichwort","rub":"Faktencheck Geschichte","kat":"geschichte","thema","behauptung":"die geprüfte Behauptung als kurzer Aussagesatz","urteil":"wie in der Ausgabe","frage":"Frage dahinter","kurz":"Antwort der Forschung in einem Satz","daten":{…},"grenzen":"was wir nicht wissen, 1–2 Sätze","befund":"3–5 Sätze Forschungsstand mit Methode","bezug":"1 Satz: was das für die heutige Nachricht heißt","lit":[{"a","j","t","z","u","kern":"Kernergebnis dieser Arbeit in einem Satz"}]}`
+  - Beim Einordnen ist `frage` der Aufhänger wie in der Ausgabe; `behauptung` und `urteil` entfallen, `grenzen` nur bei offenen Fragen.
+  - `id`: nur Kleinbuchstaben, Ziffern und Bindestrich, etwa `14-mindestlohn`, nie doppelt. `kat` ist die Klasse des Fachgebiets.
   - **Grafik (`daten`)**, wann immer es passende echte Zahlen gibt: `{"typ":"verlauf|balken","titel":"Aussage der Grafik als Satz","unter":"was gezeigt wird, mit Einheit","einheit":"Prozent","punkte":[{"l":"2010","v":15.5}],"hinweis":"was die Grafik nicht beweist","quelle":"Name","u":"URL"}`. `verlauf` für Zeitreihen, `balken` für den Vergleich von 2–8 Kategorien. Nur positive Werte, eine Einheit, gleiche Abstände auf der Zeitachse oder ein Hinweis darauf.
   - Jeder Wert stammt aus der verlinkten, heute abgerufenen Quelle: Studie, Statistikamt, Ministerium, OECD, Eurostat, Our World in Data. Nichts schätzen, ablesen oder ergänzen. Gibt es keine passenden Zahlen, entfällt `daten`. Eine Zierde ohne Bezug zur Behauptung ist schlechter als keine Grafik.
-  - Beim Faktencheck 2–3 Arbeiten, möglichst eine aus den letzten fünf Jahren. Widerspruch und Grenzen gehören in den Befund.
+  - Beim Prüfen 2–3 Arbeiten, beim Einordnen mindestens eine; möglichst eine aus den letzten fünf Jahren. Widerspruch und Grenzen gehören in den Befund.
   - Wo es passt, eine wirtschafts- oder politikhistorische Arbeit (EHR, JEH, EREH, Explorations).
-  - Beim Faktencheck nur begutachtete Zeitschriften, NBER/CEPR, Notenbanken, OECD, IWF. Jede Arbeit per Suche verifiziert. Lieber zwei echte als drei mit einer erfundenen.
+  - Beim Prüfen nur begutachtete Zeitschriften, NBER/CEPR, Notenbanken, OECD, IWF. Beim Einordnen auch wissenschaftliche Bücher und Hochschulschriften. Jede Arbeit per Suche verifiziert. Lieber zwei echte als drei mit einer erfundenen.
 
 ## 9. Ablauf
 
@@ -162,6 +156,6 @@ Neue Einträge an den Anfang der Arrays. JSON mit Python laden und speichern (en
 4. Jede Rubrik aktuell recherchieren. Mit Faktencheck und Fundstück beginnen, sie brauchen die meiste Sorgfalt.
 5. Ausgabe nach Vorlage schreiben, Formatvorgabe (Abschnitt 3) Element für Element einhalten.
 6. **Erst streichen, dann Lektorat (Pflicht).** Die Ausgabe durch Streichen ganzer Meldungen auf Länge bringen. Danach die Fließtexte an einen Subagenten geben (Agent-Werkzeug, general-purpose) mit dem Auftrag: „Du bist Schlussredakteur der NZZ. Lies jede Meldung zuerst als Ganzes, wie ein Leser ohne Vorwissen. Ist jede Meldung sofort verständlich? Passt jedes Verb zu seinem Objekt? Folgt jede These aus dem Text davor? Wo nicht, formuliere die ganze Meldung neu. Prüfe danach gegen die Abschnitte 3 und 4 von REDAKTION.md (Text beigefügt). Fakten, Zahlen, Namen nicht verändern. Fehlt ein Zusammenhang, erfinde ihn nicht, sondern melde ‚Lücke: …‘. Gib jede Änderung als Original → Neu zurück.“ Änderungen übernehmen, Lücken aus der Quelle schließen. **Nach dem Lektorat wird nicht mehr gekürzt.** Jede Meldung, die danach noch geändert wird, geht ein zweites Mal an den Lektor.
-7. Schlusskontrolle: Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens ein Faktencheck? Kultur je 1 warmer Satz? Folgt das Urteil im Faktencheck aus den verlinkten Studien? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung vor jedem Urteil die geprüfte Behauptung? Führt jeder Link zu Faktencheck oder Vertiefung zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen?
+7. Schlusskontrolle: Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Faktenchecks aus zwei Fachgebieten, jeder mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil im Faktencheck aus den verlinkten Studien? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jeder Faktencheck-Link zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen?
 8. Daten ergänzen, committen („Frühpost Nr. X“), nach main pushen.
 9. Kurze Benachrichtigung: „Die Frühpost ist da: [Titel]“ mit https://drwkisling.github.io/fruehpost/
