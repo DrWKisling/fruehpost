@@ -22,10 +22,12 @@ Jede Rubrik trägt nur ihren Wiener Namen. Maßgeblich für Markup und Reihenfol
 
 | # | Rubrik | Inhalt |
 |---|---|---|
-| 1 | Das große Welttheater | News-Ticker: die 4–5 wichtigsten Meldungen aus Welt, Europa und Österreich, die wichtigste zuerst. Wirtschaft nur, wenn sie zu den wichtigsten zählt. Hinter mindestens drei Meldungen steht eine Forschungszeile, zusammen aus mindestens zwei Fachgebieten. |
-| 2 | Was in Wien so rennt | News-Ticker: 3–4 Meldungen, eine davon ein Tipp für heute mit Uhrzeit. Eine Forschungszeile nur, wenn sie sich anbietet. |
-| 3 | Für Aug' und Ohr | 2 Tipps (Konzert, Kino, Theater, Ausstellung, Buch), nicht zweimal dieselbe Gattung. Samstags für das Wochenende, mit Tag, Uhrzeit, Ort. Hinter einem Tipp eine Forschungszeile Kultur, wenn es dazu gute Forschung gibt. |
-| 4 | Da schau her! | Das Fundstück, danach das Wiener Wort als Ausklang |
+| 1 | Das große Welttheater | News-Ticker: die 4 wichtigsten Meldungen aus Welt, Europa und Österreich, die wichtigste zuerst. Wirtschaft nur, wenn sie zu den wichtigsten zählt. Hinter mindestens drei Meldungen steht eine Forschungszeile, zusammen aus mindestens zwei Fachgebieten. |
+| 2 | Was in Wien so rennt | News-Ticker: 3 Meldungen, eine davon ein Tipp für heute mit Uhrzeit. Eine Forschungszeile nur, wenn sie sich anbietet. |
+| 3 | Für Aug' und Ohr | 3 Tipps (Konzert, Kino, Theater, Ausstellung, Buch) aus mindestens zwei Gattungen, mindestens einer für heute. Samstags für das Wochenende, mit Tag, Uhrzeit, Ort. Hinter einem Tipp eine Forschungszeile Kultur, wenn es dazu gute Forschung gibt. |
+| 4 | Da schau her! | 2 kurze Stücke: das Fundstück, danach das Wiener Wort als Ausklang |
+
+**Die Rubriken sind ausgewogen: 4 · 3 · 3 · 2.** Diese Zahlen gelten jeden Tag, auch sonntags. Keine Rubrik besteht aus nur einem Beitrag. Fehlt etwas, wird weitergesucht, nie aufgefüllt mit Unbelegtem.
 
 Weitere Rubriken, Untertitel, Kurzüberblicke und Kennzahlen gibt es nicht.
 
@@ -46,7 +48,7 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 | Kultur | Titel, Ort. Dann **1 Satz, der Freude macht**: gemütlich, warm, ein schönes Detail. Hier darf sich die Sprache Zeit lassen. |
 | Fundstück | Schlagzeile (h3), die neugierig macht, + 3 kurze Sätze, höchstens 40 Wörter. Satz 1 ist das Erstaunliche selbst, danach das Wie oder Warum. |
 | Wiener Wort | Bedeutung in wenigen Worten + Beispielsatz, möglichst passend zum Tag. |
-| Länge gesamt | Mo–Sa rund 230, höchstens 260 Wörter. Sonntag höchstens 320. Gezählt wird der Fließtext ohne Kopf, Rubrikentitel und Fuß. Wird es länger, ganze Meldungen streichen, nie Sätze pressen. Reihenfolge: fünfte Weltmeldung, vierte Wien-Meldung, zweiter Kulturtipp. Forschungszeilen und Fundstück werden nie gestrichen. |
+| Länge gesamt | Mo–Sa rund 250, höchstens 280 Wörter. Sonntag höchstens 340. Gezählt wird der Fließtext ohne Kopf, Rubrikentitel und Fuß. Wird es länger, eine Meldung durch eine kürzere ersetzen. Die Anzahl je Rubrik, Forschungszeilen und Fundstück bleiben, nie Sätze pressen. |
 
 ## 4. Sprache
 
@@ -169,7 +171,7 @@ Neue Einträge an den Anfang der Arrays, die eines Tages in der Reihenfolge der 
 3. Die letzten drei Ausgaben lesen.
 4. Jede Rubrik aktuell recherchieren. Mit Forschungszeilen und Fundstück beginnen, sie brauchen die meiste Sorgfalt.
 5. Ausgabe nach Vorlage schreiben, Formatvorgabe (Abschnitt 3) Element für Element einhalten.
-6. **Erst streichen, dann Lektorat (Pflicht).** Die Ausgabe durch Streichen ganzer Meldungen auf Länge bringen. Danach die Fließtexte an einen Subagenten geben (Agent-Werkzeug, general-purpose) mit dem Auftrag: „Du bist Schlussredakteur der NZZ. Lies jede Meldung zuerst als Ganzes, wie ein Leser ohne Vorwissen. Ist jede Meldung sofort verständlich? Passt jedes Verb zu seinem Objekt? Folgt jede These aus dem Text davor? Wo nicht, formuliere die ganze Meldung neu. Prüfe danach gegen die Abschnitte 3 und 4 von REDAKTION.md (Text beigefügt). Fakten, Zahlen, Namen nicht verändern. Fehlt ein Zusammenhang, erfinde ihn nicht, sondern melde ‚Lücke: …‘. Gib jede Änderung als Original → Neu zurück.“ Änderungen übernehmen, Lücken aus der Quelle schließen. **Nach dem Lektorat wird nicht mehr gekürzt.** Jede Meldung, die danach noch geändert wird, geht ein zweites Mal an den Lektor.
-7. Schlusskontrolle: „Heute vor 100 Jahren“: Datum auf der Titelseite geprüft, Meldung wirklich in der verlinkten Ausgabe gelesen? Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Forschungszeilen aus zwei Fachgebieten, jede mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil in der Forschungszeile aus den verlinkten Studien? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jede Forschungszeile zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen?
+6. **Erst Länge, dann Lektorat (Pflicht).** Die Ausgabe durch kürzere Meldungen auf Länge bringen, die Anzahl je Rubrik bleibt. Danach die Fließtexte an einen Subagenten geben (Agent-Werkzeug, general-purpose) mit dem Auftrag: „Du bist Schlussredakteur der NZZ. Lies jede Meldung zuerst als Ganzes, wie ein Leser ohne Vorwissen. Ist jede Meldung sofort verständlich? Passt jedes Verb zu seinem Objekt? Folgt jede These aus dem Text davor? Wo nicht, formuliere die ganze Meldung neu. Prüfe danach gegen die Abschnitte 3 und 4 von REDAKTION.md (Text beigefügt). Fakten, Zahlen, Namen nicht verändern. Fehlt ein Zusammenhang, erfinde ihn nicht, sondern melde ‚Lücke: …‘. Gib jede Änderung als Original → Neu zurück.“ Änderungen übernehmen, Lücken aus der Quelle schließen. **Nach dem Lektorat wird nicht mehr gekürzt.** Jede Meldung, die danach noch geändert wird, geht ein zweites Mal an den Lektor.
+7. Schlusskontrolle: Rubriken ausgewogen (4 · 3 · 3 · 2)? „Heute vor 100 Jahren“: Datum auf der Titelseite geprüft, Meldung wirklich in der verlinkten Ausgabe gelesen? Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Forschungszeilen aus zwei Fachgebieten, jede mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil in der Forschungszeile aus den verlinkten Studien? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jede Forschungszeile zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen?
 8. Daten ergänzen, committen („Frühpost Nr. X“), nach main pushen.
 9. Kurze Benachrichtigung: „Die Frühpost ist da: [Titel]“ mit https://drwkisling.github.io/fruehpost/
