@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Frühpost">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#fbfaf8">
+<meta name="theme-color" content="#fefefe">
 <link rel="stylesheet" href="ausgaben/zeichen.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png?v=3">
@@ -18,9 +18,9 @@
 /* VOICE: die Frühpost als Gegenstand – ruhig, klassisch, ein Ding zum Aufschlagen
    IDEA: eine kleine Wiener Zeitung mit drei Registern: Ausgabe, Faktencheck, Quellen
    PICTURE: die heutige Ausgabe füllt den Bildschirm; oben eine schmale Kopfleiste mit Logo, unten drei Reiter
-   COLOUR and TYPE: Perlweiß, Tinte, ein dunkles Rot für Titel und Zeichen · Cormorant, Source Serif
+   COLOUR and TYPE: Fast reines Weiß, Tinte, ein dunkles Rot für Titel und Zeichen · Cormorant, Source Serif
    LAYOUT: Vollbild-App, feste Reiterleiste unten, Inhalte scrollen darüber */
-:root{color-scheme:light;--bg:#fbfaf8;--ink:#2a2726;--rule:#e4e0db;--cu:#8a1c2c;--card:#f4f1ed}
+:root{color-scheme:light;--bg:#fefefe;--ink:#2a2726;--rule:#e4e0db;--cu:#8a1c2c;--card:#f6f5f4}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow:hidden}
@@ -87,10 +87,10 @@ nav button .neu{position:relative;top:-1px}
 .chk{padding:28px 0 36px}
 .chk .lab{display:flex;align-items:center;gap:10px;margin-bottom:8px;font:14px/1.5 "Source Serif 4",Georgia,serif;color:var(--cu)}
 .chk .q{font:600 21px/1.25 "Cormorant Garamond",serif;margin:4px 0 8px}
-.chk .lab::before{width:20px;height:20px}
+.chk .lab::before{width:34px;height:34px}
 .kat{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 8px}
 .kat button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0;font:14px "Source Serif 4",Georgia,serif;color:var(--ink)}
-.kat button::before{width:18px;height:18px;color:var(--cu)}
+.kat button::before{width:28px;height:28px;color:var(--cu)}
 .kat button[aria-pressed=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
 .chk .urt{font-weight:600;font-size:18px;color:var(--cu);margin:0 0 10px}
 .chk .mehr summary{cursor:pointer;font:14px "Source Serif 4",Georgia,serif;padding:10px 0}
@@ -185,7 +185,7 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
 
 const open=i=>{cur=i;markSeen(i.f);$('frame').src=i.f+'?'+bust;$('rTitle').textContent=day(i.d)+' · Nr. '+i.nr;$('list').hidden=true;$('reader').hidden=false};
 $('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent='Nr. '+cur.nr+' · '+min+' Min.';
-  for(const a of $('frame').contentDocument.querySelectorAll('a[href*="#forschung"],a[href$="#quellen"]'))a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();goTo(a.getAttribute('href').split('#')[1])})}catch(e){}});
+  for(const a of $('frame').contentDocument.querySelectorAll('a[href*="#forschung"],a[href$="#ausgaben"],a[href$="#quellen"]'))a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();goTo(a.getAttribute('href').split('#')[1])})}catch(e){}});
 $('toList').addEventListener('click',()=>{$('reader').hidden=true;$('list').hidden=false});
 $('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;const data={title:'Wiener Frühpost · Nr. '+cur.nr,text:cur.t,url};
   try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e&&e.name==='AbortError')return}
@@ -278,9 +278,9 @@ if(!standalone&&/iPhone|iPad/.test(navigator.userAgent))$('inst').hidden=false;
 const goTo=t=>{const [v,id]=String(t).split('/');
   if(v==='forschung'){const p=id&&PAP.find(x=>x.id===id);heftNr=p?p.nr:(cur&&!$('reader').hidden?cur.nr:null);mode='heute';drawPapers();show('v-forschung');if(p)history.replaceState(null,'','#forschung/'+id);
     const k=p&&$('fc-'+id);if(k){k.scrollIntoView({block:'start'});k.focus({preventScroll:true})}else $('v-forschung').scrollTop=0}
-  else if(v==='quellen'){$('sq').value='';$('styp').value='';drawSources(cur&&cur.nr);show('v-quellen')}else if(v==='post'){show('v-post')}};
+  else if(v==='quellen'){$('sq').value='';$('styp').value='';drawSources(cur&&cur.nr);show('v-quellen')}else if(v==='ausgaben'){$('reader').hidden=true;$('list').hidden=false;show('v-post');$('v-post').scrollTop=0}else if(v==='post'){show('v-post')}};
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const t=e.data&&e.data.fruehpost;if(t)goTo(t)});
-window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^(forschung|quellen)(\/|$)/.test(h)&&!(h==='forschung'&&!$('v-forschung').hidden))goTo(h)});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^(forschung|quellen|ausgaben)(\/|$)/.test(h)&&!(h==='forschung'&&!$('v-forschung').hidden))goTo(h)});
 let last=0;
 const refresh=async(manual)=>{
   bust='v='+Date.now();last=Date.now();
@@ -319,7 +319,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted)revive()});
   last=Date.now();
   [ISS,PAP,SRC]=await Promise.all([get('data/ausgaben.json'),get('data/forschung.json'),get('data/quellen.json')]);
   drawIssues();drawPapers();drawSources();
-  const h=location.hash.slice(1);if(/^(forschung|quellen)(\/|$)/.test(h))goTo(h);
+  const h=location.hash.slice(1);if(/^(forschung|quellen|ausgaben)(\/|$)/.test(h))goTo(h);
 })();
 
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js?v=5').then(r=>r.update()).catch(()=>{})}catch(e){}}

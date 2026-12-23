@@ -130,9 +130,9 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 - Jede Meldung endet mit `<a class="more" href="URL" target="_blank" rel="noopener" aria-label="Zum Artikel">↗</a>`. Keine Sprachkürzel.
 - Faktencheck, am Ende des `<li>` nach dem Artikellink, bei Kulturtipps vor `</td>`: `<a class="fc fz geschichte" href="../#forschung/NR-stichwort" target="_top"><b>Faktencheck Geschichte</b><span>Als Irans Öl stillstand</span></a>`. Mit Urteil: `<span><strong>Umstritten:</strong> Holt die Debatte Wähler zurück?</span>`. Das Zeichen kommt automatisch über die Klasse des Fachgebiets. Der Teil nach dem Schrägstrich ist die `id` des Eintrags in `data/forschung.json`.
 - Schluss: `<h3>Schlagzeile</h3><p>Fundstück</p><p><b>Das Wiener Wort: das Packerl.</b> Text</p>`.
-- **Unaufgeregt.** Wer aufwacht, will Ruhe: perlweißer Hintergrund, dunkles Rot nur für Rubriktitel, Zeichen und Links, zwei Schriften, viel Weißraum. Keine weiteren Farben, Linien, Kästen, Kursive, Symbole oder Emojis. Das gilt für Newsletter und App.
-- Kopf: Logo, Name, darunter „Wochentag, Datum · Nr. X“.
-- Fuß: Link „Quellen dieser Ausgabe“ wie in der Vorlage, dazu „Einen schönen [Wochentag]. Bis morgen um sieben.“ Freitag und Samstag „Bis morgen um acht.“, Sonntag „Bis Montag um sieben.“
+- **Unaufgeregt.** Wer aufwacht, will Ruhe: fast reines Weiß, dunkles Rot nur für Rubriktitel, Zeichen und Links, zwei Schriften, viel Weißraum. Zeitungscharme geben der Kopf und die feine Linie über jeder Rubrik, beides kommt aus Vorlage und Stylesheet. Keine weiteren Farben, Linien, Kästen, Kursive, Symbole oder Emojis. Das gilt für Newsletter und App.
+- Zeitungskopf wie in der Vorlage: Logo, Name, „Über Wien & Welt“, Doppellinie, Zeile mit Nummer, Wochentag und Datum, Wien, darunter die Links „Frühere Ausgaben“, „Faktencheck“, „Quellen“.
+- Fuß: „Einen schönen [Wochentag]. Bis morgen um sieben.“ Freitag und Samstag „Bis morgen um acht.“, Sonntag „Bis Montag um sieben.“
 
 ## 8. Daten
 

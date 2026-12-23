@@ -1,7 +1,7 @@
 @import url("zeichen.css");
 /* Wiener Frühpost – gemeinsames Stylesheet aller Ausgaben.
    Eine Änderung hier gilt sofort für jede Ausgabe. */
-:root{color-scheme:light;--bg:#fbfaf8;--ink:#2a2726;--rule:#e4e0db;--rust:#8a1c2c;--card:#f4f1ed}
+:root{color-scheme:light;--bg:#fefefe;--ink:#2a2726;--rule:#e4e0db;--rust:#8a1c2c;--card:#f6f5f4}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 a{color:inherit;text-decoration:none}
@@ -83,15 +83,18 @@ ul.items li:first-child::before{top:12px}
 
 .more .lang{font:11px/1 "Source Serif 4",Georgia,serif;letter-spacing:.06em;vertical-align:1px;opacity:.75}
 
-/* Ruhige Gestaltung ab Nr. 14 (body.pur): perlweiß, ein Rot, viel Luft, sonst nichts */
+/* Ruhige Gestaltung ab Nr. 14 (body.pur): fast reines Weiß, ein Rot, Zeitungskopf, feine Linien zwischen den Sparten */
 .pur{line-height:1.65}
 .pur .wrap{max-width:600px;padding:0 max(7vw,24px)}
-.pur .mast{padding:clamp(44px,10vw,72px) 0 0}
-.pur .mast .logo{width:40px;height:42px;margin-bottom:12px}
-.pur .mast h1{font-size:clamp(32px,8vw,42px)}
-.pur .mast .dateline{display:block;margin:10px 0 0;padding:0;border:0;text-transform:none;font-size:14px}
-.pur .greet{margin:clamp(40px,10vw,60px) 0 0;font-size:inherit}
-.pur .sec{padding:clamp(44px,11vw,64px) 0 0}
+.pur .mast{padding:clamp(28px,7vw,48px) 0 0}
+.pur .mast .logo{width:44px;height:46px;margin-bottom:8px}
+.pur .mast h1{font-size:clamp(38px,10.5vw,54px)}
+.pur .mast .dateline{padding:8px 0;border-bottom:1px solid var(--ink);text-transform:none;font-size:14px;white-space:nowrap}
+.pur .mast .links{display:flex;justify-content:space-between;gap:8px;font-size:14px;line-height:1.4;white-space:nowrap}
+.pur .mast .links a{display:flex;align-items:center;min-height:44px;color:var(--rust)}
+.pur .mast .links a:hover,.pur .mast .links a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.pur .greet{margin:clamp(18px,5vw,28px) 0 clamp(24px,6vw,36px);font-size:inherit}
+.pur .sec{margin:0 0 clamp(30px,8vw,44px);padding:18px 0 0;border-top:1px solid var(--ink)}
 .pur h2{font:600 26px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--rust);margin:0 0 16px}
 .pur h3{font-size:21px}
 .pur ul.items li{padding:0 0 22px;border:0}
@@ -102,14 +105,14 @@ ul.items li:first-child::before{top:12px}
 .pur .cal td{padding:0 0 20px}
 .pur .cal td:first-child{font-size:14px}
 .pur .fact{padding:0}
-.pur .foot{padding:clamp(56px,13vw,80px) 0 64px}
+.pur .foot{padding:22px 0 64px;border-top:3px double var(--ink)}
 .pur .foot .rule{display:none}
 .pur .foot .tw{font-size:14px}
 .pur .foot a{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
 
 /* Faktencheck: Zeichen und Fachgebiet, darunter Aufhänger oder Urteil */
-.fc{display:grid;grid-template-columns:20px 1fr;column-gap:12px;width:fit-content;margin:8px 0 0;padding:4px 0;line-height:1.4;font-size:16px}
-.fc::before{width:20px;height:20px;margin-top:1px;grid-row:1/3;color:var(--rust)}
+.fc{display:grid;grid-template-columns:32px 1fr;column-gap:12px;width:fit-content;margin:8px 0 0;padding:4px 0;line-height:1.4;font-size:16px}
+.fc::before{width:32px;height:32px;margin-top:5px;grid-row:1/3;color:var(--rust)}
 .fc b{font:400 14px/1.6 "Source Serif 4",Georgia,serif;color:var(--rust)}
 .fc strong{font-weight:600}
 .fc:hover span,.fc:focus-visible span{text-decoration:underline;text-decoration-color:var(--rust);text-underline-offset:4px}
