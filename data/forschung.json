@@ -12,18 +12,14 @@
    "u": "https://orf.at/stories/3451746"
   },
   "frage": "Was Exportsperren die Lieferanten kosten",
-  "kurz": "Nach früheren US-Exportsperren gegen chinesische Firmen verloren die betroffenen US-Lieferanten rund 130 Milliarden Dollar an Börsenwert.",
-  "befund": "Matteo Crosignani und Kollegen von der Federal Reserve Bank of New York untersuchen US-Firmen, die an chinesische Kunden auf der Exportkontrollliste lieferten. Die Lieferanten brachen die Geschäfte ab, oft auch mit chinesischen Kunden, die gar nicht betroffen waren. Neue Abnehmer im Inland oder in verbündeten Ländern fanden sie nicht. Ihr Börsenwert sank um rund 130 Milliarden Dollar, auch Gewinne und Beschäftigung gingen zurück.",
-  "grenzen": "Die Studie misst die Kosten für die Lieferanten, nicht, ob die Sperren Chinas Technik tatsächlich bremsen.",
-  "bezug": "Das neue Paket drängt auch Verbündete zu Beschränkungen. Firmen wie ASML könnten deshalb ähnliche Folgen spüren, JPMorgan schätzt für 2028 rund 10 Prozent weniger Umsatz.",
+  "text": "Als US-Firmen chinesische Kunden auf der Sperrliste nicht mehr beliefern durften, verloren sie rund 130 Milliarden Dollar an Börsenwert. Neue Abnehmer fanden sie nicht. Ob die Sperren Chinas Technik tatsächlich bremsen, hat die Studie nicht untersucht.",
   "lit": [
    {
     "a": "Matteo Crosignani, Lina Han, Marco Macchiavelli, André F. Silva",
     "j": 2024,
     "t": "Securing Technological Leadership? The Cost of Export Controls on Firms",
     "z": "Federal Reserve Bank of New York Staff Reports, Nr. 1096",
-    "u": "https://www.newyorkfed.org/research/staff_reports/sr1096",
-    "kern": "Exportsperren kosteten betroffene US-Lieferanten rund 130 Milliarden Dollar Börsenwert, ohne dass sie neue Kunden fanden."
+    "u": "https://www.newyorkfed.org/research/staff_reports/sr1096"
    }
   ]
  },
@@ -40,7 +36,7 @@
    "u": "https://www.nau.ch/news/amerika/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-67218580"
   },
   "frage": "Wie Raketenstarts billiger wurden",
-  "kurz": "Ein Kilo in die erdnahe Umlaufbahn kostete mit dem Space Shuttle rund zwanzigmal so viel wie mit der Falcon 9.",
+  "text": "Ein Kilo Fracht in die Umlaufbahn kostete mit der Falcon 9 nur noch rund ein Zwanzigstel dessen, was das Space Shuttle verlangte. Der Hauptgrund war der Wettbewerb privater Anbieter. Ob wiederverwendbare Raketen die Kosten weiter senken, war 2018 noch offen.",
   "daten": {
    "typ": "balken",
    "titel": "Kommerzielle Raketen bringen Kilos am billigsten ins All",
@@ -68,17 +64,13 @@
    "quelle": "Jones (2018), Tabelle A1",
    "u": "https://ntrs.nasa.gov/citations/20200001093"
   },
-  "befund": "Harry Jones vom NASA Ames Research Center vergleicht die Kosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Das Space Shuttle brauchte rund 54.500 Dollar je Kilo, die Falcon 9 von SpaceX laut Listenpreis etwa 2.720 Dollar. Den Rückgang um das Zwanzigfache führt Jones vor allem auf das kommerzielle Modell zurück: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Wiederverwendung habe die Kosten bis dahin nicht gesenkt.",
-  "grenzen": "Die Studie stammt aus dem Jahr 2018, bevor Raketenstufen routinemäßig wiederverwendet wurden. Ob ganz wiederverwendbare Raketen die Kosten weiter senken, ist offen.",
-  "bezug": "Starship soll als erste Rakete vollständig wiederverwendbar sein. Ob das Starts noch einmal deutlich billiger macht, muss sich erst zeigen.",
   "lit": [
    {
     "a": "Harry W. Jones",
     "j": 2018,
     "t": "The Recent Large Reduction in Space Launch Cost",
     "z": "48th International Conference on Environmental Systems (ICES), Albuquerque",
-    "u": "https://ntrs.nasa.gov/citations/20200001093",
-    "kern": "Kommerzielle Raketen senkten die Kosten in die erdnahe Umlaufbahn gegenüber dem Space Shuttle um etwa das Zwanzigfache."
+    "u": "https://ntrs.nasa.gov/citations/20200001093"
    }
   ]
  },
@@ -95,25 +87,21 @@
    "u": "https://www.derstandard.at/story/3000000355667/clint-eastwood-im-alter-von-96-jahren-gestorben"
   },
   "frage": "Der Western, der aus Italien kam",
-  "kurz": "Berühmt wurde Eastwood mit Sergio Leones billig gedrehtem Italowestern von 1964, der eine Welle von mehreren hundert Filmen auslöste.",
-  "befund": "Hugh Maloney zeigt in seiner Dissertation über Ennio Morricone, warum Italiens Filmindustrie Anfang der 1960er-Jahre zum Western griff. Das Genre der Sandalenfilme lief aus, das Fernsehen leerte die Kinos, und die deutschen Winnetou-Filme nach Karl May bewiesen, dass das Publikum Western sehen wollte. Leones „Per un pugno di dollari“ brachte mit kleinem Budget riesige Gewinne und löste eine Welle von mehreren hundert Filmen aus. Christopher Frayling zeichnet in seiner Studie nach, wie Europäer den amerikanischen Mythos von Karl May bis Leone neu erzählten.",
-  "bezug": "Der Mann, der später als Inbegriff des amerikanischen Westens galt, wurde mit einem europäischen Blick auf diesen Westen zum Star.",
+  "text": "Berühmt wurde Eastwood durch Sergio Leones billig gedrehten Italowestern von 1964. Der Film löste in Italien eine Welle von mehreren hundert Western aus. Den Boden dafür bereiteten auch die deutschen Winnetou-Filme.",
   "lit": [
    {
     "a": "Hugh Benjamin Jacob Maloney",
     "j": 2024,
     "t": "Ennio Morricone's Film Music in the Western Genre",
     "z": "Dissertation, University of Nottingham",
-    "u": "https://eprints.nottingham.ac.uk/77571/",
-    "kern": "Der Erfolg von „Per un pugno di dollari“ war der Auslöser der italienischen Westernwelle."
+    "u": "https://eprints.nottingham.ac.uk/77571/"
    },
    {
     "a": "Christopher Frayling",
     "j": 1981,
     "t": "Spaghetti Westerns: Cowboys and Europeans from Karl May to Sergio Leone",
     "z": "Routledge & Kegan Paul, London",
-    "u": "https://search.worldcat.org/title/62226040",
-    "kern": "Die Geschichte des europäischen Westerns von Karl May bis Sergio Leone."
+    "u": "https://search.worldcat.org/title/62226040"
    }
   ]
  },
@@ -124,7 +112,7 @@
   "rub": "Wissenschaft & Fakten · Geschichte",
   "thema": "Rohstoffe & Konflikt",
   "frage": "Als Irans Öl stillstand",
-  "kurz": "1951 verstaatlichte Iran sein Öl. Ein Boykott ließ die Förderung binnen Monaten fast auf null fallen.",
+  "text": "1951 verstaatlichte Iran sein Öl. Ein Boykott ließ die Förderung fast auf null fallen, die Wirtschaft musste zwei Jahre nahezu ohne Öleinnahmen auskommen. 1953 stürzte ein von den USA und Großbritannien geplanter Putsch die Regierung.",
   "daten": {
    "typ": "balken",
    "titel": "Vom Ölriesen zum Stillstand",
@@ -144,16 +132,13 @@
    "quelle": "Clawson und Sassanpour (1987)",
    "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C"
   },
-  "befund": "Im März 1951 verstaatlichte das iranische Parlament die britisch kontrollierte Anglo-Iranian Oil Company. London verhängte Sanktionen, und Tanker mieden iranisches Öl. Im August 1953 stürzte ein von den USA und Großbritannien geplanter Putsch Premier Mohammad Mossadegh. Patrick Clawson und Cyrus Sassanpour untersuchen, wie die Wirtschaft den Verlust fast aller Deviseneinnahmen verkraftete. Für sie ist Iran ein extremer Fall, an dem sich zeigen lässt, wie sich Volkswirtschaften an Schocks anpassen.",
-  "bezug": "Auch heute geht es darum, wer iranisches Öl auf den Weltmarkt lässt. Die USA blockieren seit Juli erneut die iranischen Häfen.",
   "lit": [
    {
     "a": "Patrick Clawson, Cyrus Sassanpour",
     "j": 1987,
     "t": "Adjustment to a Foreign Exchange Shock: Iran, 1951–1953",
     "z": "International Journal of Middle East Studies",
-    "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C",
-    "kern": "Wie Irans Wirtschaft zwei Jahre fast ohne Öleinnahmen auskam."
+    "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C"
    }
   ],
   "kat": "geschichte",
@@ -169,10 +154,9 @@
   "id": "13-check",
   "rub": "Wissenschaft & Fakten · Politik",
   "thema": "Parteien & Demokratie",
-  "behauptung": "Die Debatte über ein Parteiverbot holt verunsicherte Wähler nicht zurück.",
+  "text": "Das Verbot der baskischen Partei Batasuna kostete sie Stimmen. Ein Strafverfahren gegen Geert Wilders nützte dagegen seiner Partei. Die bloße Debatte über ein Verbot hat keine der beiden Studien untersucht.",
   "urteil": "Umstritten",
   "frage": "Schwächt es eine Partei, wenn der Staat gegen sie vorgeht?",
-  "kurz": "Ein Verbot kostete die baskische Batasuna Stimmen, ein Strafverfahren nützte dagegen Geert Wilders.",
   "daten": {
    "typ": "verlauf",
    "titel": "Während des Verfahrens legte Wilders’ Partei stark zu",
@@ -196,25 +180,20 @@
    "quelle": "Wahlergebnisse nach Wikipedia, 2006 und 2012 abgeglichen mit Parlement.com",
    "u": "https://en.wikipedia.org/wiki/Party_for_Freedom"
   },
-  "befund": "Kanzler Merz fragt, ob eine Verbotsdebatte verunsicherte Wähler zurückgewinnt oder den Konflikt verschärft. Für beides gibt es Hinweise. Andreu Arenas nutzt, dass das Verbot der baskischen Partei Batasuna in den Gemeinden verschieden lange galt: Je länger es dauerte, desto mehr Unterstützung verlor sie. Ein Teil der Wähler orientierte sich offenbar neu. Joost van Spanje und Claes de Vreese untersuchten das Strafverfahren gegen Geert Wilders wegen Hassrede und kamen zum gegenteiligen Schluss: Es half seiner Partei, vor allem bei gemäßigten Wählern.",
-  "grenzen": "Batasuna galt als politischer Arm der Terrororganisation ETA, Wilders stand als Person vor Gericht. Keiner der Fälle gleicht der AfD, und die bloße Debatte über ein Verbot hat keine der beiden Studien untersucht.",
-  "bezug": "Sicher ist nur, dass staatliches Vorgehen in beide Richtungen wirken kann.",
   "lit": [
    {
     "a": "Andreu Arenas",
     "j": 2021,
     "t": "Party Bans: Deterrence or Backlash? Evidence from the Basque Country",
     "z": "Quarterly Journal of Political Science",
-    "u": "https://nowpublishers.com/article/Details/QJPS-18119",
-    "kern": "Je länger das Verbot dauerte, desto weniger Stimmen erhielt Batasuna."
+    "u": "https://nowpublishers.com/article/Details/QJPS-18119"
    },
    {
     "a": "Joost van Spanje, Claes de Vreese",
     "j": 2015,
     "t": "The good, the bad and the voter: The impact of hate speech prosecution of a politician on electoral support for his party",
     "z": "Party Politics",
-    "u": "https://doi.org/10.1177/1354068812472553",
-    "kern": "Das Verfahren erhöhte die Bereitschaft, Wilders’ Partei zu wählen."
+    "u": "https://doi.org/10.1177/1354068812472553"
    }
   ],
   "kat": "politik",
@@ -231,26 +210,21 @@
   "rub": "Wissenschaft & Fakten · Geschichte",
   "thema": "Vereinte Nationen",
   "frage": "Als die UNO führerlos war",
-  "kurz": "1961 starb Generalsekretär Dag Hammarskjöld bei einem Flugzeugabsturz. Warum die Maschine abstürzte, ist bis heute ungeklärt.",
-  "grenzen": "Der UNO-Ermittler hält einen Angriff von außen weiter für möglich, ebenso Sabotage oder menschliches Versagen. In den Archiven einzelner Staaten liegen vermutlich noch unveröffentlichte Hinweise.",
-  "befund": "Hammarskjöld war am 18. September 1961 unterwegs zu Verhandlungen über den Konflikt im Kongo, als sein Flugzeug bei Ndola im heutigen Sambia abstürzte. Die Sowjetunion wollte das Amt danach durch ein Dreiergremium ersetzen, die USA lehnten ab. Am 3. November 1961 ernannte die Generalversammlung den Burmesen U Thant zum geschäftsführenden Generalsekretär. Er blieb zehn Jahre. Die Historikerin Susan Williams trug Hinweise auf eine Vertuschung zusammen und stieß damit eine neue Untersuchung der UNO an.",
-  "bezug": "Auch Pollard soll nur überbrücken. U Thants Beispiel zeigt, dass aus einem Übergang eine Ära werden kann.",
+  "text": "Schon 1961 brauchte die UNO rasch Ersatz: Generalsekretär Dag Hammarskjöld starb bei einem Flugzeugabsturz, dessen Ursache bis heute ungeklärt ist. U Thant übernahm nur geschäftsführend und blieb zehn Jahre.",
   "lit": [
    {
     "a": "Susan Williams",
     "j": 2011,
     "t": "Who Killed Hammarskjöld? The UN, the Cold War and White Supremacy in Africa",
     "z": "Buch, Hurst",
-    "u": "https://www.hurstpublishers.com/?p=14822",
-    "kern": "Die Autorin hält Sabotage für wahrscheinlich, einen endgültigen Beweis hat sie nicht."
+    "u": "https://www.hurstpublishers.com/?p=14822"
    },
    {
     "a": "Vereinte Nationen",
     "j": 2024,
     "t": "63 years later: mystery still surrounds death of UN chief Hammarskjöld",
     "z": "UN News",
-    "u": "https://news.un.org/en/story/2024/10/1155876",
-    "kern": "Stand der UNO-Untersuchung."
+    "u": "https://news.un.org/en/story/2024/10/1155876"
    }
   ],
   "kat": "geschichte",
@@ -267,7 +241,7 @@
   "rub": "Wissenschaft & Fakten · Ökonomie",
   "thema": "Konsum & Preise",
   "frage": "So stiegen die Preise seit 2010",
-  "kurz": "Der große Schub kam 2022 mit 8,6 Prozent. Mit 3,1 Prozent liegt die Inflation heuer noch immer über den Werten der meisten Jahre davor.",
+  "text": "Der große Preisschub kam 2022 mit 8,6 Prozent. Im Euroraum trieben ihn vor allem Energie, Lebensmittel und gestörte Lieferketten. Sinkt die Inflationsrate, fallen die Preise nicht, sie steigen nur langsamer.",
   "daten": {
    "typ": "verlauf",
    "titel": "2022 kam der Preisschock",
@@ -347,24 +321,20 @@
    "quelle": "Statistik Austria und Wifo, zusammengestellt von der WKO, Dezember 2026",
    "u": "https://www.wko.at/statistik/prognose/inflation.pdf"
   },
-  "befund": "Von 2012 bis 2021 blieb die Inflation in Österreich unter drei Prozent. 2022 sprang sie auf 8,6 Prozent, 2023 waren es 7,8. Nach einer Beruhigung zog sie 2025 wieder auf 3,6 Prozent an. Am stärksten trug damals Strom bei, der um 37,3 Prozent teurer wurde, vor allem weil die Strompreisbremse auslief.",
-  "bezug": "Eine sinkende Inflationsrate heißt nicht, dass die Preise fallen. Sie steigen nur langsamer.",
   "lit": [
    {
     "a": "Óscar Arce, Matteo Ciccarelli, Antoine Kornprobst, Carlos Montes-Galdón",
     "j": 2024,
     "t": "What caused the euro area post-pandemic inflation?",
     "z": "EZB, Occasional Paper 343",
-    "u": "https://econpapers.repec.org/RePEc:ecb:ecbops:2024343",
-    "kern": "Die Studie führt den Schub im Euroraum auf Energie- und Lebensmittelpreise, gestörte Lieferketten und einen engen Arbeitsmarkt zurück."
+    "u": "https://econpapers.repec.org/RePEc:ecb:ecbops:2024343"
    },
    {
     "a": "Statistik Austria",
     "j": 2026,
     "t": "Verbraucherpreisindex, Jahr 2025",
     "z": "Pressemitteilung",
-    "u": "https://www.statistik.at/fileadmin/announcement/2026/01/20260119VPIJahr2025.pdf",
-    "kern": "Strom war 2025 der stärkste Preistreiber."
+    "u": "https://www.statistik.at/fileadmin/announcement/2026/01/20260119VPIJahr2025.pdf"
    }
   ],
   "kat": "oekonomie",
@@ -380,9 +350,7 @@
   "rub": "Wissenschaft & Fakten · Ökonomie",
   "thema": "Cyberangriffe & Banken",
   "frage": "Wenn eine Großbank gehackt wird",
-  "kurz": "Fällt eine große Bank aus, kann ein erheblicher Teil des Zahlungsverkehrs stocken.",
-  "befund": "Thomas Eisenbach, Anna Kovner und Michael Junho Lee simulieren für die USA den Ausfall einer der fünf aktivsten Banken: Im Schnitt wären rund 31 Prozent des Großbetragszahlungsverkehrs beeinträchtigt. Horten andere Banken daraufhin Liquidität, könnte der Ausfall das 2,5-Fache des täglichen BIP übersteigen. Der IWF stellt fest, dass sich die extremen Verluste aus Cybervorfällen seit 2017 auf 2,5 Milliarden Dollar mehr als vervierfacht haben. Echte Bankenstürme nach Cyberangriffen hat es bisher aber nicht gegeben; die Abflüsse blieben gering.",
-  "bezug": "Bargeld für den Notfall ist eine Absicherung gegen Ausfälle des Zahlungsverkehrs, nicht gegen den Verlust von Ersparnissen.",
+  "text": "Fiele eine der fünf aktivsten US-Banken aus, wären im Schnitt 31 Prozent des Zahlungsverkehrs mit großen Beträgen beeinträchtigt. Das zeigt eine Simulation. Echte Bankenstürme nach Cyberangriffen hat es bisher nicht gegeben.",
   "lit": [
    {
     "a": "Thomas Eisenbach, Anna Kovner, Michael Junho Lee",
@@ -414,17 +382,14 @@
   "rub": "Wissenschaft & Fakten · Kultur",
   "thema": "Sprache & Musik",
   "frage": "Warum Danzer im Dialekt sang",
-  "kurz": "Dialekt galt in den Siebzigern als Sprache der Unterschicht. Der Austropop machte daraus ein Mittel des Protests.",
-  "befund": "Andrea Samwald hat in ihrer Diplomarbeit an der Universität Wien Lieder von Wolfgang Ambros, Georg Danzer und Rainhard Fendrich untersucht. Bei Ambros und Danzer ist der Dialekt die Grundsprache, Fendrich singt eher gehobene Umgangssprache. Alle drei setzen die Sprache gezielt ein, oft für Gesellschaftskritik, Ironie oder Sarkasmus.",
-  "bezug": "Wer die Fotos im Museum 15 gesehen hat, hört die Lieder danach vielleicht anders.",
+  "text": "Dialekt galt in den Siebzigern als Sprache der Unterschicht. Danzer und Ambros machten ihn zur Grundsprache ihrer Lieder und nutzten ihn für Gesellschaftskritik und Ironie.",
   "lit": [
    {
     "a": "Andrea Samwald",
     "j": 2016,
     "t": "„Soziale Bedeutung“ von Sprache im Spiegel des Austropop",
     "z": "Diplomarbeit, Universität Wien",
-    "u": "https://utheses.univie.ac.at/detail/38430",
-    "kern": "Dialekt ist im Austropop ein bewusstes Stilmittel."
+    "u": "https://utheses.univie.ac.at/detail/38430"
    }
   ],
   "kat": "kultur",
@@ -440,9 +405,7 @@
   "rub": "Das große Welttheater",
   "thema": "Iran & Atomprogramm",
   "frage": "Halten Militärschläge ein Atomprogramm auf?",
-  "kurz": "Sie verzögern es oft nur wenig und können den Willen zur Bombe sogar stärken.",
-  "befund": "Sarah Kreps und Matthew Fuhrmann haben 16 Angriffe auf Atomanlagen von 1942 bis 2007 untersucht. Angriffe in Friedenszeiten verzögerten die Programme, allerdings nur mäßig; Angriffe im Krieg verfehlten oft ihr Ziel, weil Aufklärung fehlte. Målfrid Braut-Hegghammer zeigt am Beispiel Osirak 1981, dass Iraks Programm danach in den Untergrund ging und erst zum Waffenprogramm wurde. Beide Arbeiten betonen, dass sich die Lage im Iran von früheren Fällen unterscheidet.",
-  "bezug": "Ob Eisenkot und Trump auf weitere Schläge setzen, ist auch eine Wette darauf, dass Iran diesmal nicht ins Verborgene ausweicht.",
+  "text": "Angriffe auf Atomanlagen verzögern ein Programm meist nur wenig. Im Irak wurde es nach dem Angriff von 1981 erst recht zum Waffenprogramm, im Verborgenen. Auf Iran lässt sich das nur bedingt übertragen.",
   "lit": [
    {
     "a": "Sarah Kreps, Matthew Fuhrmann",
@@ -473,9 +436,7 @@
   "rub": "Was das Geld macht",
   "thema": "Handel & Ursprungsregeln",
   "frage": "Was bewirken strenge Ursprungsregeln für Autos?",
-  "kurz": "Sie lenken Zulieferungen in die Region um, aber nur bis zu einer Grenze, danach kippt der Effekt.",
-  "befund": "Paola Conconi und Koautoren zeigen für die NAFTA, dass Ursprungsregeln Importe von Vorprodukten aus Drittstaaten deutlich verringerten. Keith Head, Thierry Mayer und Marc Melitz finden eine Art Laffer-Kurve: Strengere Vorgaben erhöhen den regionalen Anteil zunächst, ab einer Schwelle zahlen Hersteller lieber den Zoll. Eine Anhebung des US-Anteils von 62,5 auf 75 Prozent brächte nur etwa 1,2 Prozent mehr Beschäftigung, aber höhere Preise. Beide Studien betreffen Nordamerika, die Übertragung auf Batterien ist offen.",
-  "bezug": "Die Lockerung zwischen EU und Großbritannien erkennt an, dass Europa die geforderten Batteriezellen noch nicht selbst herstellen kann.",
+  "text": "Strenge Ursprungsregeln lenken Zulieferungen in die Region um, aber nur bis zu einer Grenze. Darüber zahlen Hersteller lieber den Zoll. Beide Studien betreffen Nordamerika, die Übertragung auf Batterien ist offen.",
   "lit": [
    {
     "a": "Paola Conconi, Manuel García-Santana, Laura Puccio, Roberto Venturini",
@@ -506,9 +467,7 @@
   "rub": "Das große Welttheater",
   "thema": "Krieg & Waffenruhe",
   "frage": "Was erreichen Angriffe aus der Luft in einem Krieg?",
-  "kurz": "Sie wirken eher, wenn sie die militärische Handlungsfähigkeit des Gegners treffen, nicht die Zivilbevölkerung.",
-  "befund": "Michael Horowitz und Dan Reiter haben die Fälle von 1917 bis 1999 ausgewertet, in denen Staaten andere durch Luftangriffe zum Einlenken zwingen wollten. Der Erfolg war wahrscheinlicher, je verwundbarer das Militär des Gegners war. Die Verwundbarkeit der Zivilbevölkerung hatte dagegen keinen messbaren Einfluss. Richard Saunders und Mark Souva zeigen für konventionelle Kriege von 1932 bis 2003, dass Luftüberlegenheit die Aussicht auf den Sieg deutlich erhöht. Beide Datensätze enden vor dem Zeitalter massenhaft eingesetzter Drohnen und lassen sich deshalb nur begrenzt auf die Ukraine übertragen.",
-  "bezug": "Der Angriff auf einen Nachschubweg zielt auf die militärische Verwundbarkeit; ob er den Krieg beeinflusst, hängt davon ab, wie gut Moskau ausweichen kann.",
+  "text": "Luftangriffe zwingen einen Gegner eher zum Einlenken, wenn sie sein Militär treffen. Angriffe auf die Zivilbevölkerung hatten keinen messbaren Einfluss. Die Daten enden vor dem Zeitalter der Drohnen.",
   "lit": [
    {
     "a": "Michael Horowitz, Dan Reiter",
@@ -538,9 +497,7 @@
   "rub": "Für den Kaffeehaustisch",
   "thema": "Migration",
   "frage": "Warum steigt oder fällt die Zahl der Asylanträge?",
-  "kurz": "Entscheidend sind Verfolgung und Unfreiheit in den Herkunftsländern, doch auch strengere Zugangs- und Verfahrensregeln senken die Zahlen.",
-  "befund": "Timothy Hatton hat Asylanträge in 19 OECD-Ländern untersucht. Nehmen politischer Terror und Unfreiheit im Herkunftsland zu, steigen die Anträge deutlich; höhere Einkommen dort senken sie. Strengere Regeln für Zugang und Verfahren verringerten die Anträge zwischen 2000 und 2012 zusammen um rund ein Fünftel. Für schlechtere Lebensbedingungen während des Verfahrens fand er dagegen kaum abschreckende Wirkung. In einem Überblick von 2020 betont er, dass die Grenze zwischen Flüchtlingen und anderen Migranten unschärfer geworden ist. Die Schätzungen reichen nicht bis in die Gegenwart und erklären den aktuellen Rückgang in Österreich nicht unmittelbar.",
-  "bezug": "Aus dem Rückgang in Österreich allein lässt sich nicht ablesen, welchen Anteil die Politik und welchen die Lage in den Herkunftsländern hat.",
+  "text": "Die Zahl der Asylanträge steigt vor allem mit Terror und Unfreiheit in den Herkunftsländern. Strengere Regeln für Zugang und Verfahren senkten sie zwischen 2000 und 2012 um rund ein Fünftel. Den aktuellen Rückgang in Österreich erklärt die Studie nicht.",
   "lit": [
    {
     "a": "Timothy J. Hatton",
@@ -625,9 +582,7 @@
   "rub": "Was das Geld macht",
   "thema": "Steuern & Konzerne",
   "frage": "Wie viel Gewinn verschieben Konzerne in Niedrigsteuerländer?",
-  "kurz": "Schätzungen zufolge gut ein Drittel der Gewinne multinationaler Unternehmen, wobei die Höhe stark von Daten und Methode abhängt.",
-  "befund": "Thomas Tørsløv, Ludvig Wier und Gabriel Zucman vergleichen die Rentabilität ausländischer Töchter mit jener heimischer Firmen. In mehreren Niedrigsteuerländern sind die Töchter auffallend profitabler, und nach dieser Rechnung wandern weltweit rund 36 Prozent der multinationalen Gewinne in Steueroasen. Javier Garcia-Bernardo und Petr Janský nutzen länderbezogene Konzernberichte und schätzen für 2017 mehr als 850 Milliarden Dollar verschobene Gewinne. Der größte Teil floss in Länder mit effektiven Steuersätzen unter zehn Prozent. Gemessen am Steueraufkommen verlieren ärmere Länder am meisten. Beide Arbeiten schätzen ein Phänomen, das sich nicht direkt beobachten lässt.",
-  "bezug": "Alphabets Bericht zeigt, wo Gewinne verbucht und Steuern bezahlt werden; eine Gewinnverschiebung beweist er für sich genommen nicht.",
+  "text": "Weltweit wandern Schätzungen zufolge rund 36 Prozent der Gewinne multinationaler Konzerne in Steueroasen. Gemessen am Steueraufkommen verlieren ärmere Länder am meisten. Direkt beobachten lässt sich das nicht, die Höhe hängt von Daten und Methode ab.",
   "lit": [
    {
     "a": "Thomas Tørsløv, Ludvig Wier, Gabriel Zucman",
@@ -657,9 +612,7 @@
   "rub": "Das große Welttheater",
   "thema": "Rohstoffe & Konflikt",
   "frage": "Was kostet es, wenn ein Seeweg unsicher wird?",
-  "kurz": "Mehr, als die Angreifer gewinnen: Unsichere oder gesperrte Routen verteuern Fracht, bremsen den Handel und drücken Einkommen.",
-  "befund": "Timothy Besley, Thiemo Fetzer und Hannes Mueller haben die Piraterie vor Somalia untersucht. Der Anstieg der Überfälle im Jahr 2008 verteuerte den Transport von Schüttgut auf den betroffenen Routen um rund 8 bis 12 Prozent. Rund 120 Millionen Dollar Beute standen Wohlfahrtsverluste von mehr als 630 Millionen gegenüber. James Feyrer nutzt die Schließung des Suezkanals von 1967 bis 1975 als natürliches Experiment: Längere Seewege ließen den Handel schrumpfen, und mit ihm sanken die Einkommen. Beide Fälle sind kleiner als Hormus, denn für das Öl vom Golf gibt es kaum einen Umweg auf See.",
-  "bezug": "Iran muss die Meerenge nicht lückenlos sperren: Schon das Risiko einzelner Treffer verteuert die Fahrt für alle.",
+  "text": "Unsichere Seewege kosten mehr, als die Angreifer gewinnen. Die Piraterie vor Somalia verteuerte Transporte um rund 8 bis 12 Prozent. Für Öl vom Golf wiegt das schwerer, weil es kaum einen Umweg auf See gibt.",
   "lit": [
    {
     "a": "Timothy Besley, Thiemo Fetzer, Hannes Mueller",
@@ -689,9 +642,7 @@
   "rub": "Für den Kaffeehaustisch",
   "thema": "Migration",
   "frage": "Locken Rettungsschiffe mehr Menschen auf das Mittelmeer?",
-  "kurz": "Die Forschung ist sich nicht einig: Eine Studie findet keinen Sogeffekt, eine andere warnt vor unbeabsichtigten Folgen.",
-  "befund": "Alejandra Rodríguez Sánchez und ihr Team haben die Überfahrten im zentralen Mittelmeer mit Vorhersagemodellen nachgerechnet. Suche und Rettung erklären die Zahl der Abfahrten demnach nicht. Claudio Deiana, Vikram Maheshri und Giovanni Mastrobuoni kommen zu einem anderen Schluss: Schlepper reagierten auf die Einsätze und setzten häufiger auf seeuntüchtige Schlauchboote. Damit ging ein Teil des Sicherheitsgewinns verloren. Die Arbeiten verwenden verschiedene Methoden und Vergleichsgrößen, der Streit ist nicht entschieden.",
-  "bezug": "Wer nach dem Unglück von Lampedusa einfache Ursachen nennt, kann sich auf keinen gesicherten Forschungsstand berufen.",
+  "text": "Eine Studie findet keinen Beleg, dass Rettungsschiffe mehr Menschen auf das Mittelmeer locken. Eine andere zeigt, dass Schlepper auf die Einsätze mit schlechteren Booten reagierten. Die Methoden unterscheiden sich, der Streit ist offen.",
   "lit": [
    {
     "a": "Alejandra Rodríguez Sánchez u. a.",
@@ -709,7 +660,6 @@
    }
   ],
   "id": "11-check",
-  "behauptung": "Rettungsschiffe locken mehr Menschen aufs Meer.",
   "urteil": "Umstritten",
   "kat": "gesellschaft",
   "meldung": {
@@ -724,9 +674,7 @@
   "rub": "Für den Kaffeehaustisch",
   "thema": "Digitales & Gesellschaft",
   "frage": "Verändert Überwachung auch das Verhalten Unbescholtener?",
-  "kurz": "Vieles spricht dafür: Wer sich beobachtet glaubt, meidet heikle Themen, auch ohne etwas verbrochen zu haben.",
-  "befund": "Jonathon Penney hat die Aufrufe von Wikipedia-Artikeln zu Terrorismus vor und nach den Snowden-Enthüllungen vom Juni 2013 verglichen. Danach gingen sie deutlich zurück, obwohl das Lesen legal ist. Amy Stevens und ihr Team fanden in Interviews in Uganda und Simbabwe ähnliche Muster: Befragte zensierten sich selbst und mieden Kontakte. Die Grenzen sind klar: Penney misst nur eine Plattform, und die Interviews sind nicht repräsentativ. Beide Arbeiten betreffen zudem breite Überwachung, nicht richterlich genehmigte Einzelfälle.",
-  "bezug": "Für Österreich zählt deshalb, ob die Kontrolle der Software glaubwürdig ist, und genau daran scheiterte das Gesetz.",
+  "text": "Wer sich beobachtet glaubt, meidet heikle Themen. Nach den Snowden-Enthüllungen gingen die Aufrufe von Wikipedia-Artikeln zu Terrorismus deutlich zurück. Untersucht wurde breite Überwachung, nicht der genehmigte Einzelfall.",
   "lit": [
    {
     "a": "Jonathon W. Penney",
@@ -756,9 +704,7 @@
   "rub": "Was das Geld macht",
   "thema": "Arbeitsmarkt",
   "frage": "Wie lange wirkt ein verlorener Arbeitsplatz nach?",
-  "kurz": "Oft viele Jahre: Nach Werksschließungen erholen sich die Löhne langjähriger Beschäftigter nur teilweise.",
-  "befund": "Louis Jacobson, Robert LaLonde und Daniel Sullivan zeigten für Pennsylvania, dass langjährige Beschäftigte nach einem Stellenabbau dauerhaft rund ein Viertel weniger verdienten. Martin Halla, Julia Schmieder und Andrea Weber haben österreichische Ehepaare untersucht, bei denen der Mann durch Schließung oder Massenentlassung die Stelle verlor. Auch hier blieben Beschäftigung und Einkommen anhaltend niedriger. Die Partnerinnen arbeiteten danach etwas mehr, glichen aber nur einen kleinen Teil des Verlusts aus.",
-  "bezug": "Für die 190 Beschäftigten in Groß-Enzersdorf entscheidet weniger die Abfindung als die Qualität der nächsten Stelle.",
+  "text": "Wer nach langen Jahren die Stelle verliert, verdient oft dauerhaft weniger, in Pennsylvania rund ein Viertel. Auch in Österreich blieben Einkommen und Beschäftigung anhaltend niedriger.",
   "lit": [
    {
     "a": "Louis S. Jacobson, Robert J. LaLonde, Daniel G. Sullivan",
