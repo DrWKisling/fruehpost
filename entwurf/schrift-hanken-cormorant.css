@@ -1,0 +1,6 @@
+/* Schriften, Farben und Größen für Ausgabe und App. Nur hier ändern, dann bleibt alles ein Blatt.
+   Marke: Name im Kopf · Titel: Rubriken und Überschriften · Text: alles zum Lesen · UI: Beschriftungen, Quellen, Bedienung.
+   Rot steht für Zeitung und Nachrichten, Grün für Wissenschaft und Belege. */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Hanken+Grotesk:wght@300..500&display=swap");
+:root{--marke:"Cormorant Garamond",Georgia,serif;--titel:"Cormorant Garamond",Georgia,serif;--titel-w:500;--rubrik:32px;--text:"Hanken Grotesk",Georgia,serif;--text-w:300;--fett:500;--fs:15.5px;--lh:24px;--vor:17.5px;--vor-lh:27px;--ui:"Hanken Grotesk",system-ui,sans-serif;
+--ink:#2a2726;--leise:#625b58;--rot:#8a1c2c;--rot2:#c9a9ad;--gruen:#2f5349;--gruen2:#a9bab3;--rand:max(6vw,20px)}

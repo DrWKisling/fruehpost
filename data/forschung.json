@@ -13,7 +13,7 @@
   },
   "frage": "Was Exportsperren die Lieferanten kosten",
   "kurz": "Nach früheren US-Exportsperren gegen chinesische Firmen verloren die betroffenen US-Lieferanten rund 130 Milliarden Dollar an Börsenwert.",
-  "befund": "Matteo Crosignani und Kollegen von der Federal Reserve Bank of New York untersuchen US-Firmen, die an chinesische Kunden auf der Exportkontrollliste lieferten. Die Lieferanten brachen die Geschäfte ab, oft auch mit chinesischen Kunden, die gar nicht betroffen waren. Neue Abnehmer im Inland oder in verbündeten Ländern fanden sie nicht. Ihr Börsenwert sank um rund 130 Milliarden Dollar, auch Gewinne und Beschäftigung gingen zurück.",
+  "befund": "Matteo Crosignani und Kollegen von der Federal Reserve Bank of New York untersuchen US-Firmen, die an chinesische Kunden auf der Exportkontrollliste lieferten. Die Lieferanten brachen die Geschäfte ab, oft auch mit chinesischen Kunden, die gar nicht betroffen waren. Neue Abnehmer im Inland oder in verbündeten Ländern fanden sie nicht. Auch ihre Gewinne, ihre Beschäftigung und die Kredite der Banken an sie gingen zurück.",
   "grenzen": "Die Studie misst die Kosten für die Lieferanten, nicht, ob die Sperren Chinas Technik tatsächlich bremsen.",
   "bezug": "Das neue Paket drängt auch Verbündete zu Beschränkungen. Firmen wie ASML könnten deshalb ähnliche Folgen spüren, JPMorgan schätzt für 2028 rund 10 Prozent weniger Umsatz.",
   "lit": [
@@ -23,7 +23,8 @@
     "t": "Securing Technological Leadership? The Cost of Export Controls on Firms",
     "z": "Federal Reserve Bank of New York Staff Reports, Nr. 1096",
     "u": "https://www.newyorkfed.org/research/staff_reports/sr1096",
-    "kern": "Exportsperren kosteten betroffene US-Lieferanten rund 130 Milliarden Dollar Börsenwert, ohne dass sie neue Kunden fanden."
+    "kern": "Betroffene Lieferanten beendeten Geschäfte mit chinesischen Kunden und fanden kaum Ersatz.",
+    "typ": "Arbeitspapier"
    }
   ]
  },
@@ -40,7 +41,7 @@
    "u": "https://www.nau.ch/news/amerika/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-67218580"
   },
   "frage": "Wie Raketenstarts billiger wurden",
-  "kurz": "Ein Kilo in die erdnahe Umlaufbahn kostete mit dem Space Shuttle rund zwanzigmal so viel wie mit der Falcon 9.",
+  "kurz": "Ein Kilo in die erdnahe Umlaufbahn kostete mit dem Space Shuttle rund 23-mal so viel wie mit der Falcon 9.",
   "daten": {
    "typ": "balken",
    "titel": "Kommerzielle Raketen bringen Kilos am billigsten ins All",
@@ -49,7 +50,8 @@
    "punkte": [
     {
      "l": "Space Shuttle (1981)",
-     "v": 61.7
+     "v": 61.7,
+     "n": "23-mal Falcon 9"
     },
     {
      "l": "Saturn V (1968)",
@@ -61,16 +63,17 @@
     },
     {
      "l": "Falcon Heavy (2018)",
-     "v": 1.4
+     "v": 1.4,
+     "n": "halb so viel"
     }
    ],
-   "hinweis": "Für Falcon 9 und Falcon Heavy sind es beworbene Listenpreise, keine tatsächlichen Kosten. Die Studie nennt im Text Dollar von 2018, in der Tabellenüberschrift laufende Dollar.",
+   "hinweis": "In Dollar von 2018. Für Falcon 9 und Falcon Heavy sind es beworbene Listenpreise, keine tatsächlichen Kosten.",
    "quelle": "Jones (2018), Tabelle A1",
    "u": "https://ntrs.nasa.gov/citations/20200001093"
   },
-  "befund": "Harry Jones vom NASA Ames Research Center vergleicht die Kosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Das Space Shuttle brauchte rund 54.500 Dollar je Kilo, die Falcon 9 von SpaceX laut Listenpreis etwa 2.720 Dollar. Den Rückgang um das Zwanzigfache führt Jones vor allem auf das kommerzielle Modell zurück: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Wiederverwendung habe die Kosten bis dahin nicht gesenkt.",
+  "befund": "Harry Jones vom NASA Ames Research Center vergleicht die Kosten je Kilo Nutzlast für Dutzende Raketen seit 1957. Seine Zahlen zeigen, von welchem Preis Starship ausgeht: In Dollar von 2018 kostete ein Kilo mit dem Space Shuttle rund 61.700 Dollar, mit der Falcon 9 von SpaceX laut Listenpreis 2.700. Den Rückgang führt Jones vor allem auf das kommerzielle Modell zurück: Wettbewerb und eine konzentrierte Führung hätten mit guter Technik die Kosten gesenkt. Wiederverwendung habe die Kosten bis dahin nicht gesenkt.",
   "grenzen": "Die Studie stammt aus dem Jahr 2018, bevor Raketenstufen routinemäßig wiederverwendet wurden. Ob ganz wiederverwendbare Raketen die Kosten weiter senken, ist offen.",
-  "bezug": "Starship soll als erste Rakete vollständig wiederverwendbar sein. Ob das Starts noch einmal deutlich billiger macht, muss sich erst zeigen.",
+  "bezug": "Genau hier setzt Starship an: Wer beide Stufen auffängt, kann die ganze Rakete wieder fliegen lassen. Bei der Falcon 9 hielt Jones durch Wiederverwendung eine Halbierung der Kosten für möglich. Was Starship spart, muss sich erst zeigen.",
   "lit": [
    {
     "a": "Harry W. Jones",
@@ -78,7 +81,8 @@
     "t": "The Recent Large Reduction in Space Launch Cost",
     "z": "48th International Conference on Environmental Systems (ICES), Albuquerque",
     "u": "https://ntrs.nasa.gov/citations/20200001093",
-    "kern": "Kommerzielle Raketen senkten die Kosten in die erdnahe Umlaufbahn gegenüber dem Space Shuttle um etwa das Zwanzigfache."
+    "kern": "Kommerzielle Raketen haben den Transport in die erdnahe Umlaufbahn stark verbilligt, Wiederverwendung bis 2018 noch nicht.",
+    "typ": "Konferenzbeitrag"
    }
   ]
  },
@@ -103,9 +107,10 @@
     "a": "Hugh Benjamin Jacob Maloney",
     "j": 2024,
     "t": "Ennio Morricone's Film Music in the Western Genre",
-    "z": "Dissertation, University of Nottingham",
+    "z": "University of Nottingham",
     "u": "https://eprints.nottingham.ac.uk/77571/",
-    "kern": "Der Erfolg von „Per un pugno di dollari“ war der Auslöser der italienischen Westernwelle."
+    "kern": "Der Erfolg von „Per un pugno di dollari“ war der Auslöser der italienischen Westernwelle.",
+    "typ": "Dissertation"
    },
    {
     "a": "Christopher Frayling",
@@ -113,7 +118,8 @@
     "t": "Spaghetti Westerns: Cowboys and Europeans from Karl May to Sergio Leone",
     "z": "Routledge & Kegan Paul, London",
     "u": "https://search.worldcat.org/title/62226040",
-    "kern": "Die Geschichte des europäischen Westerns von Karl May bis Sergio Leone."
+    "kern": "Die Geschichte des europäischen Westerns von Karl May bis Sergio Leone.",
+    "typ": "Fachbuch"
    }
   ]
  },

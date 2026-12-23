@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frühpost</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Frühpost">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f3f0">
+<link rel="stylesheet" href="ausgaben/zeichen.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=5">
+<link rel="icon" href="icons/icon-192.png?v=5">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
+<style>
+/* VOICE: die Frühpost als Gegenstand – ruhig, klassisch, ein Ding zum Aufschlagen
+   IDEA: eine kleine Wiener Zeitung mit drei Registern: Ausgabe, Wissenschaft & Fakten, Quellen
+   PICTURE: die heutige Ausgabe füllt den Bildschirm; oben eine schmale Kopfleiste mit Logo, unten drei Reiter
+   COLOUR and TYPE: Helles Zeitungsgrau, Tinte, ein dunkles Rot für Titel und Zeichen · Cormorant, Source Serif
+   LAYOUT: Vollbild-App, feste Reiterleiste unten, Inhalte scrollen darüber
+   ORDNUNG aller Seiten: Kopf mittig (40 Titel, 18 Unterzeile, Doppellinie, 14 rote Zeile), darunter alles an einer linken Kante.
+   31 Rubrik · 26 Beitrag · 21 Eintrag · 17 Lesetext der Forschung · 15 kurze Meldung, Liste, Reiter · 14 Bedienung · 12,5 Beiwerk (Felder 16, sonst zoomt das iPhone).
+   Rot tragen Rubriktitel, Zeichen und Bedienung; Text ist Tinte, Beiwerk grau. Gewählt heißt überall: rot und unterstrichen. Eintrag zu Eintrag 24, Rubrik 46. */
+:root{color-scheme:light;--bg:#f4f3f0;--ink:#2a2726;--rule:#e4e0db;--cu:#8a1c2c;--card:#f4f3f0;--leise:#625b58;--rot2:#c9a9ad;--rand:max(6vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow:hidden}
+.tw{font:14px/20px "Source Serif 4",Georgia,serif;color:var(--ink)}
+h1{margin:0;text-align:center;font:500 clamp(28px,9vw,48px)/1.05 "Cormorant Garamond",Georgia,serif;color:var(--ink)}
+.lead2{margin:6px 0 12px;text-align:center;font:500 clamp(15.5px,4.65vw,18px)/1.3 "Cormorant Garamond",Georgia,serif;letter-spacing:.02em}
+h2{display:flex;align-items:center;gap:14px;margin:46px 0 12px;font:500 31px/36px "Cormorant Garamond",Georgia,serif;color:var(--cu);white-space:nowrap}
+h2::after{content:"";flex:1;height:1px;margin-top:4px;background:linear-gradient(90deg,var(--rot2),transparent)}
+a{color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--cu);outline-offset:2px}
+.view{position:fixed;inset:0 0 calc(62px + env(safe-area-inset-bottom)) 0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-top:env(safe-area-inset-top)}
+.view[hidden]{display:none}
+.wrap{max-width:600px;margin:0 auto;padding:24px var(--rand) 48px}
+nav{position:fixed;left:0;right:0;bottom:0;height:calc(62px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:1fr auto 1fr;border-top:1px solid var(--rule);background:var(--bg)}
+nav{padding-left:max(0px,50vw - 300px);padding-right:max(0px,50vw - 300px)}
+nav button{white-space:nowrap;padding:0 var(--rand);font:15px "Source Serif 4",Georgia,serif;color:var(--ink);min-height:44px}
+nav button:first-child{padding-right:0;text-align:left}nav button:nth-child(2){padding:0 8px}nav button:last-child{padding-left:0;text-align:right}
+nav button[aria-selected=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
+@media(max-width:374px){nav button{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#reader:not([hidden]){height:100%;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:16px;padding:8px calc(max(0px,50vw - 300px) + var(--rand));border-bottom:1px solid var(--rule);min-height:52px}
+.bar .home{display:flex;align-items:center;gap:8px;min-height:44px;margin-left:-5px;padding:0}
+.bar .home img{width:34px;height:34px;border-radius:8px}
+.bar .home span{font:600 19px/1 "Cormorant Garamond",serif}
+.bar .meta{flex:1;text-align:right;font:14px/20px "Source Serif 4",Georgia,serif;color:var(--leise);white-space:nowrap}
+.bar .share{font:14px/20px "Source Serif 4",Georgia,serif;color:var(--cu);padding:0;min-height:44px}
+#frame{width:100%;flex:1;border:0;display:block;background:var(--bg)}
+/* Ein Eintrag im Archiv und in den Quellen: graue Zeile, Titel, Text. */
+.row{display:block;width:100%;padding:0;margin:0 0 24px;text-align:left;font-size:15px;line-height:23px}
+.row b{display:block;margin:1px 0 2px;font:600 21px/26px "Cormorant Garamond",Georgia,serif}
+.row p{margin:0;text-wrap:pretty}
+.mt{display:flex;align-items:center;gap:10px;font:12.5px/18px "Source Serif 4",Georgia,serif;color:var(--leise)}
+#inst p{margin:14px 0 0;color:var(--leise)}
+.toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:14px "Source Serif 4",Georgia,serif;padding:10px 14px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.neu{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cu);vertical-align:middle}
+nav button .neu{position:relative;top:-1px}
+.ptr{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 6px);text-align:center;font:13px "Source Serif 4",Georgia,serif;color:var(--ink);opacity:0;transform:translateY(-20px);transition:opacity .15s,transform .15s;pointer-events:none;z-index:5}
+.ptr.on{opacity:1;transform:none}
+</style>
+<section class="view" id="v-post" role="tabpanel">
+  <div id="reader" hidden>
+    <div class="bar">
+      <button class="home" id="toList" type="button" aria-label="Alle Ausgaben"><img src="icons/icon-180.png?v=5" alt=""><span>Frühpost</span></button>
+      <span class="meta" id="rTitle"></span>
+      <button class="share" id="share" type="button">Teilen</button>
+    </div>
+    <iframe id="frame" title="Ausgabe"></iframe>
+  </div>
+  <div id="list" class="wrap">
+    <h1>Alle Ausgaben</h1>
+    <p class="lead2">Wiener Frühpost · Über Wien &amp; Welt</p>
+    <div class="seg"><p class="tw">Herausgegeben von Dr. Wilfried Kisling, Wien</p></div>
+    <div id="inst" hidden><p class="tw">Tipp fürs iPhone: In Safari unten auf „Teilen“ tippen, dann „Zum Home-Bildschirm“. Danach öffnet sich die Frühpost wie eine App.</p></div>
+    <div id="issues"></div>
+  </div>
+</section>
+
+<style>
+.seg{display:flex;justify-content:space-between;gap:0 24px;flex-wrap:wrap;border-top:3px double var(--ink)}
+.seg button{font:14px "Source Serif 4",Georgia,serif;padding:0;min-height:44px;color:var(--cu)}
+.seg p{display:flex;align-items:center;min-height:44px;margin:0;text-wrap:balance}
+.seg button[aria-pressed=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
+.kat{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:4px 12px;margin:4px 0 0}
+@media(max-width:374px){.kat{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:32px}}
+.kat button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0;font:14px "Source Serif 4",Georgia,serif;color:var(--ink)}
+.kat button::before{width:28px;height:28px;color:var(--cu)}
+.kat button[aria-pressed=true]{color:var(--cu);text-decoration:underline;text-underline-offset:5px}
+.graf{margin:30px 0 32px}
+.graf figcaption{margin-bottom:16px}
+.graf figcaption b{display:block;margin-bottom:4px;text-wrap:balance;font:600 20px/24px "Cormorant Garamond",serif}
+.graf figcaption span{display:block;font:14px/20px "Source Serif 4",Georgia,serif;color:var(--leise)}
+.graf figcaption b{font-variant-numeric:lining-nums}
+.graf svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
+.graf text{font:13.5px "Source Serif 4",Georgia,serif;fill:var(--leise)}
+.graf .val{font-weight:500;fill:var(--ink)}
+@media(min-width:420px){.graf text{font-size:12.5px}}
+.graf .ax{stroke:var(--rule);stroke-width:1}
+.graf .col{fill:var(--cu)}
+.graf .ln{fill:none;stroke:var(--cu);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.graf .dot{fill:transparent}.graf .dot.on,.graf .pt:hover .dot,.graf .pt:focus .dot{fill:var(--cu);stroke:var(--bg);stroke-width:2}
+.graf .hit{fill:transparent}
+.graf .pt{outline:none}.graf .pt:hover .col,.graf .pt:focus .col{opacity:.75}
+.graf .pt:focus-visible .hit{stroke:var(--cu);stroke-width:1}
+.graf .fuss{position:relative}
+.graf .tip{position:absolute;right:0;top:0;margin:0;font-size:14px;line-height:44px}
+.graf .hb>div{margin:0 0 14px;font-size:14px;line-height:20px}.graf .hb span{display:block;color:var(--leise)}
+.graf .hb i{display:inline-block;height:10px;border-radius:0 4px 4px 0;background:var(--cu);vertical-align:middle}
+.graf .hb b{margin-left:8px;white-space:nowrap}
+.graf table{border-collapse:collapse;font-size:14px;margin-bottom:12px}.graf th{text-align:left;font-weight:400;padding:2px 24px 2px 0}.graf td{text-align:right;font-variant-numeric:tabular-nums}
+.graf .qu{font-size:14px;line-height:20px;color:var(--leise);margin:0}
+/* Eine Kante, wie im Newsletter: alles beginnt links, das Zeichen steht vor dem Fachgebiet. */
+.chk{position:relative;padding:46px 0 0;font-size:17px;line-height:26px;font-variant-numeric:lining-nums}
+.chk:focus{outline:none}
+.chk p{margin:0 0 14px;text-wrap:pretty}
+.chk b{font-weight:500}
+.chk a{border:0;text-decoration:underline;text-decoration-color:var(--rot2);text-decoration-thickness:1px;text-underline-offset:3px}
+.chk .urt{color:var(--cu)}
+.chk .ml{margin:0}
+.chk .ml a{white-space:nowrap;text-decoration:none;font-size:14px;color:var(--leise)}
+.chk summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;list-style:none;font:14px "Source Serif 4",Georgia,serif;color:var(--cu)}
+.chk summary::-webkit-details-marker{display:none}
+.chk summary::after{content:"+";margin-left:6px;font-size:16px}
+.chk details[open]>summary::after{content:"–"}
+.chk .kern{display:block;margin-top:4px;color:var(--ink)}
+.chk .lit{margin:0 0 20px;color:var(--leise)}
+.chk .lit a{color:var(--ink)}
+.chk .akt{display:flex;gap:24px;margin:4px 0 0}
+.chk .akt button{font:16px "Source Serif 4",Georgia,serif;color:var(--cu);padding:0;min-height:44px}
+.chk .lab{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:0;border:0;font:500 31px/36px "Cormorant Garamond",Georgia,serif;color:var(--cu);white-space:nowrap}
+.chk .lab::after{display:none}
+.chk .lab::before{order:0;width:30px;height:30px}
+.chk .lab span{order:1}
+.chk .lab i{order:2;flex:1;height:1px;margin:4px 0 0 4px;background:linear-gradient(90deg,var(--rot2),transparent)}
+.chk .lab i:first-child{display:none}
+.chk .eb{margin:36px 0 4px;font:400 20px/26px "Source Serif 4",Georgia,serif;color:var(--cu)}
+.chk .lab+.eb{margin-top:0}
+.chk .q{margin:0 0 8px;font:600 26px/30px "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+.chk .kz{margin-bottom:18px}
+@media(max-width:350px){h2,.chk .lab{font-size:28px}}
+</style>
+<section class="view" id="v-forschung" role="tabpanel" hidden>
+  <div class="wrap">
+    <h1>Wissenschaft &amp; Fakten</h1>
+    <p class="lead2">Was die Forschung zu den Nachrichten sagt</p>
+    <div class="seg" role="group" aria-label="Auswahl"><button id="fHeute" type="button" aria-pressed="true">Heutige Ausgabe</button><button id="fAlle" type="button" aria-pressed="false">Alle Fächer</button></div>
+    <div id="papers"></div>
+  </div>
+</section>
+
+<style>
+.f{display:flex;flex-wrap:wrap;gap:8px 20px;margin:4px 0 0}
+.f input,.f select{-webkit-appearance:none;appearance:none;font:16px "Source Serif 4",Georgia,serif;min-height:44px;padding:8px 0;border:0;border-bottom:1px solid var(--rot2);border-radius:0;background:transparent;color:var(--ink);flex:1 1 240px}
+.f input::placeholder{color:var(--leise);opacity:1}
+.f select{flex:0 0 116px;padding-right:18px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 12 8%22%3E%3Cpath fill=%22none%22 stroke=%22%238a1c2c%22 stroke-width=%221.2%22 d=%22M1.5 1.5 6 6.2 10.5 1.5%22/%3E%3C/svg%3E") right center/12px 8px no-repeat}
+.k{display:flex;justify-content:space-between;gap:12px;margin:24px 0 36px}
+.k b{display:block;font:500 26px/30px "Cormorant Garamond",Georgia,serif}
+.k .tw,.src .tw{font-size:12.5px;line-height:18px;color:var(--leise)}
+/* Zierschrift überall mit gleich hohen Ziffern. Steht zuletzt, weil „font“ die Einstellung löscht. */
+h1,h2,.lead2,.row b,.k b,.chk .lab,.chk .q{font-variant-numeric:lining-nums}
+.src{margin:0 0 24px;font-size:15px;line-height:23px}
+.src p{margin:0;text-wrap:pretty}
+.src p+p{font-weight:500}
+.src p+p+p{margin-top:2px;font-weight:400;color:var(--leise)}
+.src a{text-decoration-color:var(--rot2);text-decoration-thickness:1px}
+</style>
+<section class="view" id="v-quellen" role="tabpanel" hidden>
+  <div class="wrap">
+    <h1>Quellen</h1>
+    <p class="lead2" id="srcNr">Jede Quelle jeder Ausgabe</p>
+    <div class="seg"><button id="srcAll" type="button" hidden>Alle Ausgaben zeigen</button></div>
+    <div class="f">
+      <input id="sq" type="search" placeholder="Suche: Medium, Titel, Meldung" aria-label="Quellen durchsuchen">
+      <select id="styp" aria-label="Quellentyp"><option value="">Alle Typen</option><option>Primär</option><option>Agentur</option><option>Presse</option><option>Sekundär</option></select>
+    </div>
+    <div class="k" id="kpi"></div>
+    <div id="sources"></div>
+  </div>
+</section>
+
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-v="v-post">Frühpost</button>
+  <button role="tab" aria-selected="false" data-v="v-forschung">Wissenschaft &amp; Fakten</button>
+  <button role="tab" aria-selected="false" data-v="v-quellen">Quellen</button>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+<div class="ptr" id="ptr" aria-hidden="true">↓ Loslassen zum Aktualisieren</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],W=["So","Mo","Di","Mi","Do","Fr","Sa"];
+const day=d=>{const [y,m,dd]=d.split('-').map(Number);return W[new Date(y,m-1,dd).getDay()]+' '+dd+'.'+m+'.'};
+let bust='v='+Date.now();
+const get=async f=>{try{const r=await fetch(f+'?'+bust,{cache:'no-store'});return r.ok?await r.json():[]}catch(e){return []}};
+let ISS=[],PAP=[],SRC=[],cur=null,mode='heute';
+let seen=[];try{seen=JSON.parse(localStorage.getItem('fp-seen')||'[]')}catch(e){}
+const markSeen=f=>{if(!seen.includes(f)){seen.push(f);try{localStorage.setItem('fp-seen',JSON.stringify(seen.slice(-200)))}catch(e){}}};
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)};
+
+const show=v=>{for(const b of document.querySelectorAll('nav button')){const on=b.dataset.v===v;b.setAttribute('aria-selected',on);$(b.dataset.v).hidden=!on}
+  if(location.hash!=='#'+v.slice(2))history.replaceState(null,'','#'+v.slice(2))};
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
+
+const open=i=>{cur=i;markSeen(i.f);$('frame').src=i.f+'?'+bust;$('rTitle').textContent=day(i.d)+' · Nr. '+i.nr;$('list').hidden=true;$('reader').hidden=false};
+$('frame').addEventListener('load',()=>{try{const t=$('frame').contentDocument.body.innerText||'';const min=Math.max(1,Math.round(t.split(/\s+/).length/220));$('rTitle').textContent='Nr. '+cur.nr+' · '+min+' Min.';
+  for(const a of $('frame').contentDocument.querySelectorAll('a[href*="#forschung"],a[href$="#ausgaben"],a[href$="#quellen"]'))a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();goTo(a.getAttribute('href').split('#')[1])})}catch(e){}});
+$('toList').addEventListener('click',()=>{$('reader').hidden=true;$('list').hidden=false});
+$('share').addEventListener('click',async()=>{if(!cur)return;const url=new URL(cur.f,location.href).href;const data={title:'Wiener Frühpost · Nr. '+cur.nr,text:cur.t,url};
+  try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(e){toast(url)}});
+
+const badge=()=>{try{const n=ISS.filter(i=>!seen.includes(i.f)).length;if(navigator.setAppBadge){n?navigator.setAppBadge(n):navigator.clearAppBadge()}}catch(e){}};
+const drawIssues=()=>{
+  const xs=[...ISS].sort((a,b)=>b.d.localeCompare(a.d)||String(b.nr).localeCompare(String(a.nr)));let h='',g0='';
+  xs.forEach((i,n)=>{const [y,m]=i.d.split('-');const g=M[+m-1]+' '+y;if(g!==g0){h+='<h2>'+esc(g)+'</h2>';g0=g}
+    const isNew=!seen.includes(i.f);
+    h+='<button class="row" type="button" data-n="'+n+'"><span class="mt"><span>'+esc(day(i.d))+'</span> <span>Nr. '+esc(i.nr)+'</span>'+(isNew?'<span class="neu" aria-label="neu"></span>':'')+'</span><span><b>'+esc(i.t)+'</b><p>'+esc(i.s)+'</p></span></button>'});
+  $('issues').innerHTML=h||'<p class="tw">Noch keine Ausgabe.</p>';
+  $('issues').querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>open(xs[+b.dataset.n])));
+  if(xs.length)open(xs[0]);
+  badge();
+};
+
+// Grafik aus p.daten: „balken“ vergleicht Kategorien, „verlauf“ zeigt eine Zeitreihe (Säulen bis 12 Werte, sonst Linie).
+const zahl=v=>Number(v).toLocaleString('de-DE',{maximumFractionDigits:2});
+const grafik=d=>{
+  const P=((d&&d.punkte)||[]).filter(p=>p&&Number.isFinite(p.v)&&p.v>=0);if(P.length<2)return '';
+  const eh=d.einheit||'',mit=v=>zahl(v)+(eh?' '+eh:''),max=Math.max(...P.map(p=>p.v))||1;
+  const hit=(p,inner)=>'<g class="pt" tabindex="0" data-t="'+esc(p.l)+'" data-v="'+esc(mit(p.v))+'">'+inner+'</g>';
+  let g='',H;
+  if(d.typ==='balken'){
+    const breit=14+7.4*Math.max(...P.map(p=>mit(p.v).length));
+    g='<div class="hb">'+P.map(p=>'<div><span>'+esc(p.l)+'</span><i style="width:calc((100% - '+breit+'px)*'+(p.v/max).toFixed(3)+')"></i><b>'+esc(mit(p.v))+'</b></div>').join('')+'</div>';
+  }else{
+    const W=340,top=26,h=120,base=top+h,bw=W/P.length,y=v=>base-v/max*h,x=n=>bw*n+bw/2;H=base+24;
+    const iMax=P.findIndex(p=>p.v===max),eng=n=>bw<50&&n>0&&y(P[n-1].v)<y(P[n].v)+4,zeigen=n=>P.length<=6||n===iMax||(n===P.length-1&&(P.length>12||!eng(n))),schritt=Math.ceil(P.length/6);
+    const linie=P.length>12;
+    if(linie)g+='<polyline class="ln" points="'+P.map((p,n)=>x(n).toFixed(1)+','+y(p.v).toFixed(1)).join(' ')+'"/>';
+    P.forEach((p,n)=>{const b=Math.min(24,bw-2),t=y(p.v),r=Math.min(4,base-t);
+      const mark=linie?'<circle class="dot'+(zeigen(n)?' on':'')+'" cx="'+x(n)+'" cy="'+t+'" r="4"/>':'<path class="col" d="M'+(x(n)-b/2)+' '+base+'V'+(t+r)+'q0 -'+r+' '+r+' -'+r+'h'+(b-2*r)+'q'+r+' 0 '+r+' '+r+'V'+base+'z"/>';
+      const anker=n===0&&bw<50?'start':n===P.length-1&&bw<50?'end':'middle',ax=anker==='start'?0:anker==='end'?W:x(n);
+      g+=hit(p,'<rect class="hit" x="'+(bw*n)+'" y="0" width="'+bw+'" height="'+base+'"/>'+mark)
+        +(zeigen(n)?'<text class="val" x="'+ax+'" y="'+(linie&&n===P.length-1&&eng(n)&&t+20<base?t+20:t-8)+'" text-anchor="'+anker+'">'+esc(zahl(p.v))+'</text>':'')
+        +(P.length<=6||n%schritt===0&&P.length-1-n>=schritt*.7||n===P.length-1?'<text x="'+ax+'" y="'+(base+17)+'" text-anchor="'+anker+'">'+esc(p.l)+'</text>':'')});
+    g='<svg viewBox="0 0 '+W+' '+H+'" role="group" aria-label="'+esc(d.titel)+'"><line class="ax" x1="0" x2="'+W+'" y1="'+base+'" y2="'+base+'"/>'+g+'</svg>';
+  }
+  return '<figure class="graf"><figcaption><b>'+esc(d.titel)+'</b>'+(d.unter?'<span>'+esc(d.unter)+'</span>':'')+'</figcaption>'+g
+    +(d.typ==='balken'?'':'<div class="fuss"><details><summary>Als Tabelle</summary><table>'+P.map(p=>'<tr><th scope="row">'+esc(p.l)+'</th><td>'+esc(mit(p.v))+'</td></tr>').join('')+'</table></details><p class="tip" aria-live="polite"></p></div>')
+    +'<p class="qu">'+(d.hinweis?esc(d.hinweis)+' ':'')+'Daten: '+(d.u?'<a href="'+esc(d.u)+'" target="_blank" rel="noopener">'+esc(d.quelle)+'</a>':esc(d.quelle))+'</p></figure>';
+};
+const NAME='Wissenschaft & Fakten';
+const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesellschaft:'Gesellschaft',natur:'Natur',kultur:'Kultur'};let katWahl=null;
+const nr=p=>p.nr?' · Nr. '+esc(p.nr):'';
+// Jeder Beitrag: Fachgebiet, „Die Meldung“, „Was die Forschung sagt“ mit vollem Inhalt, „Die Studien“.
+const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><h2 class="lab fz '+(KAT[p.kat]?p.kat:'')+'"><i></i><span>'+(KAT[p.kat]||esc(NAME))+'</span><i></i></h2>'
+  +(p.meldung?'<h3 class="eb">Die Meldung'+nr(p)+'</h3><p class="ml">'+esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+'&nbsp;<i class="pf"></i></a></p>':'')
+  +'<h3 class="eb">Was die Forschung sagt'+(p.meldung?'':nr(p))+'</h3><p class="q">'+esc(p.behauptung||p.frage||p.thema)+'</p>'
+  +(p.kurz||p.urteil?'<p class="kz">'+(p.urteil?'<b class="urt">'+esc(p.urteil)+'.</b> ':'')+esc(p.kurz||'')+'</p>':'')+grafik(p.daten)
+  +'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="b">'+esc(p.bezug)+'</p>':'')
+  +(p.grenzen?'<p class="b"><b>Was wir nicht wissen:</b> '+esc(p.grenzen)+'</p>':'')
+  +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+(l.kern?'<span class="kern">'+esc(l.kern)+'</span>':'')+'</p>').join('')
+  +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Teilen</button></p>':'')+'</article>';
+let heftNr=null;
+const drawPapers=()=>{
+  const latest=[...ISS].sort((a,b)=>b.d.localeCompare(a.d))[0],nr=heftNr||(latest&&latest.nr);
+  $('fHeute').textContent=heftNr&&latest&&String(heftNr)!==String(latest.nr)?'Ausgabe Nr. '+heftNr:'Heutige Ausgabe';
+  $('fHeute').setAttribute('aria-pressed',mode==='heute');$('fAlle').setAttribute('aria-pressed',mode==='alle');
+  if(mode==='heute'){const xs=PAP.filter(p=>String(p.nr)===String(nr)&&!p.archiv).sort((a,b)=>!!b.urteil-!!a.urteil);
+    $('papers').innerHTML=xs.length?xs.map(card).join(''):'<p class="tw">Zu dieser Ausgabe gibt es noch keine Studien.</p>';return}
+  const xs=PAP.filter(p=>!katWahl||p.kat===katWahl);
+  $('papers').innerHTML='<div class="kat" role="group" aria-label="Fachgebiet">'+Object.keys(KAT).map(k=>'<button type="button" class="fz '+k+'" data-kat="'+k+'" aria-pressed="'+(k===katWahl)+'">'+KAT[k]+'</button>').join('')+'</div>'+(xs.length?xs.map(card).join(''):'<p class="tw">In diesem Fach gibt es noch keine Studien.</p>');
+};
+const zeigTip=e=>{const m=e.target.closest&&e.target.closest('.pt');if(!m)return;const t=m.closest('.graf').querySelector('.tip');if(!t)return;t.textContent='';const b=document.createElement('b');b.textContent=m.dataset.v;t.append(b,' '+m.dataset.t)};
+for(const ev of ['pointerover','focusin','click'])$('papers').addEventListener(ev,zeigTip);
+$('papers').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.kat){katWahl=katWahl===b.dataset.kat?null:b.dataset.kat;drawPapers()}
+  if(b.dataset.heft){const i=ISS.find(x=>String(x.nr)===b.dataset.heft);if(i){if(!cur||cur.f!==i.f||$('reader').hidden)open(i);show('v-post')}}
+  if(b.dataset.teil){const url=new URL('#forschung/'+b.dataset.teil,location.href).href,p=PAP.find(x=>x.id===b.dataset.teil);
+    try{if(navigator.share){await navigator.share({title:NAME+' · Wiener Frühpost',text:(p.behauptung||p.frage)+(p.urteil?' '+p.urteil+'.':''),url});return}}catch(x){if(x&&x.name==='AbortError')return}
+    try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(x){toast(url)}}
+});
+$('fHeute').addEventListener('click',()=>{if(mode==='heute')heftNr=null;mode='heute';drawPapers()});$('fAlle').addEventListener('click',()=>{mode='alle';drawPapers()});
+
+let srcNr=null;
+const drawSources=(nr)=>{
+  if(nr!==undefined)srcNr=nr;
+  const k=$('sq').value.trim().toLowerCase(),t=$('styp').value;
+  const xs=SRC.filter(s=>(!srcNr||String(s.nr)===String(srcNr))&&(!t||s.typ===t)&&(!k||(s.m+' '+s.med+' '+s.tit+' '+s.rub).toLowerCase().includes(k))).sort((a,b)=>b.d.localeCompare(a.d));
+  $('srcAll').hidden=!srcNr;$('srcNr').textContent=srcNr?'Quellen der Ausgabe Nr. '+srcNr:'Jede Quelle jeder Ausgabe';
+  const c=x=>xs.filter(s=>s.typ===x).length;
+  $('kpi').innerHTML=[['Quellen',xs.length],['Primär',c('Primär')],['Agentur',c('Agentur')],['Presse',c('Presse')],['Sekundär',c('Sekundär')]].map(([l,v])=>'<div><b>'+v+'</b><span class="tw">'+l+'</span></div>').join('');
+  $('sources').innerHTML=xs.map(s=>'<div class="src"><p class="tw">'+esc(day(s.d))+' · Nr. '+esc(s.nr)+' · '+esc(s.rub)+' · '+esc(s.typ)+'</p><p>'+esc(s.m)+'</p><p>'+esc(s.med)+': <a href="'+esc(s.u)+'" target="_blank" rel="noopener">'+esc(s.tit)+'</a></p></div>').join('')||'<p class="tw">Nichts gefunden.</p>';
+};
+$('sq').addEventListener('input',()=>drawSources());$('styp').addEventListener('input',()=>drawSources());$('srcAll').addEventListener('click',()=>drawSources(null));
+
+const standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
+if(!standalone&&/iPhone|iPad/.test(navigator.userAgent))$('inst').hidden=false;
+
+
+const goTo=t=>{const [v,id]=String(t).split('/');
+  if(v==='forschung'){const p=id&&PAP.find(x=>x.id===id);heftNr=p?p.nr:(cur&&!$('reader').hidden?cur.nr:null);mode='heute';drawPapers();show('v-forschung');if(p)history.replaceState(null,'','#forschung/'+id);
+    const k=p&&$('fc-'+id);if(k){k.scrollIntoView({block:'start'});k.focus({preventScroll:true})}else $('v-forschung').scrollTop=0}
+  else if(v==='quellen'){$('sq').value='';$('styp').value='';drawSources(cur&&cur.nr);show('v-quellen')}else if(v==='ausgaben'){$('reader').hidden=true;$('list').hidden=false;show('v-post');$('v-post').scrollTop=0}else if(v==='post'){show('v-post')}};
+window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const t=e.data&&e.data.fruehpost;if(t)goTo(t)});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^(forschung|quellen|ausgaben)(\/|$)/.test(h)&&!(h==='forschung'&&!$('v-forschung').hidden))goTo(h)});
+let last=0;
+const refresh=async(manual)=>{
+  bust='v='+Date.now();last=Date.now();
+  const keep=cur;
+  [ISS,PAP,SRC]=await Promise.all([get('data/ausgaben.json'),get('data/forschung.json'),get('data/quellen.json')]);
+  const newest=[...ISS].sort((a,b)=>b.d.localeCompare(a.d)||String(b.nr).localeCompare(String(a.nr)))[0];
+  const reading=!$('reader').hidden;
+  drawPapers();drawSources();
+  drawIssues();
+  if(keep&&reading){
+    const target=(newest&&newest.f!==keep.f&&manual!==true)?newest:(ISS.find(i=>i.f===keep.f)||newest);
+    if(target===keep||target.f===keep.f){try{keepY=$('frame').contentWindow.scrollY||0}catch(e){keepY=0}}
+    open(target);
+  }
+  if(manual===true)toast('Aktualisiert');
+};
+const pull=(scroller,target)=>{let y0=null,armed=false;
+  target.addEventListener('touchstart',e=>{y0=(scroller.scrollTop<=0)?e.touches[0].clientY:null;armed=false},{passive:true});
+  target.addEventListener('touchmove',e=>{if(y0===null)return;const dy=e.touches[0].clientY-y0;armed=dy>80;$('ptr').classList.toggle('on',dy>30)},{passive:true});
+  target.addEventListener('touchend',()=>{$('ptr').classList.remove('on');if(armed){armed=false;refresh(true)}y0=null},{passive:true});
+};
+for(const v of document.querySelectorAll('.view'))pull(v,v);
+$('frame').addEventListener('load',()=>{try{const d=$('frame').contentDocument;pull(d.scrollingElement||d.documentElement,d)}catch(e){}});
+// iOS legt Web-Apps im Hintergrund schlafen; danach reagiert der eingebettete Rahmen oft nicht mehr auf Tipper.
+// Darum beim Zurückkehren die geöffnete Ausgabe immer frisch laden und die Leseposition wiederherstellen.
+let keepY=0;
+$('frame').addEventListener('load',()=>{if(keepY){try{$('frame').contentWindow.scrollTo(0,keepY)}catch(e){}keepY=0}});
+// Wurde die App selbst geändert, beim Zurückkehren einmal neu laden, damit keine alte Fassung stehen bleibt.
+let huelle=null;window.huelleAktuell=true;
+const pruefeHuelle=async()=>{try{const t=await(await fetch('index.html',{cache:'no-store'})).text();if(huelle&&t!==huelle)location.reload();huelle=t}catch(e){}};
+pruefeHuelle();
+const revive=()=>{
+  pruefeHuelle();
+  if(Date.now()-last>60000){refresh(false);return}
+  if(!$('reader').hidden&&cur){try{keepY=$('frame').contentWindow.scrollY||0}catch(e){keepY=0}$('frame').src=cur.f+'?v='+Date.now()}
+};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')revive()});
+window.addEventListener('pageshow',e=>{if(e.persisted)revive()});
+
+(async()=>{
+  last=Date.now();
+  [ISS,PAP,SRC]=await Promise.all([get('data/ausgaben.json'),get('data/forschung.json'),get('data/quellen.json')]);
+  drawIssues();drawPapers();drawSources();
+  const h=location.hash.slice(1);if(/^(forschung|quellen|ausgaben)(\/|$)/.test(h))goTo(h);
+})();
+
+if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js?v=8').then(r=>r.update()).catch(()=>{})}catch(e){}}
+}
+</script>
+</body>
+</html>
