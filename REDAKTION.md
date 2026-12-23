@@ -1,6 +1,6 @@
 # Wiener Frühpost – Redaktionsanleitung
 
-Einzige verbindliche Anleitung für jede Ausgabe. Was hier nicht steht, gilt nicht. Bei Zweifel entscheidet die Formatvorgabe (Abschnitt 3).
+Einzige verbindliche Anleitung für jede Ausgabe. Was hier nicht steht, gilt nicht. **Nur am 24. Dezember 2026 gilt zusätzlich Abschnitt 10 (Weihnachtsausgabe).** Bei Zweifel entscheidet die Formatvorgabe (Abschnitt 3).
 
 ## 1. Konzept
 
@@ -199,3 +199,20 @@ Neue Einträge an den Anfang der Arrays, die eines Tages in der Reihenfolge der 
 7. Schlusskontrolle: Rubriken ausgewogen (4 · 3 · 3 · 2)? Steht am Ende jeder Meldung der Quellenname? „Heute vor 100 Jahren“: Datum auf der Titelseite geprüft, Meldung wirklich in der verlinkten Ausgabe gelesen? Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Forschungszeilen aus zwei Fachgebieten, jede mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil in der Forschungszeile aus den verlinkten Studien? Steht unter jedem Todesfall „Zur Person“? Jede Hintergrundzeile geöffnet, gelesen und belegt? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jede Forschungszeile zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen? Steht unter „Was wir wissen“ nur, was die Studie belegt? Alle Uhrzeiten in der Form „19 Uhr“?
 8. Daten ergänzen, committen („Frühpost Nr. X“), nach main pushen.
 9. Kurze Benachrichtigung: „Die Frühpost ist da: [Titel]“ mit https://drwkisling.github.io/fruehpost/
+
+## 10. Weihnachtsausgabe (nur Nr. 15, Donnerstag, 24. Dezember 2026)
+
+Vom Herausgeber am 23. Dezember 2026 freigegeben. Gilt nur für diese eine Ausgabe, ab dem 25. Dezember wieder alles wie sonst. Sie ist die reguläre Ausgabe des Tages, keine zusätzliche. Alle übrigen Regeln (Aufbau 4 · 3 · 3 · 2, Maße, Quellen, Forschung, Lektorat, Daten) gelten unverändert. Weihnachtlich sind vor allem die Themen.
+
+**Gestaltung, drei Abweichungen und keine weitere:**
+1. Zwischen `</header>` und `<p class="greet"><b>Heute vor 100 Jahren</b>` steht der Inhalt von `ausgaben/kopf-weihnachten.html` (Tannenzweig und „Weihnachtsausgabe“), unverändert übernommen. Er ist die einzige Ausnahme vom Verbot weiterer Symbole.
+2. Der Fuß lautet „Frohe Weihnachten. Bis morgen um sieben.“ statt „Einen schönen Donnerstag. …“.
+3. `og:title` lautet „Wiener Frühpost · Weihnachtsausgabe · 24. Dezember 2026“. In `data/ausgaben.json` beginnt `s` mit „Weihnachtsausgabe“.
+
+**Themen:** Große Nachrichten vom Morgen gehen immer vor. Bei gleichem Gewicht gewinnt das weihnachtliche Thema. Die folgenden Vorschläge am Morgen neu abrufen und prüfen, was nicht hält oder nicht passt, ersetzen:
+- **Heute vor 100 Jahren:** Wetter für Wien zum Heiligen Abend, „Heiter, strenger Frost“ (Innsbrucker Nachrichten, 24. Dezember 1926, https://diglib.uibk.ac.at/download/pdf/3909647.pdf, gegen Ende des Textes, mit WebFetch ab `offset` 100000).
+- **Welttheater:** Feiertagswaffenruhe in der Ukraine, mit dem Stand vom Morgen, dazu Forschungszeile Geschichte zum Weihnachtsfrieden 1914 (Brown und Seaton, „Christmas Truce“, 1984; Jürgs, „Der kleine Frieden im Großen Krieg“, 2003). Weihnachtsgeschäft in Österreich, dazu Forschungszeile Ökonomie zum Wert von Geschenken (Waldfogel, „The Deadweight Loss of Christmas“, American Economic Review, 1993; spätere Studien widersprechen, Überblick: https://www.aeaweb.org/research/did-holiday-gift-giving-just-create-loss). Christmette im Petersdom.
+- **Wien:** U-Bahn in der Heiligen Nacht (https://wienerbezirksblatt.at/feiertagsfahrplan-der-wiener-linien-2026/). Christbaumverkauf bis 20 Uhr, dazu Hintergrund Geschichte: Fanny Arnsteins Christbaum von 1814 (https://www.geschichtewiki.wien.gv.at/Weihnachtsbaum). Kinderkrippenandacht im Stephansdom, 15 Uhr.
+- **Für Aug' und Ohr:** Kunsthistorisches Museum, „Kopf & Kragen“, bis 15 Uhr (https://www.khm.at/besuch). Böhmische Hirtenmesse, Karlskirche, 16 Uhr (https://www.meinbezirk.at/wien/c-lokales/wiens-kirchen-feiern-mit-messen-und-krippenspielen-weihnachten_a9058085), dazu Forschungszeile Kultur zum gemeinsamen Singen (Pearce, Launay und Dunbar, „The ice-breaker effect“, Royal Society Open Science, 2015). Turmblasen am Stephansdom, 22.30 Uhr (https://www.stephansplatz-wien.at/stephansdom-weihnachten/).
+- **Fundstück:** „O Tannenbaum“ war zuerst ein Liebeslied über Untreue (https://www.evangelisch.de/inhalte/237313/16-12-2026/wie-o-tannenbaum-zum-weihnachtslied-wurde).
+- **Wiener Wort:** das Christkindl.
