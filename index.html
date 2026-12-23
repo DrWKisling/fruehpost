@@ -128,7 +128,7 @@ nav button .neu{position:relative;top:-1px}
   <div class="wrap">
     <span class="tw">Der Faktencheck der Wiener Frühpost</span>
     <h1>Geh, wirklich?</h1>
-    <p class="lead2">Was in den Nachrichten behauptet wird, was die Forschung dazu weiß und was offen bleibt. Mit Daten und Studien zum Nachlesen.</p>
+    <p class="lead2">Faktenchecks, Zahlen und Geschichten hinter den Meldungen. Mit Daten und Studien zum Nachlesen.</p>
     <div class="seg" role="group" aria-label="Auswahl"><button id="fHeute" type="button" aria-pressed="true">Heutige Ausgabe</button><button id="fAlle" type="button" aria-pressed="false">Alle Themen</button></div>
     <div id="papers"></div>
   </div>
@@ -212,15 +212,15 @@ const grafik=d=>{
     g='<div class="hb">'+P.map(p=>'<div><span>'+esc(p.l)+'</span><i style="width:'+(p.v/max*72).toFixed(1)+'%"></i><b>'+esc(mit(p.v))+'</b></div>').join('')+'</div>';
   }else{
     const W=340,top=26,h=150,base=top+h,bw=W/P.length,y=v=>base-v/max*h,x=n=>bw*n+bw/2;H=base+24;
-    const iMax=P.findIndex(p=>p.v===max),eng=n=>bw<50&&n>0&&y(P[n-1].v)<y(P[n].v)+4,zeigen=n=>P.length<=6||n===iMax||(n===P.length-1&&!eng(n)),schritt=Math.ceil(P.length/6);
+    const iMax=P.findIndex(p=>p.v===max),eng=n=>bw<50&&n>0&&y(P[n-1].v)<y(P[n].v)+4,zeigen=n=>P.length<=6||n===iMax||(n===P.length-1&&(P.length>12||!eng(n))),schritt=Math.ceil(P.length/6);
     const linie=P.length>12;
     if(linie)g+='<polyline class="ln" points="'+P.map((p,n)=>x(n).toFixed(1)+','+y(p.v).toFixed(1)).join(' ')+'"/>';
     P.forEach((p,n)=>{const b=Math.min(24,bw-2),t=y(p.v),r=Math.min(4,base-t);
       const mark=linie?'<circle class="dot'+(zeigen(n)?' on':'')+'" cx="'+x(n)+'" cy="'+t+'" r="4"/>':'<path class="col" d="M'+(x(n)-b/2)+' '+base+'V'+(t+r)+'q0 -'+r+' '+r+' -'+r+'h'+(b-2*r)+'q'+r+' 0 '+r+' '+r+'V'+base+'z"/>';
       const anker=n===0&&bw<50?'start':n===P.length-1&&bw<50?'end':'middle',ax=anker==='start'?0:anker==='end'?W:x(n);
       g+=hit(p,'<rect class="hit" x="'+(bw*n)+'" y="0" width="'+bw+'" height="'+base+'"/>'+mark)
-        +(zeigen(n)?'<text class="val" x="'+ax+'" y="'+(t-8)+'" text-anchor="'+anker+'">'+esc(zahl(p.v))+'</text>':'')
-        +(P.length<=6||n%schritt===0&&n<P.length-schritt/2||n===P.length-1?'<text x="'+ax+'" y="'+(base+17)+'" text-anchor="'+anker+'">'+esc(p.l)+'</text>':'')});
+        +(zeigen(n)?'<text class="val" x="'+ax+'" y="'+(linie&&n===P.length-1&&eng(n)&&t+20<base?t+20:t-8)+'" text-anchor="'+anker+'">'+esc(zahl(p.v))+'</text>':'')
+        +(P.length<=6||n%schritt===0&&P.length-1-n>=schritt*.7||n===P.length-1?'<text x="'+ax+'" y="'+(base+17)+'" text-anchor="'+anker+'">'+esc(p.l)+'</text>':'')});
     g='<svg viewBox="0 0 '+W+' '+H+'" role="group" aria-label="'+esc(d.titel)+'"><line class="ax" x1="0" x2="'+W+'" y1="'+base+'" y2="'+base+'"/>'+g+'</svg><p class="tip" aria-live="polite"></p>';
   }
   return '<figure class="graf"><figcaption><b>'+esc(d.titel)+'</b>'+(d.unter?'<span>'+esc(d.unter)+'</span>':'')+'</figcaption>'+g
@@ -233,9 +233,9 @@ const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"
   +'<p class="q">'+esc(p.behauptung||p.frage||p.thema)+'</p>'+(p.urteil?'<p class="urt '+esc(ART[p.urteil]||'offen')+'">'+esc(p.urteil)+'</p>':'')
   +(p.kurz?'<p class="kz">'+esc(p.kurz)+'</p>':'')+grafik(p.daten)
   +(p.grenzen?'<p class="b"><b>Was wir nicht wissen:</b> '+esc(p.grenzen)+'</p>':'')
-  +(p.id?'<details class="mehr"><summary>Forschungsstand im Detail</summary>':'')+'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="b">'+esc(p.bezug)+'</p>':'')+(p.id?'</details>':'')
+  +(p.urteil?'<details class="mehr"><summary>Forschungsstand im Detail</summary>':'')+'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="b">'+esc(p.bezug)+'</p>':'')+(p.urteil?'</details>':'')
   +'<p class="lh">Zum Nachlesen</p>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+(l.kern?'<span class="kern">'+esc(l.kern)+'</span>':'')+'</p>').join('')
-  +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Faktencheck teilen</button></p>':'')+'</article>';
+  +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Teilen</button></p>':'')+'</article>';
 let heftNr=null;
 const drawPapers=()=>{
   const latest=[...ISS].sort((a,b)=>b.d.localeCompare(a.d))[0],nr=heftNr||(latest&&latest.nr);

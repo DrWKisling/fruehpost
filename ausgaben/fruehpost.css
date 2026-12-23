@@ -104,5 +104,7 @@ ul.items li:first-child::before{top:12px}
 .fc.ja::before{background:var(--rust)}
 .fc.halb::before{background:linear-gradient(90deg,var(--rust) 50%,transparent 50%)}
 .fc.offen::before{content:"?";display:grid;place-items:center;font:700 11px/1 "Source Serif 4",Georgia,serif}
-.fc:hover,.fc:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.tief{display:block;width:fit-content;padding:7px 0;font-size:16px}
+.tief::after{content:" →"}
+.fc:hover,.fc:focus-visible,.tief:hover,.tief:focus-visible{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){.pur .cal tr{padding:0 0 16px}.pur .cal td{padding:0}}

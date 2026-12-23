@@ -57,6 +57,197 @@
  {
   "d": "2026-12-22",
   "nr": "13",
+  "id": "13-iran-oel",
+  "rub": "Geschichte",
+  "thema": "Rohstoffe & Konflikt",
+  "frage": "Als Irans Öl stillstand",
+  "kurz": "1951 verstaatlichte Iran sein Öl. Ein Boykott ließ die Förderung binnen Monaten fast auf null fallen.",
+  "daten": {
+   "typ": "balken",
+   "titel": "Vom Ölriesen zum Stillstand",
+   "unter": "Irans Ölförderung, Fass pro Tag, ungefähre Werte",
+   "einheit": "Fass",
+   "punkte": [
+    {
+     "l": "vor dem Boykott",
+     "v": 600000
+    },
+    {
+     "l": "Juli 1951 bis Juli 1953",
+     "v": 20000
+    }
+   ],
+   "hinweis": "Vor dem Boykott waren es laut Studie mehr als 600.000 Fass.",
+   "quelle": "Clawson und Sassanpour (1987)",
+   "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C"
+  },
+  "befund": "Im März 1951 verstaatlichte das iranische Parlament die britisch kontrollierte Anglo-Iranian Oil Company. London verhängte Sanktionen, und Tanker mieden iranisches Öl. Im August 1953 stürzte ein von den USA und Großbritannien geplanter Putsch Premier Mohammad Mossadegh. Patrick Clawson und Cyrus Sassanpour untersuchen, wie die Wirtschaft den Verlust fast aller Deviseneinnahmen verkraftete. Für sie ist Iran ein extremer Fall, an dem sich zeigen lässt, wie sich Volkswirtschaften an Schocks anpassen.",
+  "bezug": "Auch heute geht es darum, wer iranisches Öl auf den Weltmarkt lässt. Die USA blockieren seit Juli erneut die iranischen Häfen.",
+  "lit": [
+   {
+    "a": "Patrick Clawson, Cyrus Sassanpour",
+    "j": 1987,
+    "t": "Adjustment to a Foreign Exchange Shock: Iran, 1951–1953",
+    "z": "International Journal of Middle East Studies",
+    "u": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/adjustment-to-a-foreign-exchange-shock-iran-19511953/6A74D943627801D8FE92DF0047B7F45C",
+    "kern": "Wie Irans Wirtschaft zwei Jahre fast ohne Öleinnahmen auskam."
+   }
+  ]
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
+  "id": "13-uno-1961",
+  "rub": "Geschichte",
+  "thema": "Vereinte Nationen",
+  "frage": "Als die UNO führerlos war",
+  "kurz": "1961 starb Generalsekretär Dag Hammarskjöld bei einem Flugzeugabsturz. Warum die Maschine abstürzte, ist bis heute ungeklärt.",
+  "grenzen": "Der UNO-Ermittler hält einen Angriff von außen weiter für möglich, ebenso Sabotage oder menschliches Versagen. In den Archiven einzelner Staaten liegen vermutlich noch unveröffentlichte Hinweise.",
+  "befund": "Hammarskjöld war am 18. September 1961 unterwegs zu Verhandlungen über den Konflikt im Kongo, als sein Flugzeug bei Ndola im heutigen Sambia abstürzte. Die Sowjetunion wollte das Amt danach durch ein Dreiergremium ersetzen, die USA lehnten ab. Am 3. November 1961 ernannte die Generalversammlung den Burmesen U Thant zum geschäftsführenden Generalsekretär. Er blieb zehn Jahre. Die Historikerin Susan Williams trug Hinweise auf eine Vertuschung zusammen und stieß damit eine neue Untersuchung der UNO an.",
+  "bezug": "Auch Pollard soll nur überbrücken. U Thants Beispiel zeigt, dass aus einem Übergang eine Ära werden kann.",
+  "lit": [
+   {
+    "a": "Susan Williams",
+    "j": 2011,
+    "t": "Who Killed Hammarskjöld? The UN, the Cold War and White Supremacy in Africa",
+    "z": "Buch, Hurst",
+    "u": "https://www.hurstpublishers.com/?p=14822",
+    "kern": "Die Autorin hält Sabotage für wahrscheinlich, einen endgültigen Beweis hat sie nicht."
+   },
+   {
+    "a": "Vereinte Nationen",
+    "j": 2024,
+    "t": "63 years later: mystery still surrounds death of UN chief Hammarskjöld",
+    "z": "UN News",
+    "u": "https://news.un.org/en/story/2024/10/1155876",
+    "kern": "Stand der UNO-Untersuchung."
+   }
+  ]
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
+  "id": "13-inflation",
+  "rub": "In Zahlen",
+  "thema": "Konsum & Preise",
+  "frage": "So stiegen die Preise seit 2010",
+  "kurz": "Der große Schub kam 2022 mit 8,6 Prozent. Mit 3,1 Prozent liegt die Inflation heuer noch immer über den Werten der meisten Jahre davor.",
+  "daten": {
+   "typ": "verlauf",
+   "titel": "2022 kam der Preisschock",
+   "unter": "Inflationsrate in Österreich, Jahresdurchschnitt in Prozent",
+   "einheit": "Prozent",
+   "punkte": [
+    {
+     "l": "2010",
+     "v": 1.9
+    },
+    {
+     "l": "2011",
+     "v": 3.3
+    },
+    {
+     "l": "2012",
+     "v": 2.4
+    },
+    {
+     "l": "2013",
+     "v": 2.0
+    },
+    {
+     "l": "2014",
+     "v": 1.7
+    },
+    {
+     "l": "2015",
+     "v": 0.9
+    },
+    {
+     "l": "2016",
+     "v": 0.9
+    },
+    {
+     "l": "2017",
+     "v": 2.1
+    },
+    {
+     "l": "2018",
+     "v": 2.0
+    },
+    {
+     "l": "2019",
+     "v": 1.5
+    },
+    {
+     "l": "2020",
+     "v": 1.4
+    },
+    {
+     "l": "2021",
+     "v": 2.8
+    },
+    {
+     "l": "2022",
+     "v": 8.6
+    },
+    {
+     "l": "2023",
+     "v": 7.8
+    },
+    {
+     "l": "2024",
+     "v": 2.9
+    },
+    {
+     "l": "2025",
+     "v": 3.6
+    },
+    {
+     "l": "2026",
+     "v": 3.1
+    }
+   ],
+   "hinweis": "2026 ist eine Prognose.",
+   "quelle": "Statistik Austria und Wifo, zusammengestellt von der WKO, Dezember 2026",
+   "u": "https://www.wko.at/statistik/prognose/inflation.pdf"
+  },
+  "befund": "Von 2012 bis 2021 blieb die Inflation in Österreich unter drei Prozent. 2022 sprang sie auf 8,6 Prozent, 2023 waren es 7,8. Nach einer Beruhigung zog sie 2025 wieder auf 3,6 Prozent an. Am stärksten trug damals Strom bei, der um 37,3 Prozent teurer wurde, vor allem weil die Strompreisbremse auslief.",
+  "bezug": "Eine sinkende Inflationsrate heißt nicht, dass die Preise fallen. Sie steigen nur langsamer.",
+  "lit": [
+   {
+    "a": "Statistik Austria",
+    "j": 2026,
+    "t": "Verbraucherpreisindex, Jahr 2025",
+    "z": "Pressemitteilung",
+    "u": "https://www.statistik.at/fileadmin/announcement/2026/01/20260119VPIJahr2025.pdf",
+    "kern": "Strom war 2025 der stärkste Preistreiber."
+   }
+  ]
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
+  "id": "13-danzer",
+  "rub": "Studie",
+  "thema": "Sprache & Musik",
+  "frage": "Warum Danzer im Dialekt sang",
+  "kurz": "Dialekt galt in den Siebzigern als Sprache der Unterschicht. Der Austropop machte daraus ein Mittel des Protests.",
+  "befund": "Andrea Samwald hat in ihrer Diplomarbeit an der Universität Wien Lieder von Wolfgang Ambros, Georg Danzer und Rainhard Fendrich untersucht. Bei Ambros und Danzer ist der Dialekt die Grundsprache, Fendrich singt eher gehobene Umgangssprache. Alle drei setzen die Sprache gezielt ein, oft für Gesellschaftskritik, Ironie oder Sarkasmus.",
+  "bezug": "Wer die Fotos im Museum 15 gesehen hat, hört die Lieder danach vielleicht anders.",
+  "lit": [
+   {
+    "a": "Andrea Samwald",
+    "j": 2016,
+    "t": "„Soziale Bedeutung“ von Sprache im Spiegel des Austropop",
+    "z": "Diplomarbeit, Universität Wien",
+    "u": "https://utheses.univie.ac.at/detail/38430",
+    "kern": "Dialekt ist im Austropop ein bewusstes Stilmittel."
+   }
+  ]
+ },
+ {
+  "d": "2026-12-22",
+  "nr": "13",
   "rub": "Das große Welttheater",
   "thema": "Iran & Atomprogramm",
   "frage": "Halten Militärschläge ein Atomprogramm auf?",
