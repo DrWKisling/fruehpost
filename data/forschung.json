@@ -242,7 +242,7 @@
   "frage": "Als die UNO führerlos war",
   "kurz": "1961 starb Generalsekretär Dag Hammarskjöld bei einem Flugzeugabsturz. Warum die Maschine abstürzte, ist bis heute ungeklärt.",
   "grenzen": "Der UNO-Ermittler hält einen Angriff von außen weiter für möglich, ebenso Sabotage oder menschliches Versagen. In den Archiven einzelner Staaten liegen vermutlich noch unveröffentlichte Hinweise.",
-  "befund": "Hammarskjöld war am 18. September 1961 unterwegs zu Verhandlungen über den Konflikt im Kongo, als sein Flugzeug bei Ndola im heutigen Sambia abstürzte. Die Sowjetunion wollte das Amt danach durch ein Dreiergremium ersetzen, die USA lehnten ab. Am 3. November 1961 ernannte die Generalversammlung den Burmesen U Thant zum geschäftsführenden Generalsekretär. Er blieb zehn Jahre. Die Historikerin Susan Williams trug Hinweise auf eine Vertuschung zusammen und stieß damit eine neue Untersuchung der UNO an.",
+  "befund": "Hammarskjöld war am 18. September 1961 unterwegs zu Verhandlungen über den Konflikt im Kongo, als sein Flugzeug bei Ndola im heutigen Sambia abstürzte. Die Sowjetunion wollte das Amt danach durch ein Dreiergremium ersetzen, die USA lehnten ab. Am 3. November 1961 ernannte die Generalversammlung den Burmesen U Thant zum geschäftsführenden Generalsekretär. Er blieb zehn Jahre. Die Historikerin Susan Williams trug Hinweise auf eine Vertuschung zusammen und stieß damit eine neue Untersuchung der UNO an. Sie hält einen Angriff durch ein zweites Flugzeug für am wahrscheinlichsten, einen Beweis hat sie nicht.",
   "bezug": "Auch Pollard soll nur überbrücken. U Thants Beispiel zeigt, dass aus einem Übergang eine Ära werden kann.",
   "lit": [
    {
@@ -251,7 +251,7 @@
     "t": "Who Killed Hammarskjöld? The UN, the Cold War and White Supremacy in Africa",
     "z": "Hurst",
     "u": "https://www.hurstpublishers.com/?p=14822",
-    "kern": "Die Autorin hält Sabotage für wahrscheinlich, einen endgültigen Beweis hat sie nicht.",
+    "kern": "Die Autorin hält einen Angriff durch ein zweites Flugzeug für am wahrscheinlichsten, einen Beweis hat sie nicht.",
     "typ": "Fachbuch"
    },
    {
@@ -358,7 +358,7 @@
    "quelle": "Statistik Austria und Wifo, zusammengestellt von der WKO, Dezember 2026",
    "u": "https://www.wko.at/statistik/prognose/inflation.pdf"
   },
-  "befund": "Von 2012 bis 2021 blieb die Inflation in Österreich unter drei Prozent. 2022 sprang sie auf 8,6 Prozent, 2023 waren es 7,8. Nach einer Beruhigung zog sie 2025 wieder auf 3,6 Prozent an. Am stärksten trug damals Strom bei, der um 37,3 Prozent teurer wurde, vor allem weil die Strompreisbremse auslief.",
+  "befund": "Von 2012 bis 2021 blieb die Inflation in Österreich unter drei Prozent. 2022 sprang sie auf 8,6 Prozent, 2023 waren es 7,8. Für den Euroraum nennt eine EZB-Studie als Ursachen vor allem teure Energie, teure Lebensmittel und Lieferengpässe. Der enge Arbeitsmarkt trug wenig bei. Nach einer Beruhigung zog sie 2025 wieder auf 3,6 Prozent an. Am stärksten trug damals Strom bei, der um 37,3 Prozent teurer wurde, vor allem weil die Strompreisbremse auslief.",
   "bezug": "Eine sinkende Inflationsrate heißt nicht, dass die Preise fallen. Sie steigen nur langsamer.",
   "lit": [
    {
@@ -367,7 +367,7 @@
     "t": "What caused the euro area post-pandemic inflation?",
     "z": "EZB, Occasional Paper 343",
     "u": "https://econpapers.repec.org/RePEc:ecb:ecbops:2024343",
-    "kern": "Die Studie führt den Schub im Euroraum auf Energie- und Lebensmittelpreise, gestörte Lieferketten und einen engen Arbeitsmarkt zurück.",
+    "kern": "Den Schub im Euroraum trieben vor allem Energie, Lebensmittel und Lieferengpässe, der enge Arbeitsmarkt trug wenig bei.",
     "typ": "Arbeitspapier"
    },
    {
