@@ -6,3 +6,6 @@ document.addEventListener('click',e=>{
   const ziel=a.getAttribute('href').split('#')[1];
   if(window.parent&&window.parent!==window){e.preventDefault();window.parent.postMessage({fruehpost:ziel},'*')}
 });
+// Eine auf dem Handy offen gebliebene alte App-Fassung kennt huelleAktuell nicht: dann die ganze App einmal neu laden.
+try{const p=window.parent;if(p!==window&&p.document.getElementById('frame')&&!p.huelleAktuell&&Date.now()-(+p.sessionStorage.getItem('neuGeladen')||0)>300000){
+  p.sessionStorage.setItem('neuGeladen',Date.now());p.location.reload()}}catch(e){}

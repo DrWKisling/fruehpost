@@ -1,5 +1,5 @@
-// Frühpost v6: immer frisch aus dem Netz, nur offline aus dem Zwischenspeicher.
-const C = 'fruehpost-v6';
+// Frühpost v7: immer frisch aus dem Netz, nur offline aus dem Zwischenspeicher.
+const C = 'fruehpost-v7';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())
