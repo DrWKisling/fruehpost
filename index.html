@@ -108,6 +108,9 @@ nav button .neu{position:relative;top:-1px}
 .chk summary::-webkit-details-marker{display:none}
 .chk summary::after{content:"+";margin-left:6px;font-size:16px}
 .chk details[open]>summary::after{content:"–"}
+.chk .q{margin:0 0 6px;font:600 22px/1.2 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;text-wrap:balance}
+.chk .kz{font-size:17px;line-height:1.45}
+.chk .kern{display:block;margin-top:2px;color:var(--ink)}
 .chk .lit{font:15px/1.5 "Source Serif 4",Georgia,serif;color:var(--leise);margin:0 0 8px}
 .chk .lit a{color:var(--ink)}
 .chk .akt{display:flex;gap:24px;margin:4px 0 0}
@@ -246,11 +249,14 @@ const grafik=d=>{
 const NAME='Wissenschaft & Fakten';
 const KAT={geschichte:'Geschichte',oekonomie:'Ökonomie',politik:'Politik',gesellschaft:'Gesellschaft',natur:'Natur',kultur:'Kultur'};let katWahl=null;
 const nr=p=>p.nr?' · Nr. '+esc(p.nr):'';
-// Jeder Beitrag: Meldung, kurze Zusammenfassung (mit Grafik, wenn vorhanden), Studien. Ältere Einträge ohne Meldung beginnen mit ihrer Frage.
-const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><h2 class="lab fz '+(KAT[p.kat]?p.kat:'')+'"><i></i><span>'+(p.meldung?'Die Meldung':'Die Frage')+nr(p)+'</span><i></i></h2>'
-  +'<p class="ml">'+(p.meldung?esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+'&nbsp;<i class="pf"></i></a>':esc(p.frage||p.thema))+'</p>'
-  +'<h3 class="eb">Was die Forschung sagt</h3><p>'+(p.urteil?'<b class="urt">'+esc(p.urteil)+'.</b> ':'')+esc(p.text||p.kurz||p.befund||p.w||'')+'</p>'+grafik(p.daten)
-  +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+'</p>').join('')
+// Jeder Beitrag: Fachgebiet, „Die Meldung“, „Was die Forschung sagt“ mit vollem Inhalt, „Die Studien“.
+const card=p=>'<article class="chk"'+(p.id?' id="fc-'+esc(p.id)+'" tabindex="-1"':'')+'><h2 class="lab fz '+(KAT[p.kat]?p.kat:'')+'"><i></i><span>'+(KAT[p.kat]||esc(NAME))+'</span><i></i></h2>'
+  +(p.meldung?'<h3 class="eb">Die Meldung'+nr(p)+'</h3><p class="ml">'+esc(p.meldung.t)+' <a href="'+esc(p.meldung.u)+'" target="_blank" rel="noopener">'+esc(p.meldung.med)+'&nbsp;<i class="pf"></i></a></p>':'')
+  +'<h3 class="eb">Was die Forschung sagt'+(p.meldung?'':nr(p))+'</h3><p class="q">'+esc(p.behauptung||p.frage||p.thema)+'</p>'
+  +(p.kurz||p.urteil?'<p class="kz">'+(p.urteil?'<b class="urt">'+esc(p.urteil)+'.</b> ':'')+esc(p.kurz||'')+'</p>':'')+grafik(p.daten)
+  +'<p class="b">'+esc(p.befund||p.w||'')+'</p>'+(p.bezug?'<p class="b">'+esc(p.bezug)+'</p>':'')
+  +(p.grenzen?'<p class="b"><b>Was wir nicht wissen:</b> '+esc(p.grenzen)+'</p>':'')
+  +'<h3 class="eb">'+((p.lit||[]).length>1?'Die Studien':'Die Studie')+'</h3>'+(p.lit||[{a:p.a,j:p.j,t:p.t,z:p.z,u:p.u}]).map(l=>'<p class="lit">'+esc(l.a)+' ('+esc(l.j)+'): <a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>. '+esc(l.z)+(l.kern?'<span class="kern">'+esc(l.kern)+'</span>':'')+'</p>').join('')
   +(p.id?'<p class="akt"><button type="button" data-heft="'+esc(p.nr)+'">Zur Ausgabe Nr. '+esc(p.nr)+'</button><button type="button" data-teil="'+esc(p.id)+'">Teilen</button></p>':'')+'</article>';
 let heftNr=null;
 const drawPapers=()=>{
@@ -268,7 +274,7 @@ $('papers').addEventListener('click',async e=>{const b=e.target.closest('button'
   if(b.dataset.kat){katWahl=katWahl===b.dataset.kat?null:b.dataset.kat;drawPapers()}
   if(b.dataset.heft){const i=ISS.find(x=>String(x.nr)===b.dataset.heft);if(i){if(!cur||cur.f!==i.f||$('reader').hidden)open(i);show('v-post')}}
   if(b.dataset.teil){const url=new URL('#forschung/'+b.dataset.teil,location.href).href,p=PAP.find(x=>x.id===b.dataset.teil);
-    try{if(navigator.share){await navigator.share({title:NAME+' · Wiener Frühpost',text:p.frage+(p.urteil?' '+p.urteil+'.':''),url});return}}catch(x){if(x&&x.name==='AbortError')return}
+    try{if(navigator.share){await navigator.share({title:NAME+' · Wiener Frühpost',text:(p.behauptung||p.frage)+(p.urteil?' '+p.urteil+'.':''),url});return}}catch(x){if(x&&x.name==='AbortError')return}
     try{await navigator.clipboard.writeText(url);toast('Link kopiert')}catch(x){toast(url)}}
 });
 $('fHeute').addEventListener('click',()=>{if(mode==='heute')heftNr=null;mode='heute';drawPapers()});$('fAlle').addEventListener('click',()=>{mode='alle';drawPapers()});
