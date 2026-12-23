@@ -100,7 +100,7 @@ ul.items li:first-child::before{top:12px}
 .pur .mast+.sec{margin-top:34px}
 .pur h2{display:flex;align-items:center;gap:14px;margin:0 0 12px;font:var(--titel-w) var(--rubrik)/36px var(--titel);color:var(--rot);white-space:nowrap}
 .pur h2::after{content:"";flex:1;height:1px;margin-top:4px;background:linear-gradient(90deg,var(--rot2),transparent)}
-.pur h3{margin:0 0 4px;font:var(--fett) 21px/27px var(--titel)}
+.pur h3{margin:0 0 4px;font:var(--fett) calc(21px*var(--tf))/27px var(--titel)}
 .pur ul.items li,.pur .sec p,.pur .cal td{text-wrap:pretty}
 .pur ul.items li{padding:0 0 24px;border:0}
 .pur ul.items li:last-child{padding-bottom:0}
@@ -108,30 +108,30 @@ ul.items li:first-child::before{top:12px}
 .pur ul.items+p,.pur h3~p+p{margin-top:24px}
 .pur .sec p:last-child{margin-bottom:0}
 /* Quelle am Ende der Meldung */
-.pur .more{padding:0;font:12.5px/18px var(--ui);color:var(--leise);white-space:nowrap}
+.pur .more{padding:0;font:13px/18px var(--ui);color:var(--leise);white-space:nowrap}
 .pur .more:hover,.pur .more:focus-visible{color:var(--rot)}
 .pur .cal,.pur .cal tbody,.pur .cal tr,.pur .cal td{display:block;width:auto;padding:0;border:0}
 .pur .cal tr{padding:0 0 24px}
 .pur .cal tr:last-child{padding:0}
-.pur .cal td:first-child{margin:0 0 1px;font:12.5px/18px var(--ui);color:var(--leise)}
+.pur .cal td:first-child{margin:0 0 1px;font:13px/18px var(--ui);color:var(--leise)}
 .pur .fact{padding:0}
-.pur .fact .k{display:block;font:12.5px/18px var(--ui);color:var(--leise)}
-.pur .fact .t{display:block;margin:0 0 4px;font:var(--fett) 21px/27px var(--titel)}
+.pur .fact .k{display:block;font:13px/18px var(--ui);color:var(--leise)}
+.pur .fact .t{display:block;margin:0 0 4px;font:var(--fett) calc(21px*var(--tf))/27px var(--titel)}
 /* Einstieg: Heute vor 100 Jahren, klein und mittig unter dem Kopf */
-.pur .greet{margin:20px auto 0;max-width:360px;text-align:center;text-wrap:balance;font-size:15px;line-height:22px;color:var(--leise)}
-.pur .greet b{display:block;margin:0 0 2px;font:var(--titel-w) 19px/25px var(--titel);color:var(--ink)}
-.pur .greet .src{display:block;margin-top:3px;font:12.5px/18px var(--ui);color:var(--leise)}
+.pur .greet{margin:20px auto 0;max-width:360px;text-align:center;text-wrap:balance;font-size:calc(var(--fs) - 1.5px);line-height:23px;color:var(--leise)}
+.pur .greet b{display:block;margin:0 0 2px;font:var(--titel-w) calc(19px*var(--tf))/25px var(--titel);color:var(--ink)}
+.pur .greet .src{display:block;margin-top:3px;font:13px/18px var(--ui);color:var(--leise)}
 .pur .greet+.sec{margin-top:36px}
 /* Schluss: die Tasse */
 .pur .foot{margin-top:46px;padding:22px 0 48px;border-top:3px double var(--ink);text-align:center}
 .pur .foot .rule{display:none}
 .pur .foot .logo{display:block;width:30px;height:32px;margin:0 auto 8px;color:var(--ink)}
-.pur .foot .tw{text-wrap:balance;margin:0 0 2px;font:12.5px/20px var(--ui);color:var(--leise)}
+.pur .foot .tw{text-wrap:balance;margin:0 0 2px;font:13px/20px var(--ui);color:var(--leise)}
 /* Forschungszeile: Brücke zu Wissenschaft & Fakten */
 .pur .fc{position:relative;display:grid;grid-template-columns:22px 1fr 18px;column-gap:8px;align-items:center;min-height:44px;margin:10px 0 0;padding:1px 0 2px 12px;row-gap:2px;border-left:1.500px solid var(--k);color:var(--ink)}
 .pur .fc::before{grid-area:1/1;width:22px;height:22px;color:var(--k)}
 .pur .fc::after{content:"";grid-area:1/3/3/4;width:17px;height:17px;background:var(--k);-webkit-mask:var(--pfeil) center/contain no-repeat;mask:var(--pfeil) center/contain no-repeat}
-.pur .fc b{grid-area:1/2;font:500 12.5px/22px var(--ui);color:var(--k)}
+.pur .fc b{grid-area:1/2;font:500 13px/22px var(--ui);color:var(--k)}
 .pur .fc span{grid-area:2/1/auto/3;font-size:calc(var(--fs) - 1.500px);line-height:21px;color:var(--leise)}
 .pur h2,.pur h3,.pur .greet,.pur .greet b,.pur .mast .dateline{font-variant-numeric:lining-nums}
 @media(max-width:350px){.pur h2{font-size:27px}.pur .mast .dateline{font-size:12px;gap:6px}}

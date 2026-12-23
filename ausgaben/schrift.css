@@ -1,9 +1,9 @@
 /* Schriften, Farben und Größen für Ausgabe und App. Nur hier ändern, dann bleibt alles ein Blatt.
    Marke: Name im Kopf · Titel: Rubriken und Überschriften · Text: alles zum Lesen · UI: Beschriftungen, Quellen, Bedienung.
    Weinrot steht für Zeitung und Nachrichten. Jedes Fachgebiet hat eine eigene Farbe: --k, als feine Linie --k2. */
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Newsreader:opsz,wght@6..72,300..500&family=Instrument+Sans:wght@400;500&display=swap");
-:root{--marke:"Cormorant Garamond",Georgia,serif;--titel:Newsreader,Georgia,serif;--titel-w:300;--rubrik:29px;--text:Newsreader,Georgia,serif;--text-w:300;--fett:500;--fs:16.5px;--lh:25px;--vor:19px;--vor-lh:28px;--ui:"Instrument Sans",system-ui,sans-serif;
---ink:#2a2726;--leise:#625b58;--rot:#8a1c2c;--rot2:#c9a9ad;--rand:max(6vw,20px)}
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:wght@400..600&family=Instrument+Sans:wght@400;500&display=swap");
+:root{--tf:1.09;--marke:"Cormorant Garamond",Georgia,serif;--titel:"EB Garamond",Georgia,serif;--titel-w:400;--rubrik:33px;--text:"EB Garamond",Georgia,serif;--text-w:400;--fett:500;--fs:19.5px;--lh:27px;--vor:22px;--vor-lh:30px;--ui:"Instrument Sans",system-ui,sans-serif;
+--ink:#2a2726;--leise:#534c49;--rot:#8a1c2c;--rot2:#c9a9ad;--rand:max(6vw,20px)}
 :root,.fz.geschichte,.k-geschichte,.fz.oekonomie,.k-oekonomie,.fz.politik,.k-politik,.fz.gesellschaft,.k-gesellschaft,.fz.natur,.k-natur,.fz.kultur,.k-kultur{--k:#625b58;--k2:color-mix(in srgb,var(--k) 38%,#f4f3f0)}
 .fz.geschichte,.k-geschichte{--k:#7d5f12} /* Ocker */
 .fz.oekonomie,.k-oekonomie{--k:#ab452a} /* Ziegelrot */

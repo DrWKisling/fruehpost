@@ -28,7 +28,7 @@ b{font-weight:var(--fett)}
 .kopf svg{width:30px;height:32px;color:var(--ink)}
 .kopf .dl{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:3px double var(--ink);border-bottom:1px solid var(--ink);font:13px/20px var(--ui);white-space:nowrap}
 .kopf .dl button{min-height:44px;margin:-3px 0;padding:0;color:var(--cu)}
-h1{margin:34px 0 0;font:var(--titel-w) 36px/42px var(--titel);color:var(--ink)}
+h1{margin:34px 0 0;font:var(--titel-w) calc(36px*var(--tf))/42px var(--titel);color:var(--ink)}
 .lead2{margin:2px 0 6px;color:var(--leise)}
 h2{display:flex;align-items:center;gap:14px;margin:46px 0 12px;font:var(--titel-w) var(--rubrik)/36px var(--titel);color:var(--cu);white-space:nowrap}
 h2::after{content:"";flex:1;height:1px;margin-top:4px;background:linear-gradient(90deg,var(--rot2),transparent)}
@@ -62,9 +62,9 @@ nav button[aria-selected=true]{color:var(--cu);font-weight:500}
 #frame{width:100%;flex:1;border:0;display:block;background:var(--bg)}
 /* Ein Eintrag im Archiv und in den Quellen: graue Zeile, Titel, Text. */
 .row{display:block;width:100%;padding:0;margin:0 0 24px;text-align:left}
-.row b{display:block;margin:1px 0 2px;font:var(--fett) 21px/26px var(--titel)}
+.row b{display:block;margin:1px 0 2px;font:var(--fett) calc(21px*var(--tf))/26px var(--titel)}
 .row p{margin:0;text-wrap:pretty}
-.mt{display:flex;align-items:center;gap:10px;font:12.5px/18px var(--ui);color:var(--leise)}
+.mt{display:flex;align-items:center;gap:10px;font:13px/18px var(--ui);color:var(--leise)}
 #inst p{margin:14px 0 0;color:var(--leise)}
 .toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:14px var(--ui);padding:10px 14px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
@@ -106,7 +106,7 @@ nav button .neu{position:relative;top:-1px}
 .kat button[aria-pressed=true]{color:var(--k);font-weight:500}
 .graf{margin:30px 0 32px}
 .graf figcaption{margin-bottom:16px}
-.graf figcaption b{display:block;margin-bottom:4px;text-wrap:balance;font:var(--fett) 19px/25px var(--titel)}
+.graf figcaption b{display:block;margin-bottom:4px;text-wrap:balance;font:var(--fett) calc(19px*var(--tf))/25px var(--titel)}
 .graf figcaption span{display:block;font:13px/19px var(--ui);color:var(--leise)}
 .graf figcaption b{font-variant-numeric:lining-nums}
 .graf svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
@@ -126,7 +126,7 @@ nav button .neu{position:relative;top:-1px}
 .graf .hb i{display:inline-block;height:9px;border-radius:0 4px 4px 0;background:var(--k);vertical-align:middle}
 .graf .hb b{margin-left:8px;white-space:nowrap}
 .graf table{border-collapse:collapse;font:13px/20px var(--ui);margin-bottom:12px}.graf th{text-align:left;font-weight:400;padding:2px 24px 2px 0}.graf td{text-align:right;font-variant-numeric:tabular-nums}
-.graf .qu{font:12.5px/19px var(--ui);color:var(--leise);margin:0}
+.graf .qu{font:13px/19px var(--ui);color:var(--leise);margin:0}
 .graf b{font-weight:500}
 .graf .hb small{margin-left:8px;font-size:12.5px;color:var(--leise)}
 .graf a,.chk a,.src a{text-decoration:underline;text-decoration-color:var(--k2);text-decoration-thickness:1px;text-underline-offset:3px}
@@ -136,13 +136,13 @@ nav button .neu{position:relative;top:-1px}
 .chk .lab{gap:10px;margin:0 0 14px;color:var(--k)}
 .chk .lab::before{width:32px;height:32px;margin:0}
 .chk .lab::after{margin:4px 0 0 4px;background:linear-gradient(90deg,var(--k2),transparent)}
-.chk .eb{margin:34px 0 6px;font:var(--titel-w) 21px/28px var(--titel);color:var(--k)}
+.chk .eb{margin:34px 0 6px;font:var(--titel-w) calc(21px*var(--tf))/28px var(--titel);color:var(--k)}
 /* Die Meldung: nur der Auslöser, darum gedämpft neben einer feinen Linie */
 .chk .aus{padding:0 0 0 14px;border-left:1px solid var(--rot2);color:var(--leise)}
-.chk .aus .eb{margin:0 0 2px;font:500 12.5px/18px var(--ui);color:var(--rot)}
+.chk .aus .eb{margin:0 0 2px;font:500 13px/18px var(--ui);color:var(--rot)}
 .chk .aus p{margin:0}
-.chk .aus a{white-space:nowrap;text-decoration:none;font:12.5px/18px var(--ui);color:var(--leise)}
-.chk .q{margin:0 0 8px;font:var(--titel-w) 27px/32px var(--titel);text-wrap:balance}
+.chk .aus a{white-space:nowrap;text-decoration:none;font:13px/18px var(--ui);color:var(--leise)}
+.chk .q{margin:0 0 8px;font:var(--titel-w) calc(27px*var(--tf))/32px var(--titel);text-wrap:balance}
 .chk .kz{margin-bottom:16px;font-size:var(--vor);line-height:var(--vor-lh)}
 .chk .urt{color:var(--k)}
 /* Erkennungszeichen jedes Beitrags: was die Forschung nicht weiß */
@@ -152,7 +152,7 @@ nav button .neu{position:relative;top:-1px}
 /* Belege: Art der Quelle und Jahr, Titel, Autoren, Kernaussage */
 .chk .lit{margin:0 0 22px}
 .chk .lit>*{display:block;margin:0}
-.chk .lit .art,.chk .lit .wer{font:12.5px/19px var(--ui);color:var(--leise)}
+.chk .lit .art,.chk .lit .wer{font:13px/19px var(--ui);color:var(--leise)}
 .chk .lit .art{color:var(--k);font-weight:500}
 .chk .lit .wer{margin:3px 0 8px}
 .chk .lit a{display:inline}
@@ -181,7 +181,7 @@ h1,h2,.chk .q,.chk .eb,.graf h4,.graf h3{font-variant-numeric:lining-nums}
 .f input::placeholder{color:var(--leise);opacity:1}
 .f select{flex:0 0 116px;padding-right:18px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 12 8%22%3E%3Cpath fill=%22none%22 stroke=%22%238a1c2c%22 stroke-width=%221.2%22 d=%22M1.5 1.5 6 6.2 10.5 1.5%22/%3E%3C/svg%3E") right center/12px 8px no-repeat}
 .k{display:flex;justify-content:space-between;gap:12px;margin:24px 0 36px}
-.k b{display:block;font:var(--titel-w) 26px/30px var(--titel)}
+.k b{display:block;font:var(--titel-w) calc(26px*var(--tf))/30px var(--titel)}
 .k .tw,.src .tw{font-size:12.5px;line-height:18px;color:var(--leise)}
 /* Zierschrift überall mit gleich hohen Ziffern. Steht zuletzt, weil „font“ die Einstellung löscht. */
 h1,h2,.lead2,.row b,.k b,.chk .lab,.chk .q{font-variant-numeric:lining-nums}
