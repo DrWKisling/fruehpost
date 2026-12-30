@@ -1,5 +1,143 @@
 [
  {
+  "d": "2026-12-30",
+  "nr": "15",
+  "id": "15-regimewechsel",
+  "rub": "Wissenschaft & Fakten · Politik",
+  "kat": "politik",
+  "thema": "Interventionen",
+  "meldung": {
+   "t": "Nach dem US-Luftangriff auf Havanna lässt Präsident Trump offen, ob er einen Regimewechsel anstrebt.",
+   "med": "Berliner Zeitung",
+   "u": "https://www.berliner-zeitung.de/article/hegseth-verraet-details-zum-angriff-kubanischer-botschafter-spricht-von-kriminellem-akt-liveticker-zum-us-angriff-auf-kuba-10739102"
+  },
+  "frage": "Warum Regimewechsel selten Demokratie bringt",
+  "befund": "Führt es zur Demokratie, wenn ein fremder Staat die Regierung eines Landes stürzt? Die Optimisten verweisen auf Westdeutschland und Japan nach 1945, die Skeptiker auf Irak und Afghanistan. Alexander Downes und Jonathan Monten werten dafür statistisch rund siebzig Fälle aus dem 20. Jahrhundert aus, in denen ein Staat die Führung eines anderen von außen ausgetauscht hat, und vergleichen sie mit ähnlichen Ländern ohne solchen Eingriff. Demokratiefördernde Schritte wie das Ansetzen von Wahlen reichten nicht aus. Ob nach dem Sturz eine Demokratie entstand, hing von den Bedingungen im Zielland ab: wirtschaftlichem Entwicklungsstand, einer wenig gespaltenen Gesellschaft und früherer Erfahrung mit gewählten Vertretungen. US-Präsident Trump lässt nach dem Angriff auf Havanna laut Liveticker der Berliner Zeitung offen, ob er in Kuba einen Regimewechsel anstrebt.",
+  "wissen": "Länder, deren Regierung von außen gestürzt wurde, wurden nicht häufiger zu gefestigten Demokratien als vergleichbare Länder ohne Eingriff. Eingriffe der USA waren dabei nicht erfolgreicher als die anderer Demokratien.",
+  "grenzen": "Jeder Fall ist anders, und die Studie endet mit dem 20. Jahrhundert. Wie ein Regimewechsel in Kuba verliefe, lässt sich daraus nicht vorhersagen.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Alexander B. Downes, Jonathan Monten",
+    "j": 2013,
+    "t": "Forced to Be Free? Why Foreign-Imposed Regime Change Rarely Leads to Democratization",
+    "z": "International Security 37 (4)",
+    "u": "https://www.belfercenter.org/publication/forced-be-free-why-foreign-imposed-regime-change-rarely-leads-democratization"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "id": "15-protest",
+  "rub": "Wissenschaft & Fakten · Gesellschaft",
+  "kat": "gesellschaft",
+  "thema": "Protest & Demokratie",
+  "meldung": {
+   "t": "Der von der Studentenbewegung unterstützte Chemiker Radomir Saičić gewinnt die Präsidentenwahl mit fast 85 Prozent.",
+   "med": "PBS",
+   "u": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms"
+  },
+  "frage": "Wann friedlicher Protest gewinnt",
+  "befund": "Erreichen gewaltfreie Bewegungen ihre Ziele öfter als bewaffnete? Maria Stephan und Erica Chenoweth haben dafür 323 große Widerstandskampagnen zwischen 1900 und 2006 erfasst und gewaltfreie mit gewaltsamen verglichen, auch bei ähnlich starken Gegnern und unter Repression. Gewaltfreie Kampagnen hatten etwa doppelt so oft Erfolg, weil sie mehr Menschen gewinnen, Rückhalt im In- und Ausland finden und Überläufer aus dem Machtapparat anziehen. In einer späteren Arbeit zeigt Chenoweth, dass die Erfolgsquote seit 2010 deutlich gesunken ist: Bewegungen sind kleiner, setzen eher auf Demonstrationen als auf Streiks und haben öfter gewalttätige Ränder. Serbiens Studentenbewegung protestierte rund zwei Jahre lang, gewann im Oktober die Parlamentswahl und stellt nun mit Saičić den Präsidenten.",
+  "wissen": "Von 1900 bis 2006 erreichten 53 Prozent der großen gewaltfreien Kampagnen ihr Ziel, aber nur 26 Prozent der bewaffneten. Seit 2010 gelingt nicht einmal mehr jeder dritten gewaltfreien Revolution der Durchbruch.",
+  "grenzen": "Was als Erfolg gilt und welche Kampagnen groß genug für die Datenbank sind, ist eine Definitionsfrage. Ob ein Wahlsieg wie in Serbien auch dauerhaft demokratische Reformen bringt, messen die Studien nicht.",
+  "daten": {
+   "typ": "balken",
+   "titel": "Gewaltfreie Kampagnen hatten doppelt so oft Erfolg",
+   "unter": "Anteil erfolgreicher großer Widerstandskampagnen 1900–2006, in Prozent",
+   "einheit": "Prozent",
+   "punkte": [
+    {
+     "l": "Gewaltfrei",
+     "v": 53,
+     "n": "doppelt so oft wie bewaffnete"
+    },
+    {
+     "l": "Bewaffnet",
+     "v": 26
+    }
+   ],
+   "hinweis": "Die Zahlen zeigen einen Zusammenhang, keinen Beweis, dass Gewaltfreiheit allein den Erfolg bewirkt.",
+   "quelle": "Stephan & Chenoweth 2008",
+   "u": "https://www.belfercenter.org/sites/default/files/legacy/files/IS3301_pp007-044_Stephan_Chenoweth.pdf"
+  },
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Maria J. Stephan, Erica Chenoweth",
+    "j": 2008,
+    "t": "Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict",
+    "z": "International Security 33 (1), S. 7–44",
+    "u": "https://www.belfercenter.org/sites/default/files/legacy/files/IS3301_pp007-044_Stephan_Chenoweth.pdf"
+   },
+   {
+    "typ": "Fachartikel",
+    "a": "Erica Chenoweth",
+    "j": 2020,
+    "t": "The Future of Nonviolent Resistance",
+    "z": "Journal of Democracy 31 (3), S. 69–84",
+    "u": "https://www.journalofdemocracy.org/articles/the-future-of-nonviolent-resistance/"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "id": "15-aktivpension",
+  "rub": "Wissenschaft & Fakten · Ökonomie",
+  "kat": "oekonomie",
+  "thema": "Pensionen & Arbeitsmarkt",
+  "meldung": {
+   "t": "Ab Jänner bleiben 15.000 Euro Arbeitseinkommen im Pensionsalter jährlich steuerfrei, laut Wirtschaftskammer ein Arbeitsanreiz.",
+   "med": "MeinBezirk",
+   "u": "https://www.meinbezirk.at/c-politik/von-der-sozialhilfe-bis-zum-wehrdienst-das-aendert-sich-2027_a9079614"
+  },
+  "behauptung": "Die steuerfreie Aktivpension ist ein echter Anreiz, im Alter weiterzuarbeiten.",
+  "urteil": "Stimmt",
+  "frage": "Lockt Steuerfreiheit Ältere in Arbeit?",
+  "befund": "Arbeiten Ältere länger, wenn ihnen vom Lohn mehr bleibt? Lisa Laun untersucht dafür zwei schwedische Steuergutschriften von 2007 für Erwerbstätige über 65 und vergleicht Menschen knapp unter und knapp über der Altersgrenze vor und nach der Reform. Wer mehr netto behielt, blieb öfter erwerbstätig; die Elastizität der Erwerbsbeteiligung liegt bei etwa 0,22. Erik Hernæs und Kollegen nutzen Norwegens Pensionsreform von 2011, die eine Zuverdienstgrenze abschaffte und den Nettolohn neben der Pension im Schnitt etwa verdoppelte. Die Arbeitszeit stieg deutlich, vor allem weil mehr Menschen überhaupt weiterarbeiteten. Beide Arbeiten stützen damit die Aussage der Wirtschaftskammer, dass ein höherer Nettolohn im Alter zum Weiterarbeiten bewegt; der österreichische Freibetrag ist allerdings kleiner als die norwegische Änderung.",
+  "wissen": "In Norwegen stieg die durchschnittliche Wochenarbeitszeit nach dem Wegfall der Zuverdienstgrenze mit 63 Jahren um 7 Stunden und mit 64 Jahren um 8 Stunden. In Schweden erhöhten Steuergutschriften die Erwerbsbeteiligung der über 65-Jährigen messbar.",
+  "grenzen": "Wie stark der kleinere österreichische Freibetrag wirkt, ist offen. Die Studien sagen auch nicht, wie viel der Steuerausfall auf Menschen entfällt, die ohnehin weitergearbeitet hätten.",
+  "daten": {
+   "typ": "balken",
+   "titel": "Ohne Zuverdienstgrenze arbeiteten Norweger deutlich mehr",
+   "unter": "Anstieg der durchschnittlichen Wochenarbeitszeit nach der Reform 2011, in Prozent",
+   "einheit": "Prozent",
+   "punkte": [
+    {
+     "l": "Mit 63 Jahren",
+     "v": 30
+    },
+    {
+     "l": "Mit 64 Jahren",
+     "v": 46
+    }
+   ],
+   "hinweis": "Die norwegische Reform verdoppelte den Nettolohn neben der Pension etwa und ist damit stärker als der österreichische Freibetrag.",
+   "quelle": "Hernæs u. a. 2016",
+   "u": "https://frisch.uio.no/english/publications/?pubid=1278"
+  },
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Lisa Laun",
+    "j": 2017,
+    "t": "The effect of age-targeted tax credits on labor force participation of older workers",
+    "z": "Journal of Public Economics 152, S. 102–118",
+    "u": "https://ideas.repec.org/a/eee/pubeco/v152y2017icp102-118.html"
+   },
+   {
+    "typ": "Fachartikel",
+    "a": "Erik Hernæs, Simen Markussen, John Piggott, Knut Røed",
+    "j": 2016,
+    "t": "Pension reform and labor supply",
+    "z": "Journal of Public Economics 142, S. 39–55",
+    "u": "https://frisch.uio.no/english/publications/?pubid=1278"
+   }
+  ]
+ },
+ {
   "d": "2026-12-23",
   "nr": "14",
   "id": "14-chips",

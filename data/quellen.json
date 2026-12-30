@@ -1,5 +1,137 @@
 [
  {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Heute vor 100 Jahren",
+  "m": "Kellnerstreik abgewendet, Kaffeehaus-Portionen ab 3. Jänner teurer",
+  "med": "Innsbrucker Nachrichten",
+  "tit": "Nr. 299, 30. Dezember 1926",
+  "u": "https://diglib.uibk.ac.at/download/pdf/3909651.pdf",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Das große Welttheater",
+  "m": "Trump lässt nach Luftangriff auf Havanna Regimewechsel offen",
+  "med": "Berliner Zeitung",
+  "tit": "Liveticker zum US-Angriff auf Kuba",
+  "u": "https://www.berliner-zeitung.de/article/hegseth-verraet-details-zum-angriff-kubanischer-botschafter-spricht-von-kriminellem-akt-liveticker-zum-us-angriff-auf-kuba-10739102",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Das große Welttheater",
+  "m": "Ebola im Ostkongo: mehr als 7.000 Tote",
+  "med": "Yahoo News (Reuters)",
+  "tit": "Congo says Ebola outbreak death toll tops 7,000",
+  "u": "https://www.yahoo.com/news/world/articles/congo-ebola-death-toll-surpasses-084842836.html",
+  "typ": "Agentur",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Das große Welttheater",
+  "m": "Saičić gewinnt Serbiens Präsidentenwahl mit fast 85 Prozent",
+  "med": "PBS (AP)",
+  "tit": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+  "u": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+  "typ": "Agentur",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Das große Welttheater",
+  "m": "Aktivpension: 15.000 Euro steuerfrei ab Jänner",
+  "med": "MeinBezirk",
+  "tit": "Von der Sozialhilfe bis zum Wehrdienst: Das ändert sich 2027",
+  "u": "https://www.meinbezirk.at/c-politik/von-der-sozialhilfe-bis-zum-wehrdienst-das-aendert-sich-2027_a9079614",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Was in Wien so rennt",
+  "m": "Silvesterpfad: 800.000 Besucher, Kontrollen an sieben Eingängen",
+  "med": "wien.ORF.at",
+  "tit": "Kontrollen und Kameras auf Silvesterpfad",
+  "u": "https://wien.orf.at/stories/3385477/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Was in Wien so rennt",
+  "m": "Pilotschulen für sechsjährige Volksschule, viele Bewerbungen aus Wien",
+  "med": "Der Standard",
+  "tit": "Wiederkehr erwartet zehn Pilotstandorte zu sechsjähriger Volksschule",
+  "u": "https://www.derstandard.at/story/3000000356196/wiederkehr-erwartet-zehn-pilotstandorte-zu-sechsj228hriger-volksschule",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Was in Wien so rennt",
+  "m": "Alfonis Weihnachtszirkus in Döbling, 16 Uhr",
+  "med": "Vienna.at",
+  "tit": "Zwischen den Feiertagen: Was in Wien noch los ist",
+  "u": "https://www.vienna.at/zwischen-den-feiertagen-was-in-wien-noch-los-ist/11704046",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Für Aug' und Ohr",
+  "m": "Chicago, Volksoper, 19 Uhr",
+  "med": "Volksoper",
+  "tit": "Spielplan Dezember 2026",
+  "u": "https://www.volksoper.at/schedule/december-2026.en.html",
+  "typ": "Primär",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Für Aug' und Ohr",
+  "m": "Silvesterkonzert Wiener Ring-Ensemble, Brahms-Saal, 19.30 Uhr",
+  "med": "wien.info",
+  "tit": "Wiener Ring-Ensemble",
+  "u": "https://www.wien.info/de/aktuell/veranstaltungen/wiener-ring-ensemble-1-1123310",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Für Aug' und Ohr",
+  "m": "Otto meets Albertina, bis 10. Jänner",
+  "med": "Albertina",
+  "tit": "Otto meets Albertina",
+  "u": "https://albertina.at/en/exhibitions/otto-meets-albertina/",
+  "typ": "Primär",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-30",
+  "nr": "15",
+  "rub": "Da schau her!",
+  "m": "Mozarts Star sang das Thema aus KV 453",
+  "med": "Wikipedia",
+  "tit": "Mozart's starling",
+  "u": "https://en.wikipedia.org/wiki/Mozart%27s_starling",
+  "typ": "Sekundär",
+  "spr": "en"
+ },
+ {
   "d": "2026-12-23",
   "nr": "14",
   "rub": "Heute vor 100 Jahren",
