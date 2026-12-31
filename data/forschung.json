@@ -1,5 +1,128 @@
 [
  {
+  "d": "2026-12-31",
+  "nr": "16",
+  "id": "16-waffenruhe",
+  "rub": "Wissenschaft & Fakten · Politik",
+  "kat": "politik",
+  "thema": "Waffenstillstände",
+  "meldung": {
+   "t": "Nach einem Austausch von je 350 Gefangenen gilt seit heute Nacht eine zweitägige Waffenruhe mit Russland.",
+   "med": "Otago Daily Times (Reuters)",
+   "u": "https://www.odt.co.nz/news/world/new-year-truce-in-effect-after-kyiv-moscow-swap-prisoners-cwlau2f0"
+  },
+  "frage": "Wann Waffenruhen halten",
+  "daten": {
+   "typ": "balken",
+   "titel": "Fast die Hälfte der Waffenruhen nach Kriegen zwischen Staaten brach wieder",
+   "unter": "Waffenruhen nach zwischenstaatlichen Kriegen 1946–1997, Stand Anfang 1998, Anzahl",
+   "einheit": "Waffenruhen",
+   "punkte": [
+    {
+     "l": "Krieg wieder aufgenommen",
+     "v": 21
+    },
+    {
+     "l": "Frieden hielt",
+     "v": 27
+    }
+   ],
+   "hinweis": "Zwischenstaatliche Kriege, keine Bürgerkriege; eine kurze Feiertagswaffenruhe ist kein Waffenstillstandsabkommen.",
+   "quelle": "Fortna 2003, International Organization",
+   "u": "https://polisci.columbia.edu/sites/default/files/content/pdfs/Publications/Fortna/Journal%20Articles/scraps%20of%20paper%20IO%202003%20offprint.pdf"
+  },
+  "befund": "Sind Waffenstillstandsabkommen nur Papier, oder machen sie den Frieden haltbarer? Die Politologin Virginia Page Fortna untersucht 48 Waffenruhen nach Kriegen zwischen Staaten, die zwischen 1946 und 1997 endeten, und verfolgt Jahr für Jahr, ob der Krieg wieder ausbrach. Mit einem statistischen Überlebensmodell rechnet sie heraus, wie entscheidend der Sieg war, wie teuer der Krieg und wie stark die Gegner sind. In 21 der 48 Fälle wurde wieder gekämpft. Stärkere Abkommen hielten deutlich länger: Eine entmilitarisierte Zone entlang der ganzen Front senkte das Risiko eines neuen Krieges um rund 90 Prozent, unbewaffnete Beobachter wirkten ebenfalls stabilisierend. Keine Waffenruhe mit ausdrücklicher Garantie einer dritten Macht scheiterte, während bloße Vermittlung nicht half. Die heutige Feuerpause zum Jahreswechsel ist laut Reuters die zweite von drei kurzen Feiertagswaffenruhen; eine Pufferzone oder Beobachter sieht sie nicht vor.",
+  "wissen": "Eine durchgehende entmilitarisierte Zone senkte das Risiko eines erneuten Krieges um etwa 90 Prozent. Ausdrückliche Garantien Dritter und neu entsandte Beobachter machten Waffenruhen ebenfalls haltbarer.",
+  "grenzen": "Die Studie umfasst nur 48 Fälle zwischen Staaten bis 1997, die Schätzung zu Garantien ist sehr ungenau. Über kurze Feiertagswaffenruhen in einem laufenden Krieg sagt sie wenig.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Virginia Page Fortna",
+    "j": 2003,
+    "t": "Scraps of Paper? Agreements and the Durability of Peace",
+    "z": "International Organization 57 (2), 337–372",
+    "u": "https://www.cambridge.org/core/product/70A924CC6B4785C30BADF415244FFA1F"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "id": "16-seenotrettung",
+  "rub": "Wissenschaft & Fakten · Gesellschaft",
+  "kat": "gesellschaft",
+  "thema": "Flucht übers Mittelmeer",
+  "meldung": {
+   "t": "Im Mittelmeer starben oder verschwanden heuer laut UNHCR 2.233 Flüchtende, 15 Prozent mehr als 2025.",
+   "med": "ORF",
+   "u": "https://orf.at/stories/3452442/"
+  },
+  "frage": "Als die Seenotrettung endete",
+  "daten": {
+   "typ": "balken",
+   "titel": "Mit weniger Seenotrettung stieg das Todesrisiko",
+   "unter": "Tote je 1.000 Überfahrten im zentralen Mittelmeer, vergleichbare Monate",
+   "einheit": "Tote je 1.000 Überfahrten",
+   "punkte": [
+    {
+     "l": "Mare Nostrum (viel Rettung)",
+     "v": 20.6
+    },
+    {
+     "l": "Triton I (wenig Rettung)",
+     "v": 27.9
+    },
+    {
+     "l": "Triton II (viel Rettung)",
+     "v": 17.9
+    }
+   ],
+   "hinweis": "Der Anstieg unter Triton I geht zu einem großen Teil auf zwei Unglücke im April 2015 zurück.",
+   "quelle": "Steinhilper und Gruijters 2018, Sociology",
+   "u": "https://ora.ox.ac.uk/objects/uuid:0f62fe51-2b65-4b88-9d2a-c280906c0fb1"
+  },
+  "befund": "Lockt Seenotrettung mehr Menschen aufs Meer, oder rettet sie Leben? Die Soziologen Elias Steinhilper und Rob Gruijters werten Daten zu Überfahrten und Todesfällen im Mittelmeer von 2010 bis 2016 aus und vergleichen Zeiträume mit viel und wenig Rettung. Italiens Marine-Mission Mare Nostrum rettete von Oktober 2013 bis Oktober 2014 mehr als 156.000 Menschen; danach folgte die kleinere EU-Mission Triton, die erst ab Mai 2015 wieder stärker rettete. In der Phase mit wenig Rettung stieg das Todesrisiko von 20,6 auf 27,9 je 1.000 Überfahrten und fiel danach auf 17,9. Die Zahl der Ankünfte sank in dieser Phase nicht, sie lag sogar etwas höher. Die Autoren finden daher keinen Sog durch Rettungsschiffe und widersprechen der Vorstellung, Abschreckung senke die Zahl der Toten. Das UNHCR meldet laut ORF für heuer bis November 2.233 Tote und Vermisste auf den Mittelmeerrouten.",
+  "wissen": "Als die Seenotrettung 2014/15 eingeschränkt wurde, stieg das Todesrisiko von 20,6 auf 27,9 je 1.000 Überfahrten, ohne dass weniger Menschen kamen. Einen Sog durch Rettungsschiffe fanden die Autoren nicht.",
+  "grenzen": "Der Vergleich beruht auf wenigen Monaten und ist von zwei großen Unglücken geprägt. Andere Studien finden, dass Schlepper bei mehr Rettung schlechtere Boote einsetzen; ob Rettung Überfahrten anregt, bleibt umstritten.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Elias Steinhilper, Rob J. Gruijters",
+    "j": 2018,
+    "t": "A Contested Crisis: Policy Narratives and Empirical Evidence on Border Deaths in the Mediterranean",
+    "z": "Sociology 52 (3), 515–533",
+    "u": "https://ora.ox.ac.uk/objects/uuid:0f62fe51-2b65-4b88-9d2a-c280906c0fb1"
+   }
+  ]
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "id": "16-hitzetote",
+  "rub": "Wissenschaft & Fakten · Natur & Technik",
+  "kat": "natur",
+  "thema": "Hitze und Gesundheit",
+  "meldung": {
+   "t": "In der Provinz Jujuy starben während der Weihnachtshitze 34 ältere Menschen statt im Schnitt sechs.",
+   "med": "Infobae",
+   "u": "https://infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas"
+  },
+  "frage": "Hitzetote durch den Klimawandel",
+  "befund": "Wie viele Hitzetote gehen schon heute auf den menschengemachten Klimawandel zurück? Ein internationales Team um Ana Maria Vicedo-Cabrera wertet Sterbedaten aus 732 Orten in 43 Ländern aus, darunter drei Orte in Argentinien, für die Jahre 1991 bis 2018. Für jeden Ort berechnen die Forscher, wie stark die Sterblichkeit mit der Temperatur steigt, und vergleichen das tatsächliche Klima mit einem simulierten Klima ohne menschlichen Einfluss. Im Mittel gehen 37 Prozent der hitzebedingten Todesfälle im Sommer auf den Klimawandel zurück, je nach Ort zwischen 20,5 und 76,3 Prozent. In mehreren Ländern Mittel- und Südamerikas liegt der Anteil über der Hälfte. In Jujuy hatten laut Infobae die meisten Verstorbenen Vorerkrankungen wie Diabetes oder Bluthochdruck.",
+  "wissen": "Im Mittel 37 Prozent der hitzebedingten Sommertodesfälle in 732 Orten gehen auf den menschengemachten Klimawandel zurück. In mehreren Ländern Mittel- und Südamerikas ist es mehr als die Hälfte.",
+  "grenzen": "Die Studie umfasst nur 43 Länder mit guten Sterbedaten und rechnet mit Klimamodellen. Wie viele der Todesfälle in Jujuy auf den Klimawandel zurückgehen, lässt sich daraus nicht ablesen.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Ana Maria Vicedo-Cabrera, Antonio Gasparrini u. a.",
+    "j": 2021,
+    "t": "The burden of heat-related mortality attributable to recent human-induced climate change",
+    "z": "Nature Climate Change 11, 492–500",
+    "u": "https://www.nature.com/articles/s41558-021-01058-x"
+   }
+  ]
+ },
+ {
   "d": "2026-12-30",
   "nr": "15",
   "id": "15-regimewechsel",

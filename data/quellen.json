@@ -1,5 +1,137 @@
 [
  {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Heute vor 100 Jahren",
+  "m": "Rutengänger muss Goldsuche im Schönbrunner Park beenden",
+  "med": "Innsbrucker Nachrichten",
+  "tit": "Nr. 300, 31. Dezember 1926",
+  "u": "https://diglib.uibk.ac.at/download/pdf/3909652.pdf",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Das große Welttheater",
+  "m": "Zweitägige Waffenruhe nach Austausch von je 350 Gefangenen",
+  "med": "Otago Daily Times (Reuters)",
+  "tit": "New Year truce in effect after Kyiv, Moscow swap prisoners",
+  "u": "https://www.odt.co.nz/news/world/new-year-truce-in-effect-after-kyiv-moscow-swap-prisoners-cwlau2f0",
+  "typ": "Agentur",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Das große Welttheater",
+  "m": "Brandanschlag auf SPÖ-Zentrale, Staatsschutz ermittelt",
+  "med": "Der Standard",
+  "tit": "Brandstiftung in SPÖ-Zentrale: Polizei löschte brennenden Kanister",
+  "u": "https://www.derstandard.at/story/3000000356347/brandstiftugn",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Das große Welttheater",
+  "m": "UNHCR: 2.233 Tote und Vermisste im Mittelmeer, plus 15 Prozent",
+  "med": "ORF",
+  "tit": "UNO: Flucht über Meer forderte heuer Tausende Leben",
+  "u": "https://orf.at/stories/3452442/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Das große Welttheater",
+  "m": "Jujuy: 34 ältere Menschen sterben in der Weihnachtshitze",
+  "med": "Infobae",
+  "tit": "Ola de calor en Jujuy: murieron 34 adultos mayores en cuatro días",
+  "u": "https://infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas",
+  "typ": "Presse",
+  "spr": "es"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Was in Wien so rennt",
+  "m": "Registrierungspflicht für Kurzzeitvermietung, bis 50.000 Euro Strafe",
+  "med": "MeinBezirk",
+  "tit": "Das ändert sich in Wien bei der Kurzzeitvermietung",
+  "u": "https://www.meinbezirk.at/wien/c-politik/das-aendert-sich-in-wien-bei-der-kurzzeitvermietung_a8908578",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Was in Wien so rennt",
+  "m": "Neue Öffi-Tarife: Jahreskarte 483,10 Euro",
+  "med": "Wiener Linien",
+  "tit": "Gemeinsam mobil: Neue Tarife ab 1. Jänner 2027",
+  "u": "https://www.wienerlinien.at/tarifanpassung-2027",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Was in Wien so rennt",
+  "m": "Silvesterpfad ab 14 Uhr, Walzer-Schnuppertanzen am Graben",
+  "med": "wien.ORF.at",
+  "tit": "Silvesterpfad: Über 12 Stunden Programm",
+  "u": "https://wien.orf.at/stories/3385422",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Für Aug' und Ohr",
+  "m": "Die Fledermaus, Staatsoper, Welser-Möst, Niavarani als Frosch",
+  "med": "Staatsoper",
+  "tit": "Die Fledermaus",
+  "u": "https://wiener-staatsoper.at/en/calendar/detail/die-fledermaus",
+  "typ": "Primär",
+  "spr": "en"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Für Aug' und Ohr",
+  "m": "Thomas Quasthoff singt Sinatra, Konzerthaus und Ö1",
+  "med": "Ö1",
+  "tit": "Jahreswende mit Thomas Quasthoff",
+  "u": "https://oe1.orf.at/programm/20261231/854689/Jahreswende-mit-Thomas-Quasthoff",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Für Aug' und Ohr",
+  "m": "Tierisch menschlich, Dom Museum",
+  "med": "wien.info",
+  "tit": "Tierisch menschlich",
+  "u": "https://www.wien.info/de/aktuell/veranstaltungen/tierisch-menschlich-1135088",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
+  "d": "2026-12-31",
+  "nr": "16",
+  "rub": "Da schau her!",
+  "m": "Aymara verorten die Zukunft hinter sich",
+  "med": "ScienceDaily",
+  "tit": "Backs To The Future: Aymara Language And Gesture Point To Mirror-image View Of Time",
+  "u": "https://www.sciencedaily.com/releases/2006/06/060613185239.htm",
+  "typ": "Sekundär",
+  "spr": "en"
+ },
+ {
   "d": "2026-12-30",
   "nr": "15",
   "rub": "Heute vor 100 Jahren",
