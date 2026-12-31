@@ -7,7 +7,7 @@
   "kat": "politik",
   "thema": "Waffenstillstände",
   "meldung": {
-   "t": "Nach einem Austausch von je 350 Gefangenen gilt seit heute Nacht eine zweitägige Waffenruhe mit Russland.",
+   "t": "Nach einem Gefangenenaustausch gilt zwischen Russland und der Ukraine seit heute Nacht eine zweitägige Waffenruhe.",
    "med": "Otago Daily Times (Reuters)",
    "u": "https://www.odt.co.nz/news/world/new-year-truce-in-effect-after-kyiv-moscow-swap-prisoners-cwlau2f0"
   },
@@ -53,11 +53,11 @@
   "kat": "gesellschaft",
   "thema": "Flucht übers Mittelmeer",
   "meldung": {
-   "t": "Im Mittelmeer starben oder verschwanden heuer laut UNHCR 2.233 Flüchtende, 15 Prozent mehr als 2025.",
+   "t": "Im Mittelmeer zählte das UNO-Flüchtlingshilfswerk bis November 2.233 Tote und Vermisste, ein Plus von 15 Prozent.",
    "med": "ORF",
    "u": "https://orf.at/stories/3452442/"
   },
-  "frage": "Als die Seenotrettung endete",
+  "frage": "Die Folgen von weniger Seenotrettung",
   "daten": {
    "typ": "balken",
    "titel": "Mit weniger Seenotrettung stieg das Todesrisiko",
@@ -103,11 +103,11 @@
   "kat": "natur",
   "thema": "Hitze und Gesundheit",
   "meldung": {
-   "t": "In der Provinz Jujuy starben während der Weihnachtshitze 34 ältere Menschen statt im Schnitt sechs.",
+   "t": "Die Provinz Jujuy meldet nach der Weihnachtshitze 34 tote Senioren, fast sechsmal so viele wie üblich.",
    "med": "Infobae",
    "u": "https://infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas"
   },
-  "frage": "Hitzetote durch den Klimawandel",
+  "frage": "Wie der Klimawandel Hitze tödlicher macht",
   "befund": "Wie viele Hitzetote gehen schon heute auf den menschengemachten Klimawandel zurück? Ein internationales Team um Ana Maria Vicedo-Cabrera wertet Sterbedaten aus 732 Orten in 43 Ländern aus, darunter drei Orte in Argentinien, für die Jahre 1991 bis 2018. Für jeden Ort berechnen die Forscher, wie stark die Sterblichkeit mit der Temperatur steigt, und vergleichen das tatsächliche Klima mit einem simulierten Klima ohne menschlichen Einfluss. Im Mittel gehen 37 Prozent der hitzebedingten Todesfälle im Sommer auf den Klimawandel zurück, je nach Ort zwischen 20,5 und 76,3 Prozent. In mehreren Ländern Mittel- und Südamerikas liegt der Anteil über der Hälfte. In Jujuy hatten laut Infobae die meisten Verstorbenen Vorerkrankungen wie Diabetes oder Bluthochdruck.",
   "wissen": "Im Mittel 37 Prozent der hitzebedingten Sommertodesfälle in 732 Orten gehen auf den menschengemachten Klimawandel zurück. In mehreren Ländern Mittel- und Südamerikas ist es mehr als die Hälfte.",
   "grenzen": "Die Studie umfasst nur 43 Länder mit guten Sterbedaten und rechnet mit Klimamodellen. Wie viele der Todesfälle in Jujuy auf den Klimawandel zurückgehen, lässt sich daraus nicht ablesen.",
