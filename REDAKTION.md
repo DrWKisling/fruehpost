@@ -57,7 +57,7 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 
 **Sieben Regeln für jeden Satz:**
 1. **Kurz.** Höchstens 18 Wörter. Ein Satz, ein Gedanke.
-2. **Vollständig.** Kurz heißt nicht abgehackt. Zwei Hauptsätze mit verschiedenem Subjekt werden mit Punkt getrennt, nie mit Komma.
+2. **Vollständig.** Kurz heißt nicht abgehackt. Zwei kurze, eng verbundene Hauptsätze dürfen mit Komma stehen, wenn der Satz so natürlicher klingt („Die Jahreskarte kostet 483,10 Euro, der Einzelfahrschein 3,10 Euro.“). Sonst trennt ein Punkt. Nie einen Satz umständlich umbauen, nur um ein Komma zu vermeiden.
 3. **Verständlich ohne Vorwissen.** Wer streitet mit wem, worum? Akteure bei der ersten Nennung mit Land und Amt („US-Handelsminister“). Fehlt der Zusammenhang, kommt er in den Satz („Argentinien beansprucht die Inseln.“). Gekürzt wird Ballast, nie Zusammenhang.
 4. **Ohne Füllwörter.** Streichen: also, eigentlich, nun, ja, eben, ganz, im Prinzip, auf diese Weise, laut Medienberichten. Erlaubt und erwünscht sind Konnektoren, die die Logik zeigen: deshalb, aber, jedoch, seither, denn.
 5. **Präzise Verben.** kippen, verweigern, verlangen, aufheben statt machen, haben, geben.
