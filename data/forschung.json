@@ -1,5 +1,124 @@
 [
  {
+  "d": "2027-01-01",
+  "nr": "17",
+  "id": "17-zoelle",
+  "rub": "Wissenschaft & Fakten · Ökonomie",
+  "kat": "oekonomie",
+  "thema": "Zölle",
+  "meldung": {
+   "t": "Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent.",
+   "med": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+  },
+  "frage": "Wer Trumps erste Zölle zahlte",
+  "daten": {
+   "typ": "balken",
+   "titel": "Die Zölle von 2018 kosteten die US-Importeure Milliarden, dazu kam ein reiner Wohlstandsverlust",
+   "unter": "Kosten der US-Zölle 2018, aufsummiert bis November 2018, Milliarden US-Dollar",
+   "einheit": "Milliarden US-Dollar",
+   "punkte": [
+    {
+     "l": "Gezahlte Zölle",
+     "v": 12.3
+    },
+    {
+     "l": "Wohlstandsverlust",
+     "v": 6.9
+    }
+   ],
+   "hinweis": "Gilt für die Zölle von 2018 auf rund 283 Milliarden Dollar Importe, nicht für die heutigen Autozölle.",
+   "quelle": "Amiti, Redding, Weinstein 2019",
+   "u": "https://www.princeton.edu/~reddings/papers/CEPR-DP13564.pdf"
+  },
+  "befund": "Wer trägt die Last, wenn die USA Zölle erheben: die ausländischen Lieferanten oder die Käufer im eigenen Land? Die Ökonomen Mary Amiti, Stephen Redding und David Weinstein werten monatliche Preis- und Mengendaten der US-Importe für die sechs Zollrunden von 2018 aus, die rund 283 Milliarden Dollar an Einfuhren trafen, etwa zwölf Prozent aller Importe, mit Sätzen von 10 bis 50 Prozent. Sie vergleichen, wie sich die Preise der betroffenen Waren vor und nach Zoll entwickelten. Ergebnis: Die ausländischen Exporteure senkten ihre Preise praktisch nicht, die Zölle schlugen voll auf die Preise im Inland durch. Die Kosten trugen damit amerikanische Importeure und Verbraucher. Die neuen Zölle auf kanadische Autos gelten laut Al Jazeera für Fahrzeuge nach dem Freihandelsabkommen USMCA nur auf den Wert der nicht amerikanischen Teile.",
+  "wissen": "Die Zölle von 2018 wurden praktisch zu hundert Prozent an die Käufer in den USA weitergegeben. Bis November 2018 summierte sich der reine Wohlstandsverlust auf 6,9 Milliarden Dollar, zusätzlich zu 12,3 Milliarden Dollar gezahlter Zölle.",
+  "grenzen": "Die Studie misst die ersten Monate eines Handelskriegs; langfristig können Lieferanten Preise anpassen oder Lieferketten verlagern. Autos mit eng verflochtenen Lieferketten zwischen den USA und Kanada könnten anders reagieren als die untersuchten Waren.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Mary Amiti, Stephen J. Redding, David E. Weinstein",
+    "j": 2019,
+    "t": "The Impact of the 2018 Tariffs on Prices and Welfare",
+    "z": "Journal of Economic Perspectives 33 (4), 187–210",
+    "u": "https://www.aeaweb.org/doi/10.1257/jep.33.4.187"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "id": "17-ueberstunden",
+  "rub": "Wissenschaft & Fakten · Ökonomie",
+  "kat": "oekonomie",
+  "thema": "Steuerfreie Überstunden",
+  "meldung": {
+   "t": "Ab heute sind Überstundenzuschläge nur noch für zehn statt 15 Stunden im Monat steuerfrei.",
+   "med": "finanz.at",
+   "u": "https://www.finanz.at/news/entlastung-ueberstunden-zuschlag-2027-11669/"
+  },
+  "frage": "Was Frankreichs steuerfreie Überstunden brachten",
+  "befund": "Arbeiten Menschen mehr, wenn Überstunden steuerfrei sind? Frankreich befreite ab Oktober 2007 die Bezahlung von Überstunden von der Einkommensteuer und einem großen Teil der Sozialabgaben. Die Ökonomen Pierre Cahuc und Stéphane Carcillo vergleichen anhand der französischen Arbeitskräfteerhebung Beschäftigte in Frankreich mit Grenzgängern, die in Frankreich wohnen, aber im Ausland arbeiten und von der Reform nicht profitierten. Die gemeldeten Überstunden stiegen um mehr als ein Zehntel, von 0,42 auf 0,49 Stunden pro Woche, vor allem bei Führungskräften und Gutverdienern, deren Arbeitszeit schwer zu kontrollieren ist. Die tatsächlich geleistete Arbeitszeit veränderte sich dagegen nicht messbar. Die Autoren schließen, dass die Reform vor allem Steuergestaltung ermöglichte; sie kostete 2008 rund 4,4 Milliarden Euro. Österreich senkt den Freibetrag ab heute von 15 auf zehn Stunden und von 170 auf 120 Euro im Monat, wie finanz.at berichtet.",
+  "wissen": "In Frankreich stiegen nach der Steuerbefreiung 2007 die gemeldeten Überstunden um mehr als zehn Prozent, die tatsächliche Arbeitszeit aber nicht. Der Zuwachs betraf vor allem Beschäftigte, deren Stunden schwer zu überprüfen sind.",
+  "grenzen": "Die französische Reform war großzügiger als die österreichische Regel und galt auch für Sozialabgaben. Ob sich das Ergebnis auf Österreich übertragen lässt, ist nicht untersucht.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Pierre Cahuc, Stéphane Carcillo",
+    "j": 2014,
+    "t": "The Detaxation of Overtime Hours: Lessons from the French Experiment",
+    "z": "Journal of Labor Economics 32 (2), 361–400",
+    "u": "https://doi.org/10.1086/674987"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "id": "17-vorsaetze",
+  "rub": "Wissenschaft & Fakten · Gesellschaft",
+  "kat": "gesellschaft",
+  "thema": "Neujahrsvorsätze",
+  "meldung": {
+   "t": "Nur 29 Prozent der Österreicher haben für 2027 konkrete Vorsätze gefasst.",
+   "med": "Kosmo",
+   "u": "https://www.kosmo.at/neues-jahr-alte-gewohnheiten-warum-unsere-vorsaetze-so-oft-scheitern/"
+  },
+  "frage": "Welche Vorsätze länger halten",
+  "daten": {
+   "typ": "balken",
+   "titel": "Wer sich etwas Neues vornimmt, hat öfter Erfolg als wer etwas lassen will",
+   "unter": "Anteil der Teilnehmer, die ihren Vorsatz nach eigener Einschätzung hielten, Prozent",
+   "einheit": "Prozent",
+   "punkte": [
+    {
+     "l": "Etwas tun",
+     "v": 58.9
+    },
+    {
+     "l": "Etwas lassen",
+     "v": 47.1
+    }
+   ],
+   "hinweis": "Selbstauskunft einer freiwilligen Stichprobe aus Schweden, überwiegend Frauen.",
+   "quelle": "Oscarsson u. a. 2020, PLOS ONE",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288"
+  },
+  "befund": "Halten Neujahrsvorsätze, und hängt das davon ab, wie man sie formuliert? Ein schwedisches Team um Martin Oscarsson begleitete 1.066 schwedischsprachige Erwachsene ein Jahr lang und teilten sie zufällig in drei Gruppen: ohne Unterstützung, mit etwas Unterstützung und mit ausführlicher Anleitung zu Zwischenzielen. Die Teilnehmer schätzten ihren Erfolg über das Jahr hinweg selbst ein. Nach einem Jahr sahen sich rund 55 Prozent als erfolgreich. Wer sich vorgenommen hatte, etwas zu tun, hatte mit 58,9 Prozent deutlich öfter Erfolg als wer etwas lassen wollte, mit 47,1 Prozent. Am häufigsten waren Vorsätze zu Bewegung und Gesundheit, zum Abnehmen und zur Ernährung. Die Gruppe mit etwas Unterstützung schnitt am besten ab, die mit der ausführlichsten Anleitung nicht.",
+  "wissen": "Rund 55 Prozent der Teilnehmer hielten ihren Vorsatz nach eigener Einschätzung ein Jahr lang. Ziele, etwas zu tun, gelangen mit 58,9 Prozent häufiger als Ziele, etwas zu lassen, mit 47,1 Prozent.",
+  "grenzen": "Der Erfolg beruht auf Selbstauskunft, die Teilnehmer meldeten sich freiwillig und waren wohl besonders motiviert. Im Lauf des Jahres antworteten immer weniger von ihnen.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Martin Oscarsson, Per Carlbring, Gerhard Andersson, Alexander Rozental",
+    "j": 2020,
+    "t": "A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals",
+    "z": "PLOS ONE 15 (12), e0234097",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288"
+   }
+  ]
+ },
+ {
   "d": "2026-12-31",
   "nr": "16",
   "id": "16-waffenruhe",

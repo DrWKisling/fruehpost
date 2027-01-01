@@ -1,5 +1,137 @@
 [
  {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Das große Welttheater",
+  "m": "Araghchi: Iran kriegsbereit wie nie, Trump erwägt erneute Angriffe",
+  "med": "Al Jazeera",
+  "tit": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+  "u": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+  "typ": "Presse",
+  "spr": "en"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Das große Welttheater",
+  "m": "USA erhöhen Zölle auf kanadische Autos und Autoteile auf 35 Prozent",
+  "med": "Al Jazeera",
+  "tit": "US raises tariffs on Canadian autos from 25 to 35 percent",
+  "u": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+  "typ": "Presse",
+  "spr": "en"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Das große Welttheater",
+  "m": "Steuerfreie Überstundenzuschläge nur noch für zehn statt 15 Stunden",
+  "med": "finanz.at",
+  "tit": "Weniger Entlastung ab 2027: Steuerfreier Überstundenzuschlag wird reduziert",
+  "u": "https://www.finanz.at/news/entlastung-ueberstunden-zuschlag-2027-11669/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Das große Welttheater",
+  "m": "Nur 29 Prozent mit konkreten Vorsätzen für 2027",
+  "med": "Kosmo",
+  "tit": "Neujahrsvorsätze 2027: Nur 29 Prozent mit konkreten Zielen",
+  "u": "https://www.kosmo.at/neues-jahr-alte-gewohnheiten-warum-unsere-vorsaetze-so-oft-scheitern/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Was in Wien so rennt",
+  "m": "680.000 Besucher am Silvesterpfad, friedlich",
+  "med": "OTS",
+  "tit": "35. Wiener Silvesterpfad: 680.000 Besucher*innen feierten friedlich ins neue Jahr",
+  "u": "https://www.ots.at/presseaussendung/OTS_20270101_OTS0001/35-wiener-silvesterpfad-680000-besucherinnen-feierten-friedlich-ins-neue-jahr",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Was in Wien so rennt",
+  "m": "Wasser 2,37 statt 2,27 Euro je Kubikmeter, Kanal und Müll teurer",
+  "med": "Wiener Bezirksblatt",
+  "tit": "Wien 2027: Diese Änderungen bei Öffis, Gebühren und Pensionen",
+  "u": "https://wienerbezirksblatt.at/das-aendert-sich-2027-fuer-die-wienerinnen-und-wiener/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Was in Wien so rennt",
+  "m": "Wintermarkt am Riesenradplatz heute 11 bis 20 Uhr",
+  "med": "OTS",
+  "tit": "35. Wiener Silvesterpfad: 680.000 Besucher*innen feierten friedlich ins neue Jahr",
+  "u": "https://www.ots.at/presseaussendung/OTS_20270101_OTS0001/35-wiener-silvesterpfad-680000-besucherinnen-feierten-friedlich-ins-neue-jahr",
+  "typ": "Primär",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Für Aug' und Ohr",
+  "m": "Neujahrskonzert mit Tugan Sochijew, Josef Strauss 200",
+  "med": "wien.ORF.at",
+  "tit": "Neujahrskonzert 2027",
+  "u": "https://wien.orf.at/stories/3385430/",
+  "typ": "Presse",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Für Aug' und Ohr",
+  "m": "Hintergrund: erstes Konzert am 31. Dezember 1939",
+  "med": "Wiener Philharmoniker",
+  "tit": "New Year's Concert: Tradition and History",
+  "u": "https://www.wienerphilharmoniker.at/en/newyearsconcert/tradition-and-history",
+  "typ": "Primär",
+  "spr": "en"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Für Aug' und Ohr",
+  "m": "Beethovens Neunte, Honeck, Symphoniker, Singakademie, Konzerthaus",
+  "med": "wien.info",
+  "tit": "Wiener Symphoniker · Honeck",
+  "u": "https://www.wien.info/de/aktuell/veranstaltungen/wiener-symphoniker-honeck-2-1128738",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Für Aug' und Ohr",
+  "m": "Die Reichskrone. Macht und Mythos, KHM, ab 16. Februar",
+  "med": "wien.info",
+  "tit": "Die Reichskrone. Macht und Mythos",
+  "u": "https://www.wien.info/de/aktuell/veranstaltungen/die-reichskrone-macht-und-mythos-1137560",
+  "typ": "Sekundär",
+  "spr": "de"
+ },
+ {
+  "d": "2027-01-01",
+  "nr": "17",
+  "rub": "Da schau her!",
+  "m": "Champagnerflasche: Gas mit Überschall, Stoßwellen",
+  "med": "Science News",
+  "tit": "CO2 from champagne bottles can form shock waves like those seen in rocket exhaust",
+  "u": "https://www.sciencenews.org/article/co2-champagne-bottles-shock-waves-mach-disk",
+  "typ": "Sekundär",
+  "spr": "en"
+ },
+ {
   "d": "2026-12-31",
   "nr": "16",
   "rub": "Heute vor 100 Jahren",
