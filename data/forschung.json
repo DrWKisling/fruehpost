@@ -1,5 +1,184 @@
 [
  {
+  "d": "2027-01-02",
+  "nr": "18",
+  "id": "18-attentate",
+  "rub": "Wissenschaft & Fakten · Politik",
+  "kat": "politik",
+  "thema": "Attentate auf Staatschefs",
+  "meldung": {
+   "t": "Neue Angriffe der USA und Israels zielten laut US-Präsident Trump auch auf Revolutionsführer Mojtaba Khamenei.",
+   "med": "Der Standard",
+   "u": "https://www.derstandard.at/story/3000000356566/usa-und-israel-starten-erneut-massive-angriffe-auf-den-iran-trump-warnt-tehera"
+  },
+  "frage": "Was Attentate auf Staatschefs bewirken",
+  "daten": {
+   "typ": "balken",
+   "titel": "Nur jeder fünfte ernsthafte Anschlag auf einen Staatschef gelang",
+   "unter": "Anschläge auf Staats- und Regierungschefs weltweit seit 1875, bei denen die Waffe zum Einsatz kam, Anzahl",
+   "einheit": "Anschläge",
+   "punkte": [
+    {
+     "l": "Versuche",
+     "v": 298
+    },
+    {
+     "l": "Erfolgreich",
+     "v": 59
+    }
+   ],
+   "hinweis": "Putsche sind nicht mitgezählt; die Daten reichen bis 2004.",
+   "quelle": "NBER Digest zu Jones und Olken",
+   "u": "https://www.nber.org/digest/mar08/do-assassinations-change-history"
+  },
+  "befund": "Verändert der Tod eines Staatschefs die Geschichte eines Landes, oder hätte sich ohnehin alles gleich entwickelt? Die Ökonomen Benjamin Jones und Benjamin Olken sammeln dafür alle ernsthaften Anschläge auf Staats- und Regierungschefs von 1875 bis 2004, bei denen die Waffe tatsächlich abgefeuert oder gezündet wurde. Ob ein solcher Anschlag gelingt oder knapp scheitert, hängt oft vom Zufall ab; deshalb vergleichen sie Länder mit gelungenen und mit gescheiterten Anschlägen wie in einem natürlichen Experiment. Ergebnis: Wird ein Autokrat getötet, rückt das Land im Folgejahr deutlich wahrscheinlicher in Richtung Demokratie, und die Wirkung hält ein Jahrzehnt und länger an. Der Tod demokratisch gewählter Führer ändert an den Institutionen wenig. Bei Kriegen verschärfen gelungene Anschläge kleinere Konflikte und beenden große womöglich schneller. Ob Revolutionsführer Mojtaba Khamenei bei den neuen Angriffen getroffen wurde, war laut Der Standard am Samstagmorgen unbestätigt; Trump hielt seinen Tod für möglich.",
+  "wissen": "Wird ein Autokrat ermordet, steigt die Wahrscheinlichkeit eines Übergangs zur Demokratie im Folgejahr um 13 Prozentpunkte gegenüber einem gescheiterten Anschlag. Führungswechsel auf geregeltem Weg werden um 19 Prozentpunkte wahrscheinlicher.",
+  "grenzen": "Die Studie untersucht Anschläge einzelner Täter auf Staatschefs, nicht Luftangriffe fremder Staaten in einem laufenden Krieg. Bei den Kriegsfolgen lässt sich nicht sicher trennen, ob gelungene oder gescheiterte Anschläge den Unterschied machen.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Benjamin F. Jones, Benjamin A. Olken",
+    "j": 2009,
+    "t": "Hit or Miss? The Effect of Assassinations on Institutions and War",
+    "z": "American Economic Journal: Macroeconomics 1 (2), 55–87",
+    "u": "https://www.nber.org/papers/w13102"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-02",
+  "nr": "18",
+  "id": "18-stuerme",
+  "rub": "Wissenschaft & Fakten · Natur & Technik",
+  "kat": "natur",
+  "thema": "Winterstürme und Klimawandel",
+  "meldung": {
+   "t": "Nach Sturm „Eric“ sind mehr als 550.000 Haushalte ohne Strom.",
+   "med": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+  },
+  "frage": "Weniger Stürme, aber heftigere",
+  "befund": "Wie verändern sich die Tiefdruckgebiete der mittleren Breiten, die im Winter als Stürme über Europa ziehen, wenn sich die Erde weiter erwärmt? Matthew Priestley und Jennifer Catto verfolgen in neun Klimamodellen der aktuellen Generation CMIP6 die einzelnen Zyklonen, vergleichen den Zeitraum 1979 bis 2014 mit dem Ende des Jahrhunderts und rechnen vier Emissionsszenarien durch. Ergebnis: Im Winter der Nordhalbkugel gibt es insgesamt etwas weniger Zyklonen, aber mehr extreme. Die Zugbahn über dem Nordatlantik verlängert sich nach Europa hinein, die Zunahme liegt vor allem über Nordwesteuropa und den Britischen Inseln. Bei den stärksten Stürmen wachsen Windgeschwindigkeit und die Fläche mit Extremwind am deutlichsten. Je stärker die Erwärmung, desto größer die Veränderung; in den Szenarien mit wirksamem Klimaschutz fällt sie deutlich kleiner aus. Sturm „Eric“ traf laut Al Jazeera vor allem den Norden, Nordwesten und Osten Frankreichs; die Behörden der Gironde nannten Regen, Wind und Küstenüberflutung beispiellos.",
+  "wissen": "Bis zum Ende des Jahrhunderts sinkt die Zahl der Winterzyklonen auf der Nordhalbkugel in den Modellen um rund 5 Prozent, die der extremen steigt um rund 4 Prozent. Die Fläche mit Extremwind in einem Sturm kann um bis zu 40 Prozent wachsen.",
+  "grenzen": "Die Studie beschreibt Modellprojektionen für das Ende des Jahrhunderts; ob ein einzelner Sturm wie „Eric“ durch den Klimawandel stärker war, sagt sie nicht. Die Änderungen unterscheiden sich von Region zu Region, über Südwesteuropa nehmen die Stürme eher ab.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Matthew D. K. Priestley, Jennifer L. Catto",
+    "j": 2022,
+    "t": "Future changes in the extratropical storm tracks and cyclone intensity, wind speed, and structure",
+    "z": "Weather and Climate Dynamics 3 (1), 337",
+    "u": "https://wcd.copernicus.org/articles/3/337/2022/"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-02",
+  "nr": "18",
+  "id": "18-teuro",
+  "rub": "Wissenschaft & Fakten · Ökonomie",
+  "kat": "oekonomie",
+  "thema": "Euro und Preise",
+  "meldung": {
+   "t": "Die Nationalbank zieht nach 25 Jahren Euro-Bargeld Bilanz: Der Euro sei kein Teuro.",
+   "med": "Tiroler Tageszeitung",
+   "u": "https://www.tt.com/artikel/30950274/25-jahre-euro-drei-viertel-in-oesterreich-sind-zufrieden"
+  },
+  "behauptung": "Der Euro ist kein Teuro.",
+  "urteil": "Stimmt nur halb",
+  "frage": "Kein Teuro?",
+  "daten": {
+   "typ": "balken",
+   "titel": "Seit dem Euro-Bargeld ist die Inflation in Österreich niedriger als davor",
+   "unter": "Durchschnittliche jährliche Inflation in Österreich, nationaler Verbraucherpreisindex, Prozent",
+   "einheit": "Prozent",
+   "punkte": [
+    {
+     "l": "1980–2001",
+     "v": 3.1
+    },
+    {
+     "l": "2002–2025",
+     "v": 2.5
+    }
+   ],
+   "hinweis": "Der Durchschnitt über Jahrzehnte sagt nichts über die Preise einzelner Waren beim Umstieg 2002.",
+   "quelle": "Oesterreichische Nationalbank",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70487267-apa-ots-news-oenb-25-jahre-euro-bargeld-eine-waehrung-die-verbindet-016.htm"
+  },
+  "befund": "Hat die Umstellung auf Euro-Bargeld im Jänner 2002 die Preise getrieben, wie viele Menschen bis heute glauben? Zwei Studien gehen dem nach. Bart Hobijn, Federico Ravenna und Andrea Tambalotti untersuchen die Restaurantpreise im Euroraum: Im Jänner 2002 stiegen sie, auf das Jahr hochgerechnet, um 15,6 Prozent, in Ländern ohne Euro wie Großbritannien, Dänemark und Schweden gab es keinen solchen Sprung. Sie erklären das mit Speisekarten, die ohnehin neu gedruckt werden mussten, sodass Wirte aufgeschobene Preiserhöhungen auf einmal vornahmen. Silvia Dziuda und Giovanni Mastrobuoni werten Eurostat-Daten und Preisniveaus für viele Länder aus: Die Gesamtinflation stieg durch die Umstellung nicht messbar, wohl aber die Preise billiger Waren, vor allem dort, wo die Menschen mit der neuen Währung schlecht zurechtkamen. Die Europäische Kommission schätzte den Beitrag der Umstellung zur Gesamtinflation auf 0,12 bis 0,29 Prozentpunkte. Die Nationalbank verweist laut eigener Aussendung darauf, dass die Inflation in Österreich seit 2002 im Schnitt niedriger war als in den Jahrzehnten davor.",
+  "wissen": "Die Umstellung erhöhte die Gesamtinflation im Euroraum kaum, nach Schätzung der Europäischen Kommission um 0,12 bis 0,29 Prozentpunkte. Bei Restaurants, Cafés und billigen Alltagswaren stiegen die Preise jedoch spürbar stärker als üblich.",
+  "grenzen": "Die Studien messen die Jahre um 2002; sie sagen nichts darüber, ob spätere Teuerung mit dem Euro zusammenhängt. Warum die gefühlte Inflation so viel höher lag als die gemessene, ist nur teilweise geklärt.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Bart Hobijn, Federico Ravenna, Andrea Tambalotti",
+    "j": 2006,
+    "t": "Menu Costs at Work: Restaurant Prices and the Introduction of the Euro",
+    "z": "Quarterly Journal of Economics 121 (3), 1103–1131",
+    "u": "https://econpapers.repec.org/RePEc:oup:qjecon:v:121:y:2006:i:3:p:1103-1131."
+   },
+   {
+    "typ": "Fachartikel",
+    "a": "Wioletta Dziuda, Giovanni Mastrobuoni",
+    "j": 2009,
+    "t": "The Euro Changeover and Its Effects on Price Transparency and Inflation",
+    "z": "Journal of Money, Credit and Banking 41 (1), 101–129",
+    "u": "https://ideas.repec.org/a/mcb/jmoncb/v41y2009i1p101-129.html"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-02",
+  "nr": "18",
+  "id": "18-fotofaelschung",
+  "rub": "Wissenschaft & Fakten · Kultur",
+  "kat": "kultur",
+  "thema": "Fotomanipulation",
+  "meldung": {
+   "t": "„Falsche Wahrheiten“, WestLicht, Neubau. Von Robert Capas „fallendem Soldaten“ bis zu KI-Bildern: eine Schau darüber, wie Fotos lügen.",
+   "med": "WestLicht",
+   "u": "https://www.westlicht.com/westlicht/en/program/exhibitions/falschewahrheiten"
+  },
+  "frage": "Wie gut wir Fälschungen erkennen",
+  "daten": {
+   "typ": "balken",
+   "titel": "Bearbeitete Fotos erkannten die Teilnehmer nur wenig besser als durch Raten",
+   "unter": "Anteil richtiger Urteile, ob ein Foto echt oder bearbeitet ist, Experiment 1, Prozent",
+   "einheit": "Prozent",
+   "punkte": [
+    {
+     "l": "Echte Fotos",
+     "v": 72
+    },
+    {
+     "l": "Bearbeitete Fotos",
+     "v": 60
+    },
+    {
+     "l": "Reines Raten",
+     "v": 50
+    }
+   ],
+   "hinweis": "Gilt für Fotos von Alltagsszenen in einem Online-Experiment, nicht für KI-Bilder.",
+   "quelle": "Nightingale, Wade, Watson 2017",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174"
+  },
+  "befund": "Können Menschen erkennen, ob ein Foto einer Alltagsszene bearbeitet wurde, und zeigen, wo? Sophie Nightingale, Kimberley Wade und Derrick Watson legen in zwei Online-Experimenten mehr als 700 und mehr als 650 Teilnehmern je zehn Fotos vor, die Hälfte davon verändert: retuschiert, mit hinzugefügten oder entfernten Dingen, mit verzerrter Geometrie oder unstimmigen Schatten. Die Teilnehmer sollen sagen, ob ein Bild echt ist, und die veränderte Stelle auf einem Raster markieren. Ergebnis: Die Trefferquote lag nur mäßig über dem Zufall; selbst wenn jemand eine Fälschung bemerkte, fand er die Stelle oft nicht. Am ehesten fielen Eingriffe auf, die viele Bildpunkte veränderten, physikalisch unmögliche Schatten dagegen kaum. Interesse an Fotografie half wenig. Die Ausstellung „Falsche Wahrheiten“ im WestLicht zeigt laut Museum Manipulation und Inszenierung von den Anfängen bis zu KI-Bildern.",
+  "wissen": "Im ersten Experiment urteilten die Teilnehmer in 66 Prozent der Fälle richtig, bei reinem Raten wären es 50 Prozent. Nur 45 Prozent der Eingriffe konnten sie auch verorten.",
+  "grenzen": "Die Studie prüfte klassische Bildbearbeitung, nicht KI-erzeugte Bilder, und die Teilnehmer sahen die Fotos nur kurz am Bildschirm. Ob Übung oder Fachwissen die Trefferquote deutlich hebt, bleibt offen.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Sophie J. Nightingale, Kimberley A. Wade, Derrick G. Watson",
+    "j": 2017,
+    "t": "Can people identify original and manipulated photos of real-world scenes?",
+    "z": "Cognitive Research: Principles and Implications 2, Artikel 30",
+    "u": "https://link.springer.com/article/10.1186/s41235-017-0067-2"
+   }
+  ]
+ },
+ {
   "d": "2027-01-01",
   "nr": "17",
   "id": "17-zoelle",
