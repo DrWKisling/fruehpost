@@ -7,9 +7,9 @@
   "kat": "politik",
   "thema": "Attentate auf Staatschefs",
   "meldung": {
-   "t": "Neue Angriffe der USA und Israels zielten laut US-Präsident Trump auch auf Revolutionsführer Mojtaba Khamenei.",
-   "med": "Der Standard",
-   "u": "https://www.derstandard.at/story/3000000356566/usa-und-israel-starten-erneut-massive-angriffe-auf-den-iran-trump-warnt-tehera"
+   "t": "Laut US-Präsident Trump ist Revolutionsführer Mojtaba Khamenei nach neuen amerikanisch-israelischen Angriffen womöglich tot.",
+   "med": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/ausland/iran-usa-israel-luftangriffe-100.html"
   },
   "frage": "Was Attentate auf Staatschefs bewirken",
   "daten": {
@@ -31,7 +31,7 @@
    "quelle": "NBER Digest zu Jones und Olken",
    "u": "https://www.nber.org/digest/mar08/do-assassinations-change-history"
   },
-  "befund": "Verändert der Tod eines Staatschefs die Geschichte eines Landes, oder hätte sich ohnehin alles gleich entwickelt? Die Ökonomen Benjamin Jones und Benjamin Olken sammeln dafür alle ernsthaften Anschläge auf Staats- und Regierungschefs von 1875 bis 2004, bei denen die Waffe tatsächlich abgefeuert oder gezündet wurde. Ob ein solcher Anschlag gelingt oder knapp scheitert, hängt oft vom Zufall ab; deshalb vergleichen sie Länder mit gelungenen und mit gescheiterten Anschlägen wie in einem natürlichen Experiment. Ergebnis: Wird ein Autokrat getötet, rückt das Land im Folgejahr deutlich wahrscheinlicher in Richtung Demokratie, und die Wirkung hält ein Jahrzehnt und länger an. Der Tod demokratisch gewählter Führer ändert an den Institutionen wenig. Bei Kriegen verschärfen gelungene Anschläge kleinere Konflikte und beenden große womöglich schneller. Ob Revolutionsführer Mojtaba Khamenei bei den neuen Angriffen getroffen wurde, war laut Der Standard am Samstagmorgen unbestätigt; Trump hielt seinen Tod für möglich.",
+  "befund": "Verändert der Tod eines Staatschefs die Geschichte eines Landes, oder hätte sich ohnehin alles gleich entwickelt? Die Ökonomen Benjamin Jones und Benjamin Olken sammeln dafür alle ernsthaften Anschläge auf Staats- und Regierungschefs von 1875 bis 2004, bei denen die Waffe tatsächlich abgefeuert oder gezündet wurde. Ob ein solcher Anschlag gelingt oder knapp scheitert, hängt oft vom Zufall ab; deshalb vergleichen sie Länder mit gelungenen und mit gescheiterten Anschlägen wie in einem natürlichen Experiment. Ergebnis: Wird ein Autokrat getötet, rückt das Land im Folgejahr deutlich wahrscheinlicher in Richtung Demokratie, und die Wirkung hält ein Jahrzehnt und länger an. Der Tod demokratisch gewählter Führer ändert an den Institutionen wenig. Bei Kriegen verschärfen gelungene Anschläge kleinere Konflikte und beenden große womöglich schneller. Ob Revolutionsführer Mojtaba Khamenei bei den neuen Angriffen getötet wurde, war laut ZDFheute am Samstagmittag unbestätigt.",
   "wissen": "Wird ein Autokrat ermordet, steigt die Wahrscheinlichkeit eines Übergangs zur Demokratie im Folgejahr um 13 Prozentpunkte gegenüber einem gescheiterten Anschlag. Führungswechsel auf geregeltem Weg werden um 19 Prozentpunkte wahrscheinlicher.",
   "grenzen": "Die Studie untersucht Anschläge einzelner Täter auf Staatschefs, nicht Luftangriffe fremder Staaten in einem laufenden Krieg. Bei den Kriegsfolgen lässt sich nicht sicher trennen, ob gelungene oder gescheiterte Anschläge den Unterschied machen.",
   "lit": [
@@ -48,27 +48,62 @@
  {
   "d": "2027-01-02",
   "nr": "18",
-  "id": "18-stuerme",
-  "rub": "Wissenschaft & Fakten · Natur & Technik",
-  "kat": "natur",
-  "thema": "Winterstürme und Klimawandel",
+  "id": "18-blauhelme",
+  "rub": "Wissenschaft & Fakten · Geschichte",
+  "kat": "geschichte",
+  "thema": "Abzug von UNO-Friedenstruppen",
   "meldung": {
-   "t": "Nach Sturm „Eric“ sind mehr als 550.000 Haushalte ohne Strom.",
-   "med": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+   "t": "Nach fast 49 Jahren beginnt der Abzug der UNO-Friedenssoldaten, darunter rund 180 Österreicher.",
+   "med": "ORF",
+   "u": "https://orf.at/stories/3452573/"
   },
-  "frage": "Weniger Stürme, aber heftigere",
-  "befund": "Wie verändern sich die Tiefdruckgebiete der mittleren Breiten, die im Winter als Stürme über Europa ziehen, wenn sich die Erde weiter erwärmt? Matthew Priestley und Jennifer Catto verfolgen in neun Klimamodellen der aktuellen Generation CMIP6 die einzelnen Zyklonen, vergleichen den Zeitraum 1979 bis 2014 mit dem Ende des Jahrhunderts und rechnen vier Emissionsszenarien durch. Ergebnis: Im Winter der Nordhalbkugel gibt es insgesamt etwas weniger Zyklonen, aber mehr extreme. Die Zugbahn über dem Nordatlantik verlängert sich nach Europa hinein, die Zunahme liegt vor allem über Nordwesteuropa und den Britischen Inseln. Bei den stärksten Stürmen wachsen Windgeschwindigkeit und die Fläche mit Extremwind am deutlichsten. Je stärker die Erwärmung, desto größer die Veränderung; in den Szenarien mit wirksamem Klimaschutz fällt sie deutlich kleiner aus. Sturm „Eric“ traf laut Al Jazeera vor allem den Norden, Nordwesten und Osten Frankreichs; die Behörden der Gironde nannten Regen, Wind und Küstenüberflutung beispiellos.",
-  "wissen": "Bis zum Ende des Jahrhunderts sinkt die Zahl der Winterzyklonen auf der Nordhalbkugel in den Modellen um rund 5 Prozent, die der extremen steigt um rund 4 Prozent. Die Fläche mit Extremwind in einem Sturm kann um bis zu 40 Prozent wachsen.",
-  "grenzen": "Die Studie beschreibt Modellprojektionen für das Ende des Jahrhunderts; ob ein einzelner Sturm wie „Eric“ durch den Klimawandel stärker war, sagt sie nicht. Die Änderungen unterscheiden sich von Region zu Region, über Südwesteuropa nehmen die Stürme eher ab.",
+  "frage": "Als die UNO den Sinai verließ",
+  "befund": "War es ein Fehler, dass die UNO im Mai 1967 ihre Friedenstruppe aus Ägypten abzog? Wenige Wochen später begann der Sechstagekrieg. Der Historiker Michael Carroll wertet dafür Akten der UNO sowie kanadische, amerikanische und britische Archive aus, dazu Erinnerungen von Beteiligten. Die Truppe UNEF stand seit der Suezkrise von 1956 als Puffer zwischen Ägypten und Israel. Am 16. Mai 1967 verlangte Ägypten ihren Rückzug, am 18. Mai ordnete ihn UNO-Generalsekretär U Thant an. Den Rat seines Rechtsberaters, zehn Tage zu warten und die Generalversammlung zu befassen, befolgte er nicht. Carroll urteilt, dass U Thant rechtlich kaum eine Wahl hatte. Denn die Truppe war nur mit Zustimmung Ägyptens im Land. Carroll kritisiert aber, dass U Thant einen vorübergehenden Rückzug ablehnte und nur alles oder nichts gelten ließ, und das Fehlen eines Plans für den Abzug. Im Libanon liegt der Fall anders: Dort ließ der UNO-Sicherheitsrat das Mandat auf Druck der USA auslaufen. Einzelne Aufgaben laufen laut ORF noch bis Ende 2027 weiter.",
+  "wissen": "Zwischen dem Abzugsbefehl und dem Kriegsbeginn am 5. Juni 1967 lagen nur 18 Tage. Carroll sieht im überstürzten Abzug einen Wegbereiter des Krieges, die Ursache aber im ungelösten Konflikt. Gescheitert sei die Suche nach Frieden, nicht die Friedenstruppe.",
+  "grenzen": "Ob die Truppe den Krieg hätte verhindern können, ist umstritten; U Thant selbst bestritt es in seinem Bericht von 1967. Ein einzelner Fall erlaubt keine Vorhersage für den Libanon.",
   "lit": [
    {
     "typ": "Fachartikel",
-    "a": "Matthew D. K. Priestley, Jennifer L. Catto",
-    "j": 2022,
-    "t": "Future changes in the extratropical storm tracks and cyclone intensity, wind speed, and structure",
-    "z": "Weather and Climate Dynamics 3 (1), 337",
-    "u": "https://wcd.copernicus.org/articles/3/337/2022/"
+    "a": "Michael K. Carroll",
+    "j": 2005,
+    "t": "From Peace(keeping) to War: The Withdrawal of the United Nations Emergency Force",
+    "z": "Middle East Review of International Affairs 9 (2), 72–93",
+    "u": "https://roam.macewan.ca/items/d6f5005e-4147-44ed-9b55-701db2677182"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-02",
+  "nr": "18",
+  "id": "18-zigarettenverbot",
+  "rub": "Wissenschaft & Fakten · Geschichte",
+  "kat": "geschichte",
+  "thema": "Zigarettenverbote in den USA",
+  "meldung": {
+   "t": "Seit gestern ist der Verkauf von Tabak an alle ab 2009 Geborenen lebenslang verboten.",
+   "med": "Der Standard",
+   "u": "https://www.derstandard.at/story/3000000356513/gesetz-f252r-rauchfreie-generation-in-gro223britannien-in-kraft"
+  },
+  "frage": "Als US-Staaten Zigaretten verboten",
+  "befund": "Warum verschwanden in den USA die Zigarettenverbote, die es dort vor mehr als hundert Jahren gab? Dorie Apollonio und Stanton Glantz rekonstruieren die Tabakgesetze der Bundesstaaten von 1863 bis 2015. Sie stützen sich auf rund 300 Dokumente, vor allem interne Papiere der Tabakindustrie und Zeitungsartikel. Ergebnis: Neben Altersgrenzen gab es auch völlige Verkaufsverbote für Zigaretten. Gerichte und Parlamente hoben diese Verbote wieder auf. Dazu trugen die starke Zunahme des Rauchens nach dem Ersten Weltkrieg und der Widerstand der Industrie bei. Die Altersgrenzen blieben, sanken aber nach 1920 vielerorts. Lee Alston, Ruth Dupré und Tomas Nonnenmacher untersuchen, warum die Verbote überhaupt zustande kamen. Reformer setzten sie dort leicht durch, wo wenige Wähler rauchten und keine Arbeitsplätze der Zigarettenindustrie auf dem Spiel standen. Das britische Gesetz geht einen anderen Weg. Es verbietet den Verkauf nicht generell, sondern nur an Menschen, die ab dem 1. Jänner 2009 geboren sind.",
+  "wissen": "Zwischen 1895 und 1921 verboten 15 US-Bundesstaaten den Verkauf von Zigaretten vollständig. 1927 war keines dieser Verbote mehr in Kraft. Erhalten blieben nur die Regeln für Minderjährige.",
+  "grenzen": "Ob die frühen Verbote das Rauchen verringerten, untersucht keine der beiden Arbeiten. Die Quellen für die Zeit vor 1920 sind lückenhaft, und eine Regel nach Geburtsjahrgang wie in Großbritannien gab es damals nicht.",
+  "lit": [
+   {
+    "typ": "Fachartikel",
+    "a": "Dorie E. Apollonio, Stanton A. Glantz",
+    "j": 2016,
+    "t": "Minimum Ages of Legal Access for Tobacco in the United States From 1863 to 2015",
+    "z": "American Journal of Public Health 106 (7), 1200–1207",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4902755"
+   },
+   {
+    "typ": "Fachartikel",
+    "a": "Lee J. Alston, Ruth Dupré, Tomas Nonnenmacher",
+    "j": 2002,
+    "t": "Social reformers and regulation: the prohibition of cigarettes in the United States and Canada",
+    "z": "Explorations in Economic History 39 (4), 425–445",
+    "u": "https://www.nber.org/papers/h0131"
    }
   ]
  },
@@ -106,7 +141,7 @@
    "quelle": "Oesterreichische Nationalbank",
    "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70487267-apa-ots-news-oenb-25-jahre-euro-bargeld-eine-waehrung-die-verbindet-016.htm"
   },
-  "befund": "Hat die Umstellung auf Euro-Bargeld im Jänner 2002 die Preise getrieben, wie viele Menschen bis heute glauben? Zwei Studien gehen dem nach. Bart Hobijn, Federico Ravenna und Andrea Tambalotti untersuchen die Restaurantpreise im Euroraum: Im Jänner 2002 stiegen sie, auf das Jahr hochgerechnet, um 15,6 Prozent, in Ländern ohne Euro wie Großbritannien, Dänemark und Schweden gab es keinen solchen Sprung. Sie erklären das mit Speisekarten, die ohnehin neu gedruckt werden mussten, sodass Wirte aufgeschobene Preiserhöhungen auf einmal vornahmen. Silvia Dziuda und Giovanni Mastrobuoni werten Eurostat-Daten und Preisniveaus für viele Länder aus: Die Gesamtinflation stieg durch die Umstellung nicht messbar, wohl aber die Preise billiger Waren, vor allem dort, wo die Menschen mit der neuen Währung schlecht zurechtkamen. Die Europäische Kommission schätzte den Beitrag der Umstellung zur Gesamtinflation auf 0,12 bis 0,29 Prozentpunkte. Die Nationalbank verweist laut eigener Aussendung darauf, dass die Inflation in Österreich seit 2002 im Schnitt niedriger war als in den Jahrzehnten davor.",
+  "befund": "Hat die Umstellung auf Euro-Bargeld im Jänner 2002 die Preise getrieben, wie viele Menschen bis heute glauben? Zwei Studien gehen dem nach. Bart Hobijn, Federico Ravenna und Andrea Tambalotti untersuchen die Restaurantpreise im Euroraum: Im Jänner 2002 stiegen sie, auf das Jahr hochgerechnet, um 15,6 Prozent, in Ländern ohne Euro wie Großbritannien, Dänemark und Schweden gab es keinen solchen Sprung. Sie erklären das mit Speisekarten, die ohnehin neu gedruckt werden mussten, sodass Wirte aufgeschobene Preiserhöhungen auf einmal vornahmen. Wioletta Dziuda und Giovanni Mastrobuoni werten Eurostat-Daten und Preisniveaus für viele Länder aus: Die Gesamtinflation stieg durch die Umstellung nicht messbar, wohl aber die Preise billiger Waren, vor allem dort, wo die Menschen mit der neuen Währung schlecht zurechtkamen. Die Europäische Kommission schätzte den Beitrag der Umstellung zur Gesamtinflation auf 0,12 bis 0,29 Prozentpunkte. Die Nationalbank verweist laut eigener Aussendung darauf, dass die Inflation in Österreich seit 2002 im Schnitt niedriger war als in den Jahrzehnten davor.",
   "wissen": "Die Umstellung erhöhte die Gesamtinflation im Euroraum kaum, nach Schätzung der Europäischen Kommission um 0,12 bis 0,29 Prozentpunkte. Bei Restaurants, Cafés und billigen Alltagswaren stiegen die Preise jedoch spürbar stärker als üblich.",
   "grenzen": "Die Studien messen die Jahre um 2002; sie sagen nichts darüber, ob spätere Teuerung mit dem Euro zusammenhängt. Warum die gefühlte Inflation so viel höher lag als die gemessene, ist nur teilweise geklärt.",
   "lit": [
@@ -136,7 +171,7 @@
   "kat": "kultur",
   "thema": "Fotomanipulation",
   "meldung": {
-   "t": "„Falsche Wahrheiten“, WestLicht, Neubau. Von Robert Capas „fallendem Soldaten“ bis zu KI-Bildern: eine Schau darüber, wie Fotos lügen.",
+   "t": "„Falsche Wahrheiten“, WestLicht. Von Robert Capas „fallendem Soldaten“ bis zu KI-Bildern zeigt die Schau, wie Fotos lügen.",
    "med": "WestLicht",
    "u": "https://www.westlicht.com/westlicht/en/program/exhibitions/falschewahrheiten"
   },
