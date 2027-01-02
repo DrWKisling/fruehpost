@@ -6,9 +6,13 @@ Einzige verbindliche Anleitung für jede Ausgabe. Was hier nicht steht, gilt nic
 
 Die Wiener Frühpost ist ein kurzer, eleganter Morgen-Newsletter „Über Wien & Welt“, herausgegeben von Dr. Wilfried Kisling. Leser sind gebildete Erwachsene in Wien und anderswo.
 
-Jeden Tag gibt es zu viele Informationen und zu viele falsche. Die Frühpost filtert, prüft und macht neugierig. Ihr Grundsatz ist **Purismus**: einfach, ruhig, interessant. Sie ist kein weiterer Nachrichtenüberblick, sondern das Gegenmittel zur Informationsflut. Im Zweifel fällt etwas weg.
+**Die Frühpost ist die Zeitung mit dem langen Gedächtnis.** Leitsatz: „Andere sagen Ihnen, was heute neu ist. Die Wiener Frühpost sagt Ihnen, was davon wirklich neu ist.“ Sie zeigt zu den Nachrichten von heute, was davon schon einmal da war und was man daraus weiß. Der Leitsatz lenkt die Auswahl, er steht nicht in der Ausgabe.
 
-1. **Filtern:** nur das Wichtigste, zuerst aus der Welt, dann aus Wien. Was fehlt, fehlt mit Absicht.
+**Abgrenzung:** Kurze Morgenbriefings gibt es viele, Geschichtsformate mit langen Essays oder wöchentlichen Folgen auch. Die Frühpost verbindet beides: täglich und kurz, mit Geschichte und Forschung dahinter, auf Deutsch, aus Wien. Probe für die ganze Ausgabe: Könnte sie genauso in jedem anderen Briefing stehen, fehlt ihr das Eigene.
+
+Jeden Tag gibt es zu viele Informationen und zu viele falsche. Die Frühpost filtert, prüft und macht neugierig. Ihr Grundsatz ist **Purismus**: einfach, ruhig, interessant. Im Zweifel fällt etwas weg.
+
+1. **Filtern:** nur, was wichtig ist und eine Vorgeschichte oder Forschung hat (die zwei Fragen in Abschnitt 5), zuerst aus der Welt, dann aus Wien. Was fehlt, fehlt mit Absicht.
 2. **Wissenschaft & Fakten:** Das ist das Markenzeichen und das eigene Produkt der Frühpost. Jede wichtige Meldung wird mit Forschung verknüpft, immer in derselben Form: Zeichen und „Was wir wissen · Ökonomie“, darunter ein Aufhänger. In dieser Anleitung heißt das „Forschungszeile“. Unter den Meldungen steht immer „Was wir wissen“ mit dem Fachgebiet, für alle Fächer dasselbe Wort, als Gegenstück zu „Was wir nicht wissen“ in der App, damit jeder sofort weiß, worum es geht. Der Bereich in der App heißt „Wissenschaft & Fakten“. Oben steht die Nachricht, dahinter das, was die Wissenschaft dazu weiß. Ein Tipp öffnet Studien, Daten und Grafik in der App.
 3. **Neugierig machen:** Kultur, die Lust aufs Hingehen macht, und zum Schluss etwas Kurioses, nach dem niemand gesucht hätte.
 
@@ -22,7 +26,7 @@ Jede Rubrik trägt nur ihren Wiener Namen. Maßgeblich für Markup und Reihenfol
 
 | # | Rubrik | Inhalt |
 |---|---|---|
-| 1 | Das große Welttheater | News-Ticker: die 4 wichtigsten Meldungen aus Welt, Europa und Österreich, die wichtigste zuerst. Wirtschaft nur, wenn sie zu den wichtigsten zählt. Hinter mindestens drei Meldungen steht eine Forschungszeile, zusammen aus mindestens zwei Fachgebieten. |
+| 1 | Das große Welttheater | News-Ticker: 4 Meldungen aus Welt, Europa und Österreich, ausgewählt nach den zwei Fragen in Abschnitt 5, die wichtigste zuerst. Hinter mindestens drei Meldungen steht eine Forschungszeile, zusammen aus mindestens zwei Fachgebieten. |
 | 2 | Was in Wien so rennt | News-Ticker: 3 Meldungen, eine davon ein Tipp für heute mit Uhrzeit. Eine Forschungszeile nur, wenn sie sich anbietet. |
 | 3 | Für Aug' und Ohr | 3 Tipps (Konzert, Kino, Theater, Ausstellung, Buch) aus mindestens zwei Gattungen, mindestens einer für heute. Samstags für das Wochenende, mit Tag, Uhrzeit, Ort. Hinter einem Tipp eine Forschungszeile Kultur, wenn es dazu gute Forschung gibt. |
 | 4 | Da schau her! | 2 kurze Stücke: das Fundstück, danach das Wiener Wort als Ausklang |
@@ -32,7 +36,7 @@ Jede Rubrik trägt nur ihren Wiener Namen. Maßgeblich für Markup und Reihenfol
 Weitere Rubriken, Untertitel, Kurzüberblicke und Kennzahlen gibt es nicht.
 
 **Aufbau sonntags:** dieselben Rubriken in derselben Reihenfolge, mit diesen Abweichungen:
-- Das große Welttheater: die 4 Themen, die die Woche bestimmt haben, mit dem Stand von heute. Darunter ein Long Read („Zum Weiterlesen“) in einem Satz.
+- Das große Welttheater: 4 Themen der Woche, ausgewählt nach den zwei Fragen in Abschnitt 5, mit dem Stand von heute. Darunter ein Long Read („Zum Weiterlesen“) in einem Satz.
 - Was in Wien so rennt: ein Tipp für heute und das Wetter der Woche in einem Satz.
 - Vor „Da schau her!“ zusätzlich **Gustostückerl** (1 echtes, aktuelles Angebot mit Preis und Händler für Retro- und Café-Racer-Kleidung oder Motorrad-/Vespa-Ausrüstung, etwa Held oder Biltwell; lieber keins als ein beliebiges) und **Für kleine Forscher** (ein einfaches Experiment für Kinder).
 
@@ -85,17 +89,24 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 
 ## 5. Themenwahl
 
-**Erst die Nachrichtenlage, dann die Vielfalt.**
+**Die Leitmedien zeigen, was los ist. Was hineinkommt, entscheidet die Frühpost.**
+
+**Zwei Fragen an jede Meldung in Welt und Wien:**
+- **Ist sie wichtig, oder verändert sie den Alltag der Leser?**
+- **Gibt es eine Vorgeschichte oder Forschung, nach der man sie anders sieht?**
+
+Eine Meldung kommt hinein, wenn beide Antworten Ja lauten. Ohne die zweite Frage kommen nur hinein: ein Großereignis (Punkt 2), der Tod einer Persönlichkeit und in Wien der Tipp für heute, das Wetter und Nützliches für den Alltag.
 
 1. **Leitmedien sichten.** Vor dem Schreiben die Top-Meldungen von mindestens sechs Leitmedien erfassen: Der Standard (RSS: https://www.derstandard.at/rss), ORF (https://orf.at), Die Presse, Falter, Spiegel, SZ oder FAZ, NZZ, New York Times, Economist, Guardian oder BBC, Le Monde oder El País. Ist eine Seite gesperrt, per WebSearch („[Medium] heute“) oder RSS.
-2. **Pflichtthemen.** Was bei drei oder mehr Leitmedien oben steht, ist Pflicht. Die vier größten kommen ins Welttheater, nach Gewicht geordnet. Große Entscheidungen in Wien, Berlin, Brüssel oder bei der EZB gehen vor Randmeldungen aus fernen Ländern.
-3. **Dann Vielfalt.** Drängen sich keine Pflichtthemen auf, kommt eine Weltmeldung bewusst aus Afrika, Lateinamerika oder Asien. Wissenschaft lebt in den Forschungszeilen und im Fundstück.
+2. **Großereignisse sind Pflicht.** Das ist, was fast alle gesichteten Leitmedien ganz oben haben und worüber heute jeder spricht, etwa ein Kriegsausbruch, ein Regierungssturz oder eine Katastrophe. Es kommt auch ohne Forschungszeile hinein. Dass ein Thema bei einigen Medien oben steht, genügt allein nicht.
+3. **Unter den übrigen Kandidaten gewinnt das längste Gedächtnis:** die Meldung, deren Vorgeschichte oder Forschung am meisten erklärt. Dafür mindestens acht Kandidaten sammeln und zu jedem kurz nach Vorgeschichte und Forschung suchen. Bei gleichem Wert gehen Entscheidungen in Wien, Berlin, Brüssel oder bei der EZB vor, danach kommt Vielfalt: gern eine Meldung aus Afrika, Lateinamerika oder Asien. Die Reihenfolge im Welttheater richtet sich nach dem Gewicht der Nachricht.
 4. **Kein Thema zweimal pro Ausgabe.** 
 5. **Krieg und Sicherheit** in höchstens zwei Meldungen.
 6. **Blick zurück.** Die letzten drei Ausgaben lesen. Ein Thema kommt nur wieder, wenn es wirklich Neues gibt.
 7. **Wirtschaft:** Nur, was die Leser im Alltag oder in Österreich spüren. Notenbanken nur am Entscheidungstag. Sonst Unternehmen, Österreich, Arbeitsmarkt, Wohnen, Preise, Handel, Technik.
-8. **Wien:** Wetter höchstens als ein Satz. Dazu Grätzl, Öffis, Stadtentwicklung, Gastronomie, Kurioses, nicht nur Rathauspolitik.
+8. **Wien:** Möglichst eine der Meldungen zeigt das Gedächtnis der Stadt, mit Forschungszeile oder Hintergrundzeile (teureres Wasser: die Geschichte der Hochquellenleitung). Wetter höchstens als ein Satz. Dazu Grätzl, Öffis, Stadtentwicklung, Gastronomie, Kurioses, nicht nur Rathauspolitik.
 9. **Kultur:** Dinge, an denen man sich freut. Lieber ein schönes kleines Konzert als ein beliebiger Großtermin.
+10. **Keine erzwungenen Parallelen.** Die Vorgeschichte muss zur Meldung passen und belegt sein. „Das gab es schon einmal“ nur, wo es stimmt. Was wirklich neu ist, darf neu sein. Passt nichts, bleibt die Parallele weg.
 
 **Heute vor 100 Jahren**
 1. **Quelle:** Innsbrucker Nachrichten im Volltext der Universitäts- und Landesbibliothek Tirol. Das Blatt druckte täglich Meldungen aus Wien. Mit WebFetch abrufen: `https://diglib.uibk.ac.at/download/pdf/ID.pdf`. Die Titel im Zeitungsarchiv ANNO sind für die Läufe gesperrt, dort nicht suchen.
@@ -106,7 +117,7 @@ Jedes Element hat ein festes Maß. Kein Element weicht davon ab, auch nicht, „
 6. In `data/quellen.json` mit `rub` „Heute vor 100 Jahren“ und `typ` „Primär“ eintragen. Zählt nicht zu den fünf Medien.
 
 **Wissenschaft & Fakten (Forschungszeilen)**
-1. **Sechs Fachgebiete, nichts anderes** (in Klammern die Klasse im Markup): Geschichte (`geschichte`) · Ökonomie (`oekonomie`) · Politik (`politik`) · Gesellschaft (`gesellschaft`) · Natur & Technik (`natur`, auch Klima, Medizin, Raumfahrt; im Markup `Natur &amp; Technik`) · Kultur (`kultur`, auch Sprache, Musik, Kunst). Das Fachgebiet richtet sich nach der Forschung, nicht nach der Meldung: Eine Forschungszeile zu Iran kann Geschichte, Ökonomie oder Politik sein. Besonders gern Wirtschaftsgeschichte.
+1. **Sechs Fachgebiete, nichts anderes** (in Klammern die Klasse im Markup): Geschichte (`geschichte`) · Ökonomie (`oekonomie`) · Politik (`politik`) · Gesellschaft (`gesellschaft`) · Natur & Technik (`natur`, auch Klima, Medizin, Raumfahrt; im Markup `Natur &amp; Technik`) · Kultur (`kultur`, auch Sprache, Musik, Kunst). Das Fachgebiet richtet sich nach der Forschung, nicht nach der Meldung: Eine Forschungszeile zu Iran kann Geschichte, Ökonomie oder Politik sein. **Möglichst jeden Tag eine Forschungszeile Geschichte,** besonders gern Wirtschaftsgeschichte.
 2. **Immer Forschung.** Jede Forschungszeile beruht auf mindestens einer wissenschaftlichen Arbeit. Statistiken, Berichte und Grafiken kommen dazu, ersetzen sie aber nicht. Passt keine Forschung wirklich, bleibt die Meldung ohne Forschungszeile.
 3. **Zwei Formen.** *Einordnen:* Forschung zeigt die Meldung in neuem Licht, durch Vorgeschichte, Entwicklung oder Erklärung. *Prüfen:* Forschung misst eine Behauptung und fällt ein Urteil. Wo eine prüfbare Behauptung in den Nachrichten steht, wird geprüft; mindestens eine Prüfung pro Ausgabe, wenn die Nachrichtenlage sie hergibt.
 4. **Probe:** Sieht man die Meldung danach anders? Eine bloße Zusatzinformation ist keine Forschungszeile.
@@ -191,12 +202,12 @@ Neue Einträge an den Anfang der Arrays, die eines Tages in der Reihenfolge der 
 ## 9. Ablauf
 
 1. Gibt es für heute schon einen Eintrag in `data/ausgaben.json`? Dann beenden.
-2. Nachrichtenlage erfassen (Abschnitt 5), Pflichtthemen festlegen.
+2. Nachrichtenlage erfassen (Abschnitt 5), Großereignisse festlegen, Kandidaten mit den zwei Fragen auswählen.
 3. Die letzten drei Ausgaben lesen.
 4. Jede Rubrik aktuell recherchieren. Mit Forschungszeilen und Fundstück beginnen, sie brauchen die meiste Sorgfalt.
 5. Ausgabe nach Vorlage schreiben, Formatvorgabe (Abschnitt 3) Element für Element einhalten.
 6. **Erst Länge, dann Lektorat (Pflicht).** Die Ausgabe durch kürzere Meldungen auf Länge bringen, die Anzahl je Rubrik bleibt. Danach die Fließtexte an einen Subagenten geben (Agent-Werkzeug, general-purpose) mit dem Auftrag: „Du bist Schlussredakteur der NZZ. Lies jede Meldung zuerst als Ganzes, wie ein Leser ohne Vorwissen. Ist jede Meldung sofort verständlich? Passt jedes Verb zu seinem Objekt? Folgt jede These aus dem Text davor? Wo nicht, formuliere die ganze Meldung neu. Prüfe danach gegen die Abschnitte 3 und 4 von REDAKTION.md (Text beigefügt). Fakten, Zahlen, Namen nicht verändern. Fehlt ein Zusammenhang, erfinde ihn nicht, sondern melde ‚Lücke: …‘. Gib jede Änderung als Original → Neu zurück.“ Änderungen übernehmen, Lücken aus der Quelle schließen. **Nach dem Lektorat wird nicht mehr gekürzt.** Jede Meldung, die danach noch geändert wird, geht ein zweites Mal an den Lektor.
-7. Schlusskontrolle: Rubriken ausgewogen (4 · 3 · 3 · 2)? Steht am Ende jeder Meldung der Quellenname? „Heute vor 100 Jahren“: Datum auf der Titelseite geprüft, Meldung wirklich in der verlinkten Ausgabe gelesen? Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Forschungszeilen aus zwei Fachgebieten, jede mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil in der Forschungszeile aus den verlinkten Studien? Steht unter jedem Todesfall „Zur Person“? Jede Hintergrundzeile geöffnet, gelesen und belegt? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jede Forschungszeile zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen? Steht unter „Was wir wissen“ nur, was die Studie belegt? Alle Uhrzeiten in der Form „19 Uhr“?
+7. Schlusskontrolle: Besteht jede Meldung in Welt und Wien die zwei Fragen aus Abschnitt 5, oder ist sie eine der Ausnahmen? Ist jede Parallele zur Geschichte belegt und nicht erzwungen? Rubriken ausgewogen (4 · 3 · 3 · 2)? Steht am Ende jeder Meldung der Quellenname? „Heute vor 100 Jahren“: Datum auf der Titelseite geprüft, Meldung wirklich in der verlinkten Ausgabe gelesen? Jede Meldung in Welt und Wien ein Satz mit höchstens 16 Wörtern? Mindestens drei Forschungszeilen aus zwei Fachgebieten, jede mit einer wissenschaftlichen Arbeit? Kultur je 1 warmer Satz? Folgt das Urteil in der Forschungszeile aus den verlinkten Studien? Steht unter jedem Todesfall „Zur Person“? Jede Hintergrundzeile geöffnet, gelesen und belegt? Hält das Fundstück die Weitererzähl-Probe? Kein Thema doppelt? Mindestens 5 Medien? Nennt die Meldung über jedem Urteil die geprüfte Behauptung? Führt jede Forschungszeile zu einem Eintrag mit derselben `id`? Wortzahl im Rahmen? Steht unter „Was wir wissen“ nur, was die Studie belegt? Alle Uhrzeiten in der Form „19 Uhr“?
 8. Daten ergänzen, committen („Frühpost Nr. X“), nach main pushen.
 9. Kurze Benachrichtigung: „Die Frühpost ist da: [Titel]“ mit https://drwkisling.github.io/fruehpost/
 
